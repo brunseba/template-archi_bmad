@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="adm-cycle" name="TOGAF ADM Cycle">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="layer-adm-phases" value="ADM Phases" parent="0" />
+        <mxCell id="layer-adm-relationships" value="Relationships" parent="0" />
+        <mxCell id="layer-adm-notes" value="Notes and Annotations" parent="0" />
+        <mxCell id="adm-title" value="TOGAF ADM Cycle" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="400" y="30" width="369" height="40" parent="adm-title" />
+        <mxCell id="adm-req" value="Requirements\nManagement" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=14" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="484" y="313" width="200" height="200" parent="adm-req" />
+        <mxCell id="adm-phase-A0" value="Preliminary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FF;strokeColor=#666666;fontStyle=1;fontSize=12" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="584" y="133" width="120" height="60" parent="adm-phase-A0" />
+        <mxCell id="adm-phase-A" value="A: Vision" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#666666;fontStyle=1;fontSize=12" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="734" y="213" width="120" height="60" parent="adm-phase-A" />
+        <mxCell id="adm-phase-B" value="B: Business" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#666666;fontStyle=1;fontSize=12" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="784" y="363" width="120" height="60" parent="adm-phase-B" />
+        <mxCell id="adm-phase-C" value="C: Information Systems" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#666666;fontStyle=1;fontSize=12" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="734" y="513" width="120" height="60" parent="adm-phase-C" />
+        <mxCell id="adm-phase-D" value="D: Technology" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1C4E9;strokeColor=#666666;fontStyle=1;fontSize=12" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="584" y="593" width="120" height="60" parent="adm-phase-D" />
+        <mxCell id="adm-phase-E" value="E: Opportunities" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#666666;fontStyle=1;fontSize=12" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="434" y="593" width="120" height="60" parent="adm-phase-E" />
+        <mxCell id="adm-phase-F" value="F: Migration Planning" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#666666;fontStyle=1;fontSize=12" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="284" y="513" width="120" height="60" parent="adm-phase-F" />
+        <mxCell id="adm-phase-G" value="G: Governance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#666666;fontStyle=1;fontSize=12" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="234" y="363" width="120" height="60" parent="adm-phase-G" />
+        <mxCell id="adm-phase-H" value="H: Architecture Change" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFCCBC;strokeColor=#666666;fontStyle=1;fontSize=12" vertex="1" parent="layer-adm-phases" />
+        <mxGeometry as="geometry" x="284" y="213" width="120" height="60" parent="adm-phase-H" />
+        <mxCell id="adm-arrow-0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1" edge="1" parent="layer-adm-relationships" source="adm-phase-A0" target="adm-phase-A" />
+        <mxGeometry as="geometry" relative="1" parent="adm-arrow-0" />
+        <mxCell id="adm-arrow-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1" edge="1" parent="layer-adm-relationships" source="adm-phase-A" target="adm-phase-B" />
+        <mxGeometry as="geometry" relative="1" parent="adm-arrow-1" />
+        <mxCell id="adm-arrow-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1" edge="1" parent="layer-adm-relationships" source="adm-phase-B" target="adm-phase-C" />
+        <mxGeometry as="geometry" relative="1" parent="adm-arrow-2" />
+        <mxCell id="adm-arrow-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1" edge="1" parent="layer-adm-relationships" source="adm-phase-C" target="adm-phase-D" />
+        <mxGeometry as="geometry" relative="1" parent="adm-arrow-3" />
+        <mxCell id="adm-arrow-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1" edge="1" parent="layer-adm-relationships" source="adm-phase-D" target="adm-phase-E" />
+        <mxGeometry as="geometry" relative="1" parent="adm-arrow-4" />
+        <mxCell id="adm-arrow-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1" edge="1" parent="layer-adm-relationships" source="adm-phase-E" target="adm-phase-F" />
+        <mxGeometry as="geometry" relative="1" parent="adm-arrow-5" />
+        <mxCell id="adm-arrow-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1" edge="1" parent="layer-adm-relationships" source="adm-phase-F" target="adm-phase-G" />
+        <mxGeometry as="geometry" relative="1" parent="adm-arrow-6" />
+        <mxCell id="adm-arrow-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1" edge="1" parent="layer-adm-relationships" source="adm-phase-G" target="adm-phase-H" />
+        <mxGeometry as="geometry" relative="1" parent="adm-arrow-7" />
+        <mxCell id="adm-arrow-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1" edge="1" parent="layer-adm-relationships" source="adm-phase-H" target="adm-phase-A0" />
+        <mxGeometry as="geometry" relative="1" parent="adm-arrow-8" />
+        <mxCell id="adm-notes" value="Notes:\n- Click phase boxes to add details\n- Requirements Management is central to all phases\n- Use layers to organize content" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#ffffcc;strokeColor=#B8B800;align=left;verticalAlign=top;fontSize=11" vertex="1" parent="layer-adm-notes" />
+        <mxGeometry as="geometry" x="50" y="50" width="250" height="120" parent="adm-notes" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="arch-domains" name="Architecture Domains">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="layer-business" value="Business Architecture" parent="0" />
+        <mxCell id="layer-data" value="Data Architecture" parent="0" />
+        <mxCell id="layer-application" value="Application Architecture" parent="0" />
+        <mxCell id="layer-technology" value="Technology Architecture" parent="0" />
+        <mxCell id="layer-cross-domain" value="Cross-Domain Relationships" parent="0" />
+        <mxCell id="domains-title" value="Architecture Domains - TOGAF" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1" vertex="1" parent="layer-business" />
+        <mxGeometry as="geometry" x="350" y="30" width="469" height="40" parent="domains-title" />
+        <mxCell id="domain-business" value="Business Architecture\n\nBusiness processes\nOrganizational structure\nBusiness capabilities\nValue streams" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#666666;fontStyle=1;fontSize=13;align=center;verticalAlign=top" vertex="1" parent="layer-business" />
+        <mxGeometry as="geometry" x="100" y="120" width="400" height="250" parent="domain-business" />
+        <mxCell id="domain-data" value="Data Architecture\n\nData entities\nData relationships\nData flows\nData governance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#666666;fontStyle=1;fontSize=13;align=center;verticalAlign=top" vertex="1" parent="layer-data" />
+        <mxGeometry as="geometry" x="620" y="120" width="400" height="250" parent="domain-data" />
+        <mxCell id="domain-application" value="Application Architecture\n\nApplication portfolio\nApplication interfaces\nApplication integrations\nServices" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1C4E9;strokeColor=#666666;fontStyle=1;fontSize=13;align=center;verticalAlign=top" vertex="1" parent="layer-application" />
+        <mxGeometry as="geometry" x="100" y="460" width="400" height="250" parent="domain-application" />
+        <mxCell id="domain-technology" value="Technology Architecture\n\nInfrastructure\nPlatforms\nNetworks\nCloud services" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#666666;fontStyle=1;fontSize=13;align=center;verticalAlign=top" vertex="1" parent="layer-technology" />
+        <mxGeometry as="geometry" x="620" y="460" width="400" height="250" parent="domain-technology" />
+        <mxCell id="cross-0" value="Defines data requirements" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;dashed=1" edge="1" parent="layer-cross-domain" source="domain-business" target="domain-data" />
+        <mxGeometry as="geometry" relative="1" parent="cross-0" />
+        <mxCell id="cross-1" value="Supported by applications" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;dashed=1" edge="1" parent="layer-cross-domain" source="domain-business" target="domain-application" />
+        <mxGeometry as="geometry" relative="1" parent="cross-1" />
+        <mxCell id="cross-2" value="Accessed via applications" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;dashed=1" edge="1" parent="layer-cross-domain" source="domain-data" target="domain-application" />
+        <mxGeometry as="geometry" relative="1" parent="cross-2" />
+        <mxCell id="cross-3" value="Runs on technology" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;dashed=1" edge="1" parent="layer-cross-domain" source="domain-application" target="domain-technology" />
+        <mxGeometry as="geometry" relative="1" parent="cross-3" />
+        <mxCell id="cross-4" value="Stored on infrastructure" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;dashed=1" edge="1" parent="layer-cross-domain" source="domain-data" target="domain-technology" />
+        <mxGeometry as="geometry" relative="1" parent="cross-4" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="capability-assessment" name="Capability Assessment">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="layer-current-state" value="Current State" parent="0" />
+        <mxCell id="layer-target-state" value="Target State" parent="0" />
+        <mxCell id="layer-gaps" value="Gaps and Actions" parent="0" />
+        <mxCell id="capability-title" value="Capability Assessment and Maturity" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="300" y="30" width="569" height="40" parent="capability-title" />
+        <mxCell id="cap-legend" value="Maturity Levels:\nLevel 1: Initial\nLevel 2: Managed\nLevel 3: Defined\nLevel 4: Quantitatively Managed\nLevel 5: Optimizing" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;align=left;verticalAlign=top;fontSize=11;fontStyle=1" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="50" y="100" width="250" height="140" parent="cap-legend" />
+        <mxCell id="cap-name-0" value="Enterprise Architecture" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#666666;fontStyle=1;fontSize=12;align=left" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="350" y="100" width="200" height="50" parent="cap-name-0" />
+        <mxCell id="cap-current-0" value="Current: L2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffccbc;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="570" y="100" width="120" height="50" parent="cap-current-0" />
+        <mxCell id="cap-target-0" value="Target: L4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-target-state" />
+        <mxGeometry as="geometry" x="710" y="100" width="120" height="50" parent="cap-target-0" />
+        <mxCell id="cap-gap-0" value="Gap: +2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontSize=10;fontStyle=1" vertex="1" parent="layer-gaps" />
+        <mxGeometry as="geometry" x="850" y="110" width="100" height="30" parent="cap-gap-0" />
+        <mxCell id="cap-name-1" value="Solution Architecture" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#666666;fontStyle=1;fontSize=12;align=left" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="350" y="165" width="200" height="50" parent="cap-name-1" />
+        <mxCell id="cap-current-1" value="Current: L3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="570" y="165" width="120" height="50" parent="cap-current-1" />
+        <mxCell id="cap-target-1" value="Target: L4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-target-state" />
+        <mxGeometry as="geometry" x="710" y="165" width="120" height="50" parent="cap-target-1" />
+        <mxCell id="cap-gap-1" value="Gap: +1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontSize=10;fontStyle=1" vertex="1" parent="layer-gaps" />
+        <mxGeometry as="geometry" x="850" y="175" width="100" height="30" parent="cap-gap-1" />
+        <mxCell id="cap-name-2" value="Business Architecture" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#666666;fontStyle=1;fontSize=12;align=left" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="350" y="230" width="200" height="50" parent="cap-name-2" />
+        <mxCell id="cap-current-2" value="Current: L2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffccbc;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="570" y="230" width="120" height="50" parent="cap-current-2" />
+        <mxCell id="cap-target-2" value="Target: L4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-target-state" />
+        <mxGeometry as="geometry" x="710" y="230" width="120" height="50" parent="cap-target-2" />
+        <mxCell id="cap-gap-2" value="Gap: +2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontSize=10;fontStyle=1" vertex="1" parent="layer-gaps" />
+        <mxGeometry as="geometry" x="850" y="240" width="100" height="30" parent="cap-gap-2" />
+        <mxCell id="cap-name-3" value="Data Architecture" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#666666;fontStyle=1;fontSize=12;align=left" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="350" y="295" width="200" height="50" parent="cap-name-3" />
+        <mxCell id="cap-current-3" value="Current: L2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffccbc;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="570" y="295" width="120" height="50" parent="cap-current-3" />
+        <mxCell id="cap-target-3" value="Target: L3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-target-state" />
+        <mxGeometry as="geometry" x="710" y="295" width="120" height="50" parent="cap-target-3" />
+        <mxCell id="cap-gap-3" value="Gap: +1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontSize=10;fontStyle=1" vertex="1" parent="layer-gaps" />
+        <mxGeometry as="geometry" x="850" y="305" width="100" height="30" parent="cap-gap-3" />
+        <mxCell id="cap-name-4" value="Application Architecture" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#666666;fontStyle=1;fontSize=12;align=left" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="350" y="360" width="200" height="50" parent="cap-name-4" />
+        <mxCell id="cap-current-4" value="Current: L3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="570" y="360" width="120" height="50" parent="cap-current-4" />
+        <mxCell id="cap-target-4" value="Target: L5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-target-state" />
+        <mxGeometry as="geometry" x="710" y="360" width="120" height="50" parent="cap-target-4" />
+        <mxCell id="cap-gap-4" value="Gap: +2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontSize=10;fontStyle=1" vertex="1" parent="layer-gaps" />
+        <mxGeometry as="geometry" x="850" y="370" width="100" height="30" parent="cap-gap-4" />
+        <mxCell id="cap-name-5" value="Technology Architecture" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#666666;fontStyle=1;fontSize=12;align=left" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="350" y="425" width="200" height="50" parent="cap-name-5" />
+        <mxCell id="cap-current-5" value="Current: L3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="570" y="425" width="120" height="50" parent="cap-current-5" />
+        <mxCell id="cap-target-5" value="Target: L4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-target-state" />
+        <mxGeometry as="geometry" x="710" y="425" width="120" height="50" parent="cap-target-5" />
+        <mxCell id="cap-gap-5" value="Gap: +1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontSize=10;fontStyle=1" vertex="1" parent="layer-gaps" />
+        <mxGeometry as="geometry" x="850" y="435" width="100" height="30" parent="cap-gap-5" />
+        <mxCell id="cap-name-6" value="Architecture Governance" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#666666;fontStyle=1;fontSize=12;align=left" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="350" y="490" width="200" height="50" parent="cap-name-6" />
+        <mxCell id="cap-current-6" value="Current: L2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffccbc;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="570" y="490" width="120" height="50" parent="cap-current-6" />
+        <mxCell id="cap-target-6" value="Target: L3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-target-state" />
+        <mxGeometry as="geometry" x="710" y="490" width="120" height="50" parent="cap-target-6" />
+        <mxCell id="cap-gap-6" value="Gap: +1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontSize=10;fontStyle=1" vertex="1" parent="layer-gaps" />
+        <mxGeometry as="geometry" x="850" y="500" width="100" height="30" parent="cap-gap-6" />
+        <mxCell id="cap-name-7" value="Standards Management" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#666666;fontStyle=1;fontSize=12;align=left" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="350" y="555" width="200" height="50" parent="cap-name-7" />
+        <mxCell id="cap-current-7" value="Current: L1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffccbc;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="570" y="555" width="120" height="50" parent="cap-current-7" />
+        <mxCell id="cap-target-7" value="Target: L3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-target-state" />
+        <mxGeometry as="geometry" x="710" y="555" width="120" height="50" parent="cap-target-7" />
+        <mxCell id="cap-gap-7" value="Gap: +2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontSize=10;fontStyle=1" vertex="1" parent="layer-gaps" />
+        <mxGeometry as="geometry" x="850" y="565" width="100" height="30" parent="cap-gap-7" />
+        <mxCell id="cap-name-8" value="Portfolio Management" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#666666;fontStyle=1;fontSize=12;align=left" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="350" y="620" width="200" height="50" parent="cap-name-8" />
+        <mxCell id="cap-current-8" value="Current: L2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffccbc;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="570" y="620" width="120" height="50" parent="cap-current-8" />
+        <mxCell id="cap-target-8" value="Target: L4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-target-state" />
+        <mxGeometry as="geometry" x="710" y="620" width="120" height="50" parent="cap-target-8" />
+        <mxCell id="cap-gap-8" value="Gap: +2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontSize=10;fontStyle=1" vertex="1" parent="layer-gaps" />
+        <mxGeometry as="geometry" x="850" y="630" width="100" height="30" parent="cap-gap-8" />
+        <mxCell id="cap-name-9" value="Change Management" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#666666;fontStyle=1;fontSize=12;align=left" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="350" y="685" width="200" height="50" parent="cap-name-9" />
+        <mxCell id="cap-current-9" value="Current: L3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-current-state" />
+        <mxGeometry as="geometry" x="570" y="685" width="120" height="50" parent="cap-current-9" />
+        <mxCell id="cap-target-9" value="Target: L4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#666666;fontSize=11" vertex="1" parent="layer-target-state" />
+        <mxGeometry as="geometry" x="710" y="685" width="120" height="50" parent="cap-target-9" />
+        <mxCell id="cap-gap-9" value="Gap: +1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontSize=10;fontStyle=1" vertex="1" parent="layer-gaps" />
+        <mxGeometry as="geometry" x="850" y="695" width="100" height="30" parent="cap-gap-9" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="migration-roadmap" name="Migration Roadmap">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="layer-timeline" value="Timeline" parent="0" />
+        <mxCell id="layer-initiatives" value="Initiatives" parent="0" />
+        <mxCell id="layer-dependencies" value="Dependencies" parent="0" />
+        <mxCell id="roadmap-title" value="Architecture Migration Roadmap" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1" vertex="1" parent="layer-timeline" />
+        <mxGeometry as="geometry" x="350" y="30" width="469" height="40" parent="roadmap-title" />
+        <mxCell id="quarter-0" value="Q1 2025" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1976D2;fontStyle=1;fontSize=14" vertex="1" parent="layer-timeline" />
+        <mxGeometry as="geometry" x="100" y="100" width="220" height="40" parent="quarter-0" />
+        <mxCell id="quarter-1" value="Q2 2025" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1976D2;fontStyle=1;fontSize=14" vertex="1" parent="layer-timeline" />
+        <mxGeometry as="geometry" x="350" y="100" width="220" height="40" parent="quarter-1" />
+        <mxCell id="quarter-2" value="Q3 2025" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1976D2;fontStyle=1;fontSize=14" vertex="1" parent="layer-timeline" />
+        <mxGeometry as="geometry" x="600" y="100" width="220" height="40" parent="quarter-2" />
+        <mxCell id="quarter-3" value="Q4 2025" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1976D2;fontStyle=1;fontSize=14" vertex="1" parent="layer-timeline" />
+        <mxGeometry as="geometry" x="850" y="100" width="220" height="40" parent="quarter-3" />
+        <mxCell id="initiative-0" value="Foundation Phase:\nEA Framework Setup" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#666666;fontSize=11;fontStyle=1" vertex="1" parent="layer-initiatives" />
+        <mxGeometry as="geometry" x="100" y="180" width="220" height="80" parent="initiative-0" />
+        <mxCell id="initiative-1" value="Assessment:\nCurrent State Analysis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#666666;fontSize=11;fontStyle=1" vertex="1" parent="layer-initiatives" />
+        <mxGeometry as="geometry" x="100" y="300" width="220" height="80" parent="initiative-1" />
+        <mxCell id="initiative-2" value="Target Architecture:\nBusiness and Data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#666666;fontSize=11;fontStyle=1" vertex="1" parent="layer-initiatives" />
+        <mxGeometry as="geometry" x="350" y="420" width="220" height="80" parent="initiative-2" />
+        <mxCell id="initiative-3" value="Target Architecture:\nApplication and Tech" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1C4E9;strokeColor=#666666;fontSize=11;fontStyle=1" vertex="1" parent="layer-initiatives" />
+        <mxGeometry as="geometry" x="350" y="540" width="220" height="80" parent="initiative-3" />
+        <mxCell id="initiative-4" value="Gap Analysis and\nMigration Planning" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#666666;fontSize=11;fontStyle=1" vertex="1" parent="layer-initiatives" />
+        <mxGeometry as="geometry" x="600" y="180" width="220" height="80" parent="initiative-4" />
+        <mxCell id="initiative-5" value="Implementation\nPhase 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#666666;fontSize=11;fontStyle=1" vertex="1" parent="layer-initiatives" />
+        <mxGeometry as="geometry" x="600" y="300" width="220" height="80" parent="initiative-5" />
+        <mxCell id="initiative-6" value="Implementation\nPhase 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#666666;fontSize=11;fontStyle=1" vertex="1" parent="layer-initiatives" />
+        <mxGeometry as="geometry" x="850" y="420" width="220" height="80" parent="initiative-6" />
+        <mxCell id="initiative-7" value="Governance and\nContinuous Improvement" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#666666;fontSize=11;fontStyle=1" vertex="1" parent="layer-initiatives" />
+        <mxGeometry as="geometry" x="850" y="540" width="220" height="80" parent="initiative-7" />
+        <mxCell id="dep-0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;strokeColor=#666666" edge="1" parent="layer-dependencies" source="initiative-0" target="initiative-1" />
+        <mxGeometry as="geometry" relative="1" parent="dep-0" />
+        <mxCell id="dep-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;strokeColor=#666666" edge="1" parent="layer-dependencies" source="initiative-1" target="initiative-2" />
+        <mxGeometry as="geometry" relative="1" parent="dep-1" />
+        <mxCell id="dep-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;strokeColor=#666666" edge="1" parent="layer-dependencies" source="initiative-1" target="initiative-3" />
+        <mxGeometry as="geometry" relative="1" parent="dep-2" />
+        <mxCell id="dep-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;strokeColor=#666666" edge="1" parent="layer-dependencies" source="initiative-2" target="initiative-4" />
+        <mxGeometry as="geometry" relative="1" parent="dep-3" />
+        <mxCell id="dep-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;strokeColor=#666666" edge="1" parent="layer-dependencies" source="initiative-3" target="initiative-4" />
+        <mxGeometry as="geometry" relative="1" parent="dep-4" />
+        <mxCell id="dep-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;strokeColor=#666666" edge="1" parent="layer-dependencies" source="initiative-4" target="initiative-5" />
+        <mxGeometry as="geometry" relative="1" parent="dep-5" />
+        <mxCell id="dep-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;strokeColor=#666666" edge="1" parent="layer-dependencies" source="initiative-5" target="initiative-6" />
+        <mxGeometry as="geometry" relative="1" parent="dep-6" />
+        <mxCell id="dep-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=classic;endFill=1;strokeColor=#666666" edge="1" parent="layer-dependencies" source="initiative-6" target="initiative-7" />
+        <mxGeometry as="geometry" relative="1" parent="dep-7" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="questionnaire" name="Customer Questionnaire">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="layer-questions" value="Questions" parent="0" />
+        <mxCell id="quest-title" value="TOGAF Strategy Questionnaire" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1" vertex="1" parent="layer-questions" />
+        <mxGeometry as="geometry" x="350" y="30" width="469" height="40" parent="quest-title" />
+        <mxCell id="quest-cat-0" value="Business Context" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#666666;fontStyle=1;fontSize=14" vertex="1" parent="layer-questions" />
+        <mxGeometry as="geometry" x="100" y="100" width="250" height="40" parent="quest-cat-0" />
+        <mxCell id="quest-list-0" value="• What are your key business drivers?\n• What are your strategic goals for the next 3-5 years?\n• What are the main business challenges?" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=top;fontSize=11" vertex="1" parent="layer-questions" />
+        <mxGeometry as="geometry" x="380" y="100" width="700" height="120" parent="quest-list-0" />
+        <mxCell id="quest-cat-1" value="Current Architecture" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#666666;fontStyle=1;fontSize=14" vertex="1" parent="layer-questions" />
+        <mxGeometry as="geometry" x="100" y="260" width="250" height="40" parent="quest-cat-1" />
+        <mxCell id="quest-list-1" value="• What is your current architecture maturity level?\n• What documentation exists for current architecture?\n• What are the key pain points in current architecture?" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=top;fontSize=11" vertex="1" parent="layer-questions" />
+        <mxGeometry as="geometry" x="380" y="260" width="700" height="120" parent="quest-list-1" />
+        <mxCell id="quest-cat-2" value="Target State" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#666666;fontStyle=1;fontSize=14" vertex="1" parent="layer-questions" />
+        <mxGeometry as="geometry" x="100" y="420" width="250" height="40" parent="quest-cat-2" />
+        <mxCell id="quest-list-2" value="• What are your architecture principles?\n• What capabilities need to be developed?\n• What technology trends are you considering?" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=top;fontSize=11" vertex="1" parent="layer-questions" />
+        <mxGeometry as="geometry" x="380" y="420" width="700" height="120" parent="quest-list-2" />
+        <mxCell id="quest-cat-3" value="Governance and Resources" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#666666;fontStyle=1;fontSize=14" vertex="1" parent="layer-questions" />
+        <mxGeometry as="geometry" x="100" y="580" width="250" height="40" parent="quest-cat-3" />
+        <mxCell id="quest-list-3" value="• Who are the key stakeholders?\n• What is the budget for transformation?\n• What governance processes exist?" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=top;fontSize=11" vertex="1" parent="layer-questions" />
+        <mxGeometry as="geometry" x="380" y="580" width="700" height="120" parent="quest-list-3" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

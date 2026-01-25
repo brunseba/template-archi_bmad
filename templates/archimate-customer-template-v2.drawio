@@ -1,0 +1,472 @@
+<mxfile host="app.diagrams.net" modified="2026-01-24T14:00:00.000Z" agent="Archi Template Enhanced" version="22.0.0" type="device">
+  <diagram name="Strategy Layer" id="strategy">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <!-- Layer 0: Background/Guide -->
+        <object label="" id="layer-guide">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="guide-bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=none;opacity=30;" vertex="1" parent="layer-guide">
+          <mxGeometry width="1169" height="827" as="geometry"/>
+        </mxCell>
+        <mxCell id="guide-title" value="Strategy Layer - Use layers panel (View → Layers) to toggle visibility" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2;opacity=60;" vertex="1" parent="layer-guide">
+          <mxGeometry x="10" y="10" width="500" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 1: Motivation Elements -->
+        <object label="Motivation Elements" id="layer-motivation">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="strat-title-1" value="MOTIVATION ELEMENTS" style="text;html=1;strokeColor=none;fillColor=#FFE599;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-motivation">
+          <mxGeometry x="40" y="80" width="250" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="stakeholder" value="Stakeholder&#xa;[Name/Role]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-motivation">
+          <mxGeometry x="80" y="140" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="driver" value="Driver&#xa;[Business Driver]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-motivation">
+          <mxGeometry x="260" y="140" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="assessment" value="Assessment&#xa;[Analysis Result]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-motivation">
+          <mxGeometry x="440" y="140" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="goal" value="Goal&#xa;[Strategic Goal]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-motivation">
+          <mxGeometry x="80" y="260" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="outcome" value="Outcome&#xa;[Expected Result]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-motivation">
+          <mxGeometry x="260" y="260" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="principle" value="Principle&#xa;[Guiding Principle]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-motivation">
+          <mxGeometry x="440" y="260" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="requirement" value="Requirement&#xa;[Requirement]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-motivation">
+          <mxGeometry x="80" y="380" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="constraint" value="Constraint&#xa;[Constraint]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-motivation">
+          <mxGeometry x="260" y="380" width="140" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 2: Strategy Elements -->
+        <object label="Strategy Elements" id="layer-strategy">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="strat-title-2" value="STRATEGY ELEMENTS" style="text;html=1;strokeColor=none;fillColor=#FFF4C3;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-strategy">
+          <mxGeometry x="680" y="80" width="250" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="resource" value="Resource&#xa;[Resource Name]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4C3;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-strategy">
+          <mxGeometry x="720" y="140" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="capability" value="Capability&#xa;[Capability Name]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4C3;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-strategy">
+          <mxGeometry x="900" y="140" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="value-stream" value="Value Stream&#xa;[Value Stream]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4C3;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-strategy">
+          <mxGeometry x="720" y="260" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="course-action" value="Course of Action&#xa;[Strategic Initiative]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4C3;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-strategy">
+          <mxGeometry x="900" y="260" width="140" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 3: Relationships -->
+        <object label="Relationships" id="layer-relationships">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="rel-1" value="influences" style="endArrow=open;endFill=0;dashed=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#666666;" edge="1" parent="layer-relationships" source="driver" target="goal">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel-2" value="realizes" style="endArrow=open;endFill=0;dashed=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#666666;" edge="1" parent="layer-relationships" source="outcome" target="goal">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 4: Annotations/Notes -->
+        <object label="Notes &amp; Annotations" id="layer-notes">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="note-1" value="Double-click elements to edit&#xa;Drag to reposition&#xa;Use connection tools to create relationships" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#ffffcc;strokeColor=#d6b656;size=10;fontSize=10;align=left;verticalAlign=top;spacingLeft=5;spacingTop=5;" vertex="1" parent="layer-notes">
+          <mxGeometry x="40" y="520" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="note-legend" value="LEGEND&#xa;&#xa;🟡 Motivation Elements (goals, drivers)&#xa;🟨 Strategy Elements (resources, capabilities)&#xa;Dashed lines = soft relationships&#xa;Solid lines = hard relationships" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff4e6;strokeColor=#d6b656;size=10;fontSize=10;align=left;verticalAlign=top;spacingLeft=5;spacingTop=5;fontStyle=1" vertex="1" parent="layer-notes">
+          <mxGeometry x="40" y="640" width="280" height="120" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  
+  <diagram name="Business Layer" id="business">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Layer 0: Background -->
+        <object label="Background" id="layer-bg">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="bg-title" value="Business Layer - Toggle layers in View → Layers menu" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2;opacity=60;" vertex="1" parent="layer-bg">
+          <mxGeometry x="10" y="10" width="500" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 1: Active Structure (Actors & Roles) -->
+        <object label="Actors &amp; Roles" id="layer-actors">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="bus-title-1" value="ACTIVE STRUCTURE ELEMENTS" style="text;html=1;strokeColor=none;fillColor=#FFE6CC;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-actors">
+          <mxGeometry x="40" y="60" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor" value="Business Actor&#xa;[Organization Unit]" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-actors">
+          <mxGeometry x="80" y="120" width="160" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="role" value="Business Role&#xa;[Role Name]" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-actors">
+          <mxGeometry x="280" y="120" width="160" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="collaboration" value="Business Collaboration&#xa;[Collaboration]" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-actors">
+          <mxGeometry x="480" y="120" width="160" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="interface" value="Business Interface&#xa;[Interface]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-actors">
+          <mxGeometry x="680" y="120" width="160" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 2: Behavior Elements (Processes & Functions) -->
+        <object label="Processes &amp; Functions" id="layer-behavior">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="bus-title-2" value="BEHAVIOR ELEMENTS" style="text;html=1;strokeColor=none;fillColor=#FFDAB9;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-behavior">
+          <mxGeometry x="40" y="250" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="process" value="Business Process&#xa;[Process Name]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFDAB9;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-behavior">
+          <mxGeometry x="80" y="310" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="function" value="Business Function&#xa;[Function Name]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFDAB9;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-behavior">
+          <mxGeometry x="280" y="310" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="interaction" value="Business Interaction&#xa;[Interaction]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFDAB9;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-behavior">
+          <mxGeometry x="480" y="310" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="event" value="Business Event&#xa;[Event Name]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFDAB9;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-behavior">
+          <mxGeometry x="680" y="310" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="service" value="Business Service&#xa;[Service Name]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;strokeWidth=3;fontStyle=1" vertex="1" parent="layer-behavior">
+          <mxGeometry x="880" y="310" width="160" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 3: Passive Structure (Objects & Data) -->
+        <object label="Objects &amp; Data" id="layer-objects">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="bus-title-3" value="PASSIVE STRUCTURE ELEMENTS" style="text;html=1;strokeColor=none;fillColor=#F5DEB3;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-objects">
+          <mxGeometry x="40" y="440" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="object" value="Business Object&#xa;[Data Object]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5DEB3;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-objects">
+          <mxGeometry x="80" y="500" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="contract" value="Contract&#xa;[Agreement]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5DEB3;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-objects">
+          <mxGeometry x="280" y="500" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="representation" value="Representation&#xa;[Document/Report]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5DEB3;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-objects">
+          <mxGeometry x="480" y="500" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="product" value="Product&#xa;[Product/Service]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5DEB3;strokeColor=#d79b00;fontStyle=1;strokeWidth=3" vertex="1" parent="layer-objects">
+          <mxGeometry x="680" y="500" width="160" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 4: Relationships -->
+        <object label="Relationships" id="layer-relationships">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="rel-assign" value="assigned to" style="endArrow=open;endFill=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;strokeColor=#666666;" edge="1" parent="layer-relationships" source="role" target="process">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel-realize" value="realizes" style="endArrow=open;endFill=0;dashed=1;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#666666;" edge="1" parent="layer-relationships" source="process" target="service">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 5: Annotations -->
+        <object label="Notes" id="layer-notes">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="note-layers" value="LAYER USAGE TIPS:&#xa;&#xa;• Toggle layers on/off to focus&#xa;• Lock layers to prevent edits&#xa;• Rename layers for your use case&#xa;• Duplicate layers for variants&#xa;• Export specific layers only" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#ffffcc;strokeColor=#d6b656;size=12;fontSize=10;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;fontStyle=1" vertex="1" parent="layer-notes">
+          <mxGeometry x="40" y="640" width="250" height="150" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  
+  <diagram name="Application Layer" id="application">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Layer 0: Background -->
+        <object label="Background" id="layer-bg">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="app-guide" value="Application Layer - Use layers to separate Current vs Target state" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2;opacity=60;" vertex="1" parent="layer-bg">
+          <mxGeometry x="10" y="10" width="500" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 1: Current State Applications -->
+        <object label="Current State" id="layer-current">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="app-title-current" value="CURRENT STATE - APPLICATION COMPONENTS" style="text;html=1;strokeColor=#0277BD;fillColor=#B3E5FC;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-current">
+          <mxGeometry x="40" y="60" width="400" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="app-current-1" value="Legacy System 1&#xa;[Current Application]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;fontStyle=1" vertex="1" parent="layer-current">
+          <mxGeometry x="80" y="120" width="180" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="app-current-2" value="Legacy System 2&#xa;[Current Application]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;fontStyle=1" vertex="1" parent="layer-current">
+          <mxGeometry x="300" y="120" width="180" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="app-current-3" value="Current Database&#xa;[Existing Data Store]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0277BD;fontStyle=1" vertex="1" parent="layer-current">
+          <mxGeometry x="520" y="120" width="180" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 2: Target State Applications -->
+        <object label="Target State" id="layer-target">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="app-title-target" value="TARGET STATE - FUTURE APPLICATIONS" style="text;html=1;strokeColor=#0277BD;fillColor=#81D4FA;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-target">
+          <mxGeometry x="40" y="260" width="400" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="app-target-1" value="New System&#xa;[Target Application]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#81D4FA;strokeColor=#01579B;fontStyle=1;strokeWidth=2" vertex="1" parent="layer-target">
+          <mxGeometry x="80" y="320" width="180" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="app-target-2" value="Cloud Service&#xa;[SaaS Solution]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#81D4FA;strokeColor=#01579B;fontStyle=1;strokeWidth=2" vertex="1" parent="layer-target">
+          <mxGeometry x="300" y="320" width="180" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="app-target-3" value="Modern Data Platform&#xa;[Cloud Database]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#01579B;fontStyle=1;strokeWidth=2" vertex="1" parent="layer-target">
+          <mxGeometry x="520" y="320" width="180" height="90" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 3: Application Services -->
+        <object label="Services &amp; Interfaces" id="layer-services">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="app-title-services" value="APPLICATION SERVICES AND INTERFACES" style="text;html=1;strokeColor=none;fillColor=#B3E5FC;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-services">
+          <mxGeometry x="40" y="460" width="400" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="service-1" value="Data Service&#xa;[API Service]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;strokeWidth=2;fontStyle=1" vertex="1" parent="layer-services">
+          <mxGeometry x="80" y="520" width="180" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="interface-1" value="REST API&#xa;[Interface]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;fontStyle=1" vertex="1" parent="layer-services">
+          <mxGeometry x="300" y="520" width="180" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="function-1" value="Business Logic&#xa;[Application Function]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;fontStyle=1" vertex="1" parent="layer-services">
+          <mxGeometry x="520" y="520" width="180" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 4: Integration/Relationships -->
+        <object label="Integration" id="layer-integration">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="int-title" value="INTEGRATION LAYER" style="text;html=1;strokeColor=none;fillColor=#E1F5FE;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-integration">
+          <mxGeometry x="760" y="60" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="integration-1" value="Message Bus&#xa;[Integration Platform]" style="rhombus;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0277BD;fontStyle=1" vertex="1" parent="layer-integration">
+          <mxGeometry x="800" y="140" width="180" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel-flow" value="data flow" style="endArrow=classic;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#0277BD;" edge="1" parent="layer-integration" source="app-current-2" target="integration-1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 5: Notes -->
+        <object label="Documentation" id="layer-docs">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="note-migration" value="MIGRATION STRATEGY:&#xa;&#xa;Phase 1: Deploy integration layer&#xa;Phase 2: Implement new system&#xa;Phase 3: Migrate data&#xa;Phase 4: Decommission legacy&#xa;&#xa;Toggle Current/Target layers to visualize migration path" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff3e0;strokeColor=#0277BD;size=12;fontSize=10;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;fontStyle=1" vertex="1" parent="layer-docs">
+          <mxGeometry x="760" y="320" width="300" height="180" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  
+  <diagram name="Technology Layer" id="technology">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Layer 0: Background -->
+        <object label="Background" id="layer-bg">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="tech-guide" value="Technology Layer - Organize by location/environment using layers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=2;opacity=60;" vertex="1" parent="layer-bg">
+          <mxGeometry x="10" y="10" width="500" height="20" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 1: On-Premise Infrastructure -->
+        <object label="On-Premise" id="layer-onprem">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="tech-title-onprem" value="ON-PREMISE INFRASTRUCTURE" style="text;html=1;strokeColor=#2E7D32;fillColor=#C8E6C9;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-onprem">
+          <mxGeometry x="40" y="60" width="350" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="datacenter" value="Primary Data Center" style="swimlane;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontStyle=1;startSize=30;" vertex="1" parent="layer-onprem">
+          <mxGeometry x="80" y="120" width="500" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="node-1" value="Web Server&#xa;[Production Node]" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontStyle=1" vertex="1" parent="datacenter">
+          <mxGeometry x="30" y="50" width="140" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="node-2" value="App Server&#xa;[Application Node]" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontStyle=1" vertex="1" parent="datacenter">
+          <mxGeometry x="190" y="50" width="140" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="node-3" value="Database Server&#xa;[DB Node]" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontStyle=1" vertex="1" parent="datacenter">
+          <mxGeometry x="350" y="50" width="140" height="100" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 2: Cloud Infrastructure -->
+        <object label="Cloud" id="layer-cloud">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="tech-title-cloud" value="CLOUD INFRASTRUCTURE (AWS/Azure/GCP)" style="text;html=1;strokeColor=#2E7D32;fillColor=#A5D6A7;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-cloud">
+          <mxGeometry x="40" y="360" width="400" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="cloud-region" value="Cloud Region: us-east-1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#1B5E20;fontStyle=1;startSize=30;strokeWidth=2" vertex="1" parent="layer-cloud">
+          <mxGeometry x="80" y="420" width="500" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="cloud-compute" value="Cloud Compute&#xa;[VM/Container]" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#A5D6A7;strokeColor=#1B5E20;fontStyle=1;strokeWidth=2" vertex="1" parent="cloud-region">
+          <mxGeometry x="30" y="50" width="140" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="cloud-service" value="Managed Service&#xa;[PaaS/SaaS]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A5D6A7;strokeColor=#1B5E20;strokeWidth=2;fontStyle=1" vertex="1" parent="cloud-region">
+          <mxGeometry x="190" y="50" width="140" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="cloud-storage" value="Cloud Storage&#xa;[Object Storage]" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#A5D6A7;strokeColor=#1B5E20;fontStyle=1;strokeWidth=2" vertex="1" parent="cloud-region">
+          <mxGeometry x="350" y="50" width="140" height="100" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 3: Network Layer -->
+        <object label="Network" id="layer-network">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="tech-title-network" value="NETWORK AND COMMUNICATION" style="text;html=1;strokeColor=none;fillColor=#C8E6C9;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-network">
+          <mxGeometry x="640" y="60" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="network-1" value="Corporate LAN&#xa;[Internal Network]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontStyle=1" vertex="1" parent="layer-network">
+          <mxGeometry x="680" y="120" width="180" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="network-2" value="VPN Tunnel&#xa;[Secure Connection]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#A5D6A7;strokeColor=#2E7D32;fontStyle=1;dashed=1;dashPattern=8 8" vertex="1" parent="layer-network">
+          <mxGeometry x="680" y="240" width="180" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="device-lb" value="Load Balancer&#xa;[Network Device]" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontStyle=1" vertex="1" parent="layer-network">
+          <mxGeometry x="700" y="360" width="140" height="100" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 4: System Software -->
+        <object label="System Software" id="layer-software">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="software-title" value="SYSTEM SOFTWARE AND PLATFORMS" style="text;html=1;strokeColor=none;fillColor=#E8F5E9;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;spacingLeft=10;" vertex="1" parent="layer-software">
+          <mxGeometry x="640" y="500" width="300" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="os-1" value="Linux Ubuntu 22.04&#xa;[Operating System]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontStyle=1" vertex="1" parent="layer-software">
+          <mxGeometry x="680" y="560" width="180" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="middleware-1" value="Docker/K8s&#xa;[Container Platform]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontStyle=1" vertex="1" parent="layer-software">
+          <mxGeometry x="680" y="650" width="180" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 5: Notes -->
+        <object label="Notes" id="layer-notes">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="note-layers-usage" value="LAYER ORGANIZATION:&#xa;&#xa;• On-Premise layer: Physical datacenter&#xa;• Cloud layer: Cloud infrastructure&#xa;• Network layer: Connectivity&#xa;• Software layer: Platforms &amp; OS&#xa;&#xa;TIP: Hide Cloud layer to view on-prem only, or vice versa" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#ffffcc;strokeColor=#2E7D32;size=12;fontSize=10;align=left;verticalAlign=top;spacingLeft=8;spacingTop=8;fontStyle=1" vertex="1" parent="layer-notes">
+          <mxGeometry x="900" y="120" width="240" height="200" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  
+  <diagram name="Cross-Layer View" id="crosslayer">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Layer 1: Strategy -->
+        <object label="Strategy Layer" id="layer-strategy-view">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="cross-strat-bg" value="STRATEGY LAYER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4C3;strokeColor=#d6b656;fontStyle=1;fontSize=12;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;opacity=50;" vertex="1" parent="layer-strategy-view">
+          <mxGeometry x="40" y="60" width="1080" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross-goal" value="Business Goal" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-strategy-view">
+          <mxGeometry x="100" y="90" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross-capability" value="Capability" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4C3;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="layer-strategy-view">
+          <mxGeometry x="280" y="90" width="120" height="60" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 2: Business -->
+        <object label="Business Layer" id="layer-business-view">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="cross-bus-bg" value="BUSINESS LAYER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontStyle=1;fontSize=12;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;opacity=50;" vertex="1" parent="layer-business-view">
+          <mxGeometry x="40" y="200" width="1080" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross-actor" value="Business Actor" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-business-view">
+          <mxGeometry x="100" y="240" width="120" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross-process" value="Business Process" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontStyle=1" vertex="1" parent="layer-business-view">
+          <mxGeometry x="280" y="240" width="120" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross-service" value="Business Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFDAB9;strokeColor=#d79b00;strokeWidth=2;fontStyle=1" vertex="1" parent="layer-business-view">
+          <mxGeometry x="460" y="240" width="120" height="70" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 3: Application -->
+        <object label="Application Layer" id="layer-app-view">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="cross-app-bg" value="APPLICATION LAYER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;fontStyle=1;fontSize=12;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;opacity=50;" vertex="1" parent="layer-app-view">
+          <mxGeometry x="40" y="380" width="1080" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross-app-comp" value="Application Component" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;fontStyle=1" vertex="1" parent="layer-app-view">
+          <mxGeometry x="100" y="420" width="140" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross-app-service" value="Application Service" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;strokeWidth=2;fontStyle=1" vertex="1" parent="layer-app-view">
+          <mxGeometry x="300" y="420" width="140" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross-data" value="Data Object" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0277BD;fontStyle=1" vertex="1" parent="layer-app-view">
+          <mxGeometry x="500" y="420" width="140" height="70" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 4: Technology -->
+        <object label="Technology Layer" id="layer-tech-view">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="cross-tech-bg" value="TECHNOLOGY LAYER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontStyle=1;fontSize=12;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;opacity=50;" vertex="1" parent="layer-tech-view">
+          <mxGeometry x="40" y="560" width="1080" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross-node" value="Infrastructure Node" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontStyle=1" vertex="1" parent="layer-tech-view">
+          <mxGeometry x="100" y="600" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="cross-network" value="Network" style="ellipse;whiteSpace=wrap;html=1;fillColor=#A5D6A7;strokeColor=#2E7D32;fontStyle=1" vertex="1" parent="layer-tech-view">
+          <mxGeometry x="300" y="600" width="140" height="80" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 5: Relationships -->
+        <object label="Cross-Layer Relationships" id="layer-xrel">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="xrel-1" value="influences" style="endArrow=open;endFill=0;dashed=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;strokeColor=#666666;" edge="1" parent="layer-xrel" source="cross-goal" target="cross-process">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="xrel-2" value="realizes" style="endArrow=open;endFill=0;dashed=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;strokeColor=#0277BD;" edge="1" parent="layer-xrel" source="cross-process" target="cross-app-service">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="xrel-3" value="serves" style="endArrow=classic;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;strokeColor=#0277BD;" edge="1" parent="layer-xrel" source="cross-app-comp" target="cross-node">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <!-- Layer 6: Guide -->
+        <object label="Instructions" id="layer-guide">
+          <mxCell parent="0"/>
+        </object>
+        <mxCell id="cross-note" value="CROSS-LAYER VIEW&#xa;&#xa;This diagram shows relationships across all ArchiMate layers.&#xa;&#xa;Use individual layer toggles to:&#xa;• Focus on specific layers&#xa;• Hide complexity&#xa;• Create filtered views for stakeholders&#xa;&#xa;Toggle 'Cross-Layer Relationships' to show/hide connections between layers." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff3e0;strokeColor=#666666;size=15;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;fontStyle=1" vertex="1" parent="layer-guide">
+          <mxGeometry x="760" y="60" width="340" height="240" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,150 @@
+<mxfile host="app.diagrams.net" modified="2026-01-24T14:00:00.000Z" agent="Archi Template" version="22.0.0" type="device">
+  <diagram name="Strategy Layer" id="strategy">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="strategy-title" value="Strategy Layer - Customer Information Capture" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="480" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="resource" value="Resource&#xa;[Name]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4C3;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="capability" value="Capability&#xa;[Name]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4C3;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="240" y="120" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="course-action" value="Course of Action&#xa;[Name]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4C3;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="400" y="120" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="stakeholder" value="Stakeholder&#xa;[Name/Role]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="80" y="240" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="driver" value="Driver&#xa;[Business Driver]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="240" y="240" width="120" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="goal" value="Goal&#xa;[Strategic Goal]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFE599;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="400" y="240" width="120" height="60" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Business Layer" id="business">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="business-title" value="Business Layer - Customer Information Capture" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="520" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor" value="Business Actor&#xa;[Customer Name]" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="140" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="role" value="Business Role&#xa;[Role Name]" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="260" y="120" width="140" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="process" value="Business Process&#xa;[Process Name]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="80" y="240" width="140" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="function" value="Business Function&#xa;[Function Name]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="260" y="240" width="140" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="service" value="Business Service&#xa;[Service Name]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFDAB9;strokeColor=#d79b00;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="440" y="180" width="140" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="object" value="Business Object&#xa;[Data Object]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5DEB3;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="80" y="360" width="140" height="70" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Application Layer" id="application">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="app-title" value="Application Layer - Customer Information Capture" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="560" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="component" value="Application Component&#xa;[System Name]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="app-service" value="Application Service&#xa;[Service Name]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="280" y="120" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="interface" value="Application Interface&#xa;[API/Interface]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;" vertex="1" parent="1">
+          <mxGeometry x="480" y="120" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="function-app" value="Application Function&#xa;[Function Name]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;" vertex="1" parent="1">
+          <mxGeometry x="80" y="260" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="data-object" value="Data Object&#xa;[Database/Entity]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0277BD;" vertex="1" parent="1">
+          <mxGeometry x="280" y="260" width="160" height="80" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Technology Layer" id="technology">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="tech-title" value="Technology Layer - Customer Information Capture" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="560" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="node" value="Node&#xa;[Server/Infrastructure]" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#C8E6C9;strokeColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="80" y="120" width="140" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="device" value="Device&#xa;[Hardware]" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;fillColor=#C8E6C9;strokeColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="260" y="120" width="140" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="system-software" value="System Software&#xa;[OS/Platform]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="440" y="120" width="140" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="tech-service" value="Technology Service&#xa;[Infrastructure Service]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="260" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="network" value="Communication Network&#xa;[Network Name]" style="ellipse;whiteSpace=wrap;html=1;fillColor=#A5D6A7;strokeColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="280" y="260" width="160" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="artifact" value="Artifact&#xa;[File/Package]" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#E8F5E9;strokeColor=#2E7D32;" vertex="1" parent="1">
+          <mxGeometry x="480" y="260" width="120" height="80" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Questionnaire Template" id="questionnaire">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="q-title" value="Customer Information Capture Questionnaire" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="640" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="q-section1" value="SECTION 1: BUSINESS CONTEXT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="680" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="q1-1" value="1. Organization Name:&#xa;2. Business Unit/Department:&#xa;3. Key Stakeholders:&#xa;4. Primary Business Goals:&#xa;5. Current Pain Points:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;spacingLeft=20;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="50" y="110" width="660" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="q-section2" value="SECTION 2: BUSINESS PROCESSES" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="240" width="680" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="q2-1" value="1. Core Business Processes:&#xa;2. Process Owners:&#xa;3. Business Services Provided:&#xa;4. Key Business Objects/Data:&#xa;5. Process Dependencies:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;spacingLeft=20;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="50" y="270" width="660" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="q-section3" value="SECTION 3: APPLICATION LANDSCAPE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B3E5FC;strokeColor=#0277BD;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="680" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="q3-1" value="1. Current Applications/Systems:&#xa;2. Application Owners:&#xa;3. Integration Points:&#xa;4. Data Stores:&#xa;5. Critical APIs:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;spacingLeft=20;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="50" y="430" width="660" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="q-section4" value="SECTION 4: INFRASTRUCTURE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontSize=14;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="560" width="680" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="q4-1" value="1. Servers/Nodes:&#xa;2. Network Architecture:&#xa;3. Cloud Services:&#xa;4. Security Components:&#xa;5. Monitoring Tools:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;spacingLeft=20;spacingTop=5;" vertex="1" parent="1">
+          <mxGeometry x="50" y="590" width="660" height="100" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

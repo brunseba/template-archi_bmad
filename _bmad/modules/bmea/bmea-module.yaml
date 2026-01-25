@@ -1,0 +1,191 @@
+module:
+  name: bmea
+  full_name: "BMAD Enterprise Architecture"
+  version: 1.0.0
+  description: "Enterprise Architecture module for BMAD Method integrating TOGAF ADM and ArchiMate frameworks"
+  
+compatibility:
+  bmad_version: ">=6.0.0"
+  togaf_version: "10"
+  archimate_version: "3.2"
+
+dependencies:
+  required:
+    - bmad-core
+  optional:
+    - bmm  # BMad Method - enhanced integration when both present
+
+agents:
+  count: 3
+  list:
+    - name: enterprise-architect
+      description: "TOGAF ADM and ArchiMate specialist for enterprise-wide architecture"
+      workflows: 10
+      
+    - name: business-architect
+      description: "Business capability modeling and value stream mapping specialist"
+      workflows: 7
+      
+    - name: stakeholder-manager
+      description: "Stakeholder engagement and communication planning specialist"
+      workflows: 6
+
+workflows:
+  total: 23
+  categories:
+    ea_initialization:
+      - ea-init
+      - ea-vision
+      - identify-stakeholders
+      
+    strategic_analysis:
+      - assess-current-state
+      - capability-assessment
+      - model-capabilities
+      - analyze-concerns
+      
+    target_architecture:
+      - target-architecture
+      - business-architecture
+      - design-value-streams
+      - map-processes
+      - operating-model
+      
+    transformation:
+      - gap-analysis
+      - ea-roadmap
+      - align-strategy
+      
+    governance:
+      - architecture-governance
+      - compliance-review
+      - change-management
+      
+    stakeholder_management:
+      - plan-communication
+      - create-raci
+      - engagement-strategy
+      - manage-change
+
+templates:
+  count: 20+
+  categories:
+    archimate:
+      - archimate-customer-template-v2.drawio
+      - archimate-layers-guide.md
+      
+    togaf:
+      - opengroup-strategy-template-v2.drawio
+      - opengroup-strategy-template.xlsx
+      - opengroup-presentation.pptx
+      - opengroup-presentation.md
+      
+    ea_documents:
+      - EA-Vision-template.md
+      - Business-Architecture-template.md
+      - Capability-Map-template.md
+      - Architecture-Roadmap-template.md
+      - RAID-Log-template.md
+      - Stakeholder-Register-template.md
+      - Communication-Plan-template.md
+      
+    guides:
+      - togaf-adm-guide.md
+      - archimate-layers-guide.md
+      - archimate-notation-guide.md
+      - ea-tooling-guide.md
+
+data:
+  reference_docs:
+    - togaf-reference.md
+    - archimate-guide.md
+    - ea-best-practices.md
+    - bmad-ea-integration.md
+
+features:
+  - Enterprise architecture vision and planning
+  - TOGAF ADM methodology support
+  - ArchiMate visual modeling
+  - Business capability mapping
+  - Value stream design
+  - Capability maturity assessment
+  - Gap analysis and roadmapping
+  - Architecture governance
+  - Stakeholder management
+  - Integration with BMAD agile workflows
+
+scale_level:
+  bmad_level: 4
+  name: "Enterprise Architecture"
+  description: "Multi-system transformation with organization-wide impact requiring strategic alignment"
+  
+use_cases:
+  - Enterprise digital transformation
+  - Cloud migration planning
+  - Application portfolio rationalization
+  - Operating model redesign
+  - Merger and acquisition integration
+  - Regulatory compliance programs
+  - Technology modernization
+  - Business capability assessment
+
+integration:
+  bmad_phases:
+    analysis:
+      - "TOGAF Preliminary"
+      - "TOGAF Phase A (Vision)"
+      
+    planning:
+      - "TOGAF Phase B (Business Architecture)"
+      - "EA work package definition"
+      
+    solutioning:
+      - "TOGAF Phases C-D (IS/Technology Architecture)"
+      - "Solution architecture within EA constraints"
+      
+    implementation:
+      - "TOGAF Phases E-F (Migration Planning)"
+      - "Implementation with EA context"
+      
+    continuous:
+      - "TOGAF Phases G-H (Governance/Change)"
+      - "EA compliance and evolution"
+
+  context_loading:
+    - EA-Vision.md → All BMAD agents
+    - Architecture-Principles.md → Architect, Dev agents
+    - Technology-Standards.md → Architect, Dev agents
+    - Capability-Map → PM, Analyst agents
+    - NFRs from Maturity-Assessment → All agents
+
+installation:
+  method: "npx bmad-method install"
+  prompt: "Select BMAD Enterprise Architecture (BMEA) module during installation"
+  
+configuration:
+  ea_repository: "docs/ea/"
+  models_directory: "models/"
+  templates_directory: "_bmad/modules/bmea/templates/"
+  data_directory: "_bmad/modules/bmea/data/"
+
+documentation:
+  urls:
+    - "https://docs.bmad-method.org/explanation/enterprise-architecture/"
+    - "https://docs.bmad-method.org/how-to/ea-workflows/"
+    - "https://docs.bmad-method.org/tutorials/enterprise-track/"
+    - "https://docs.bmad-method.org/reference/bmea-module/"
+
+license: MIT
+
+authors:
+  - "BMAD Method Team"
+  - "Enterprise Architecture Integration Team"
+
+tags:
+  - enterprise-architecture
+  - togaf
+  - archimate
+  - capability-modeling
+  - ea-governance
+  - digital-transformation
+  - strategic-planning

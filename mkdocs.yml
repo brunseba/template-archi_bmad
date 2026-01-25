@@ -1,0 +1,150 @@
+site_name: BMAD Enterprise Architecture Template
+site_description: Enterprise Architecture Template using BMAD Method with TOGAF and ArchiMate
+site_author: Enterprise Architecture Team
+site_url: https://your-github-username.github.io/template-archi_bmad/
+
+repo_name: template-archi_bmad
+repo_url: https://github.com/your-github-username/template-archi_bmad
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  palette:
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+
+plugins:
+  - search:
+      lang: en
+  - git-revision-date-localized:
+      enable_creation_date: true
+      type: timeago
+  - git-committers:
+      repository: your-github-username/template-archi_bmad
+      branch: main
+  - with-pdf:
+      author: Enterprise Architecture Team
+      copyright: Copyright © 2026
+      cover_title: BMAD Enterprise Architecture
+      cover_subtitle: Template Documentation
+      output_path: pdf/bmad-ea-documentation.pdf
+      enabled_if_env: ENABLE_PDF_EXPORT
+
+markdown_extensions:
+  # Python Markdown
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - tables
+  
+  # Python Markdown Extensions
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+extra:
+  version:
+    provider: mike
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/your-github-username/template-archi_bmad
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/in/your-profile
+  generator: false
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/extra.js
+  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Overview: getting-started/overview.md
+    - Installation: getting-started/installation.md
+    - Quick Start: getting-started/quickstart.md
+  - BMEA Module:
+    - Introduction: bmea/introduction.md
+    - How to Use BMEA: bmea/howto-use-bmea.md
+    - Agents: bmea/agents.md
+    - Workflows: bmea/workflows.md
+    - Templates: bmea/templates.md
+  - Architecture:
+    - Architecture Vision: architecture/vision.md
+    - Architecture Principles: architecture/principles.md
+    - Capability Map: architecture/capabilities.md
+    - Target Architecture: architecture/target.md
+    - Roadmap: architecture/roadmap.md
+  - Integration:
+    - BMAD Integration: integration/bmad-integration.md
+    - Document Discovery: integration/document-discovery.md
+    - Work Packages: integration/work-packages.md
+  - Reference:
+    - TOGAF ADM: reference/togaf.md
+    - ArchiMate: reference/archimate.md
+    - Glossary: reference/glossary.md
+  - About:
+    - Changelog: about/changelog.md
+    - Contributing: about/contributing.md
+    - License: about/license.md
