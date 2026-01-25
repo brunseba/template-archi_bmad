@@ -607,7 +607,7 @@ The layer organization directly maps to TOGAF ADM workflow:
 - [DrawIO Documentation](https://www.diagrams.net/doc/)
 - [TOGAF 10 Standard](https://pubs.opengroup.org/togaf-standard/)
 - [ArchiMate TOGAF Integration](https://pubs.opengroup.org/archimate3-doc/)
-- Main template README: [README.md](../README.md)
+- Main template README: [README.md](README.md)
 - TOGAF Templates Guide: [OPENGROUP-TEMPLATES.md](OPENGROUP-TEMPLATES.md)
 
 ---

@@ -41,10 +41,10 @@ Detailed guide to TOGAF DrawIO v2 template with 34 layers.
 The **BMEA (BMAD Enterprise Architecture)** module integrates ArchiMate and TOGAF with the BMAD Method:
 
 #### Main BMEA Documentation
-- **[BMEA How-To Guide](../_bmad/modules/bmea/HOWTO-USE-BMEA.md)** - Complete 1,459-line guide to using BMEA
-- **[BMEA Module README](../_bmad/modules/bmea/README.md)** - Module overview and structure
-- **[Integration Guide](../_bmad/modules/bmea/data/integration-guide.md)** - EA-BMAD handoff details
-- **[Document Discovery](../_bmad/modules/bmea/data/document-discovery.md)** - Auto-loading configuration
+- **[BMEA How-To Guide](bmea/howto-use-bmea.md)** - Complete 1,459-line guide to using BMEA
+- **[BMEA Module README](_bmad/modules/bmea/README.md)** - Module overview and structure
+- **[Integration Guide](_bmad/modules/bmea/data/integration-guide.md)** - EA-BMAD handoff details
+- **[Document Discovery](_bmad/modules/bmea/data/document-discovery.md)** - Auto-loading configuration
 
 #### BMEA Components
 - **3 Specialist Agents**: Enterprise Architect, Business Architect, Stakeholder Manager
@@ -55,7 +55,7 @@ The **BMEA (BMAD Enterprise Architecture)** module integrates ArchiMate and TOGA
 ## 🚀 Quick Start
 
 ### For ArchiMate Modeling
-1. Read [Main README](../README.md) for overview
+1. Read [Main README](README.md) for overview
 2. Review [DRAWIO-LAYERS-GUIDE.md](DRAWIO-LAYERS-GUIDE.md)
 3. Open `../templates/archimate-customer-template-v2.drawio`
 4. Start modeling your enterprise architecture
@@ -67,7 +67,7 @@ The **BMEA (BMAD Enterprise Architecture)** module integrates ArchiMate and TOGA
 4. Follow TOGAF ADM phases
 
 ### For BMEA Module
-1. Read [BMEA How-To Guide](../_bmad/modules/bmea/HOWTO-USE-BMEA.md)
+1. Read [BMEA How-To Guide](bmea/howto-use-bmea.md)
 2. Load Enterprise Architect agent: `@enterprise-architect`
 3. Run initialization workflow: `*ea-init`
 4. Follow sequential EA workflows
@@ -127,15 +127,15 @@ template-archi_bmad/
 - Use for: Strategic EA planning → agile implementation
 
 ### Capability Assessment
-- Guide: [BMEA How-To Guide](../_bmad/modules/bmea/HOWTO-USE-BMEA.md) - Section 5
-- Workflow: `../_bmad/modules/bmea/workflows/2-strategic-analysis/capability-assessment.md`
-- Template: `../_bmad/modules/bmea/templates/ea-templates/Capability-Map-template.md`
+- Guide: [BMEA How-To Guide](bmea/howto-use-bmea.md) - Section 5
+- Workflow: `_bmad/modules/bmea/workflows/2-strategic-analysis/capability-assessment.md`
+- Template: `_bmad/modules/bmea/templates/ea-templates/Capability-Map-template.md`
 - Use for: Business capability maturity assessment
 
 ### Migration Planning
 - Guide: [OPENGROUP-DRAWIO-LAYERS-GUIDE.md](OPENGROUP-DRAWIO-LAYERS-GUIDE.md) - Migration Roadmap tab
-- Workflow: `../_bmad/modules/bmea/workflows/4-transformation/ea-roadmap.md`
-- Template: `../_bmad/modules/bmea/templates/ea-templates/Architecture-Roadmap-template.md`
+- Workflow: `_bmad/modules/bmea/workflows/4-transformation/ea-roadmap.md`
+- Template: `_bmad/modules/bmea/templates/ea-templates/Architecture-Roadmap-template.md`
 - Use for: Transformation roadmap and work package planning
 
 ## 🔗 External Resources

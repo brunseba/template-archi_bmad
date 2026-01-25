@@ -400,7 +400,7 @@ Location: `_bmad/modules/bmea/templates/togaf/`
 - **opengroup-strategy-presentation.pptx**: TOGAF PowerPoint
   - 10 slides for stakeholder presentations
 
-See [main documentation](../../README.md) for complete visual template details.
+See [main documentation](../README.md) for complete visual template details.
 
 ---
 

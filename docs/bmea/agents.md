@@ -514,9 +514,9 @@ Agents validate:
 ## Next Steps
 
 1. **Choose Your Agent**:
-   - New EA program? → [Enterprise Architect](../../_bmad/modules/bmea/agents/enterprise-architect.md)
-   - Capability assessment? → [Business Architect](../../_bmad/modules/bmea/agents/business-architect.md)
-   - Stakeholder management? → [Stakeholder Manager](../../_bmad/modules/bmea/agents/stakeholder-manager.md)
+   - New EA program? → [Enterprise Architect](_bmad/modules/bmea/agents/enterprise-architect.md)
+   - Capability assessment? → [Business Architect](_bmad/modules/bmea/agents/business-architect.md)
+   - Stakeholder management? → [Stakeholder Manager](_bmad/modules/bmea/agents/stakeholder-manager.md)
 
 2. **Load and Run**:
    ```bash
