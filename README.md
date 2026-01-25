@@ -683,38 +683,49 @@ BMEA extends the BMAD Method with enterprise architecture capabilities, enabling
   - Business Architect (Capability modeling & value streams)
   - Stakeholder Manager (Engagement & communication)
 
-- **23+ EA Workflows** covering:
-  - EA initialization and vision
-  - Current state assessment
-  - Capability maturity evaluation
-  - Target architecture design
-  - Gap analysis and roadmapping
-  - Architecture governance
-  - Stakeholder management
+- **7 Core EA Workflows** covering:
+  - EA initialization (`ea-init`)
+  - Architecture vision (`ea-vision`)
+  - Capability assessment (`capability-assessment`)
+  - Business architecture design (`business-architecture`)
+  - Target architecture design (`target-architecture`)
+  - Gap analysis (`gap-analysis`)
+  - EA roadmap and migration planning (`ea-roadmap`)
 
-- **Template Integration**:
-  - All ArchiMate and TOGAF templates from this repository
-  - Linked into BMEA module structure
+- **10 EA Document Templates**:
+  - EA Vision, Architecture Principles, Governance Framework
+  - Business Architecture, Capability Map, Architecture Roadmap
+  - Stakeholder Register, RAID Log, ADR, Requirements
+
+- **ArchiMate & TOGAF Template Integration**:
+  - All templates from this repository linked into BMEA module
   - Ready for use in EA workflows
+  - Complete visual modeling support
 
-#### Getting Started with BMEA
+#### Quick Start with BMEA
 
-1. **Installation**:
+1. **Read the How-To Guide**:
    ```bash
-   npx bmad-method install
-   # Select "Enterprise Architecture (BMEA)" during installation
+   # Complete guide to using BMEA
+   cat _bmad/modules/bmea/HOWTO-USE-BMEA.md
    ```
 
 2. **Initialize EA Program**:
    ```bash
    # Load Enterprise Architect agent
-   /enterprise-architect
+   @enterprise-architect
    
-   # Initialize EA program
+   # Run EA initialization workflow
    *ea-init
    ```
 
-3. **Follow EA Track**: The module guides you through TOGAF ADM phases with BMAD integration
+3. **Follow Sequential Workflows**:
+   - Phase 1: `ea-init` → `ea-vision` (2-7 weeks)
+   - Phase 2: `capability-assessment` (2-4 weeks)
+   - Phase 3: `business-architecture` → `target-architecture` (8-14 weeks)
+   - Phase 4: `gap-analysis` → `ea-roadmap` (8-12 weeks)
+
+4. **Hand Off to BMAD**: Work packages (WP-XX) become PRDs for agile implementation
 
 #### Use Cases
 
@@ -729,20 +740,41 @@ BMEA extends the BMAD Method with enterprise architecture capabilities, enabling
 
 #### Documentation
 
-- **[BMAD Integration Plan](BMAD-INTEGRATION-PLAN.md)** - Complete integration strategy and roadmap
-- **[BMEA Module README](_bmad/modules/bmea/README.md)** - Detailed module documentation
-- **[BMAD Method Docs](https://docs.bmad-method.org/)** - Official BMAD documentation
+- **[How to Use BMEA](_bmad/modules/bmea/HOWTO-USE-BMEA.md)** - Complete 1,459-line how-to guide
+- **[BMEA Module README](_bmad/modules/bmea/README.md)** - Module overview and structure
+- **[BMAD Integration Plan](BMAD-INTEGRATION-PLAN.md)** - Integration strategy and roadmap
+- **[Integration Guide](_bmad/modules/bmea/data/integration-guide.md)** - EA-BMAD handoff details
+- **[Document Discovery](_bmad/modules/bmea/data/document-discovery.md)** - Auto-loading configuration
+
+#### Module Statistics
+
+- **Total Lines**: 11,884+ (production-ready)
+- **3 Agents**: 978 lines
+- **7 Workflows**: 4,397 lines
+- **10 EA Templates**: 5,056 lines
+- **Integration Framework**: 1,453 lines
 
 #### Integration Architecture
 
 ```
-Business Goal → Capability → Work Package → PRD → Epic → Story → Code
-      ↓              ↓              ↓           ↓       ↓      ↓      ↓
-   BMEA EA      BMEA EA       BMEA → BMAD    BMAD   BMAD   BMAD   BMAD
-   Agent        Agent         Handoff        PM     SM     Dev    Dev
+Business Goal → Capability Gap → Work Package (WP-XX)
+      ↓              ↓                    ↓
+   BMEA EA       BMEA EA            BMEA → BMAD Handoff
+   Agent         Agent                    ↓
+                                    PRD-XX (PM Agent)
+                                          ↓
+                                    Architecture Doc (Architect)
+                                          ↓
+                                    Epics & Stories (Analyst)
+                                          ↓
+                                    Sprint Planning (SM)
+                                          ↓
+                                    Implementation (Dev/QA)
+                                          ↓
+                                    Deployment → Gap Closed
 ```
 
-The BMEA module provides the strategic EA layer (left side) while seamlessly handing off to standard BMAD agile workflows (right side) for implementation.
+The BMEA module provides the strategic EA layer while seamlessly handing off to standard BMAD agile workflows for implementation. Full traceability is maintained from business goals to deployed code.
 
 ---
 
