@@ -1,0 +1,1 @@
+../../_bmad/modules/bmea/HOWTO-USE-BMEA.md
