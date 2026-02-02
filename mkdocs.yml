@@ -1,10 +1,10 @@
 site_name: BMAD Enterprise Architecture Template
 site_description: Enterprise Architecture Template using BMAD Method with TOGAF and ArchiMate
 site_author: Enterprise Architecture Team
-site_url: https://your-github-username.github.io/template-archi_bmad/
+site_url: https://brunseba.github.io/template-archi_bmad/
 
 repo_name: template-archi_bmad
-repo_url: https://github.com/your-github-username/template-archi_bmad
+repo_url: https://github.com/brunseba/template-archi_bmad
 edit_uri: edit/main/docs/
 
 theme:
@@ -49,7 +49,7 @@ plugins:
       enable_creation_date: true
       type: timeago
   - git-committers:
-      repository: your-github-username/template-archi_bmad
+      repository: brunseba/template-archi_bmad
       branch: main
   - with-pdf:
       author: Enterprise Architecture Team
@@ -106,9 +106,9 @@ extra:
     provider: mike
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/your-github-username/template-archi_bmad
+      link: https://github.com/brunseba/template-archi_bmad
     - icon: fontawesome/brands/linkedin
-      link: https://linkedin.com/in/your-profile
+      link: https://linkedin.com/in/brunseba
   generator: false
 
 extra_css:
@@ -143,6 +143,7 @@ nav:
   - Reference:
     - TOGAF ADM: reference/togaf.md
     - ArchiMate: reference/archimate.md
+    - BMAD Methodology: reference/bmad-methodology.md
     - Glossary: reference/glossary.md
   - About:
     - Changelog: about/changelog.md
