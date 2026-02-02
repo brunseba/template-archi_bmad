@@ -1,0 +1,2915 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Enterprise Architecture Template using BMAD Method with TOGAF and ArchiMate">
+      
+      
+        <meta name="author" content="Enterprise Architecture Team">
+      
+      
+        <link rel="canonical" href="https://your-github-username.github.io/template-archi_bmad/OPENGROUP-DRAWIO-LAYERS-GUIDE/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>TOGAF/Open Group DrawIO Layers Guide - BMAD Enterprise Architecture Template</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/timeago.css">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#togafopen-group-drawio-layers-guide" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="BMAD Enterprise Architecture Template" class="md-header__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            BMAD Enterprise Architecture Template
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              TOGAF/Open Group DrawIO Layers Guide
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../getting-started/overview/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../bmea/introduction/" class="md-tabs__link">
+          
+  
+  
+  BMEA Module
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../architecture/vision/" class="md-tabs__link">
+          
+  
+  
+  Architecture
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../integration/bmad-integration/" class="md-tabs__link">
+          
+  
+  
+  Integration
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../reference/togaf/" class="md-tabs__link">
+          
+  
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../about/changelog/" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="BMAD Enterprise Architecture Template" class="md-nav__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    BMAD Enterprise Architecture Template
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMEA Module
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    BMEA Module
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bmea/introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bmea/howto-use-bmea/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to Use BMEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bmea/agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bmea/workflows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bmea/templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/capabilities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Capability Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/target/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Target Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/bmad-integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMAD Integration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/document-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Document Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/work-packages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Work Packages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/togaf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TOGAF ADM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/archimate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ArchiMate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about/changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about/contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about/license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Overview">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-use-layers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why Use Layers?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#template-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Template Structure
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Template Structure">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#version-comparison" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Version Comparison
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tab-by-tab-layer-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab-by-Tab Layer Guide
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tab-by-Tab Layer Guide">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tab-1-togaf-adm-cycle-7-layers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab 1: TOGAF ADM Cycle (7 Layers)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tab-2-architecture-domains-8-layers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab 2: Architecture Domains (8 Layers)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tab-3-capability-assessment-6-layers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab 3: Capability Assessment (6 Layers)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tab-4-migration-roadmap-7-layers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab 4: Migration Roadmap (7 Layers)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tab-5-stakeholder-engagement-6-layers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab 5: Stakeholder Engagement (6 Layers)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layer-panel-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layer Panel Controls
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Layer Panel Controls">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#opening-the-layers-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opening the Layers Panel
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#layer-panel-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layer Panel Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#layer-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layer Operations
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Workflows
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Common Workflows">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#workflow-1-executive-presentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow 1: Executive Presentation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#workflow-2-technical-architecture-workshop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow 2: Technical Architecture Workshop
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#workflow-3-capability-gap-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow 3: Capability Gap Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#workflow-4-migration-planning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow 4: Migration Planning
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#workflow-5-stakeholder-engagement-planning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow 5: Stakeholder Engagement Planning
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#advanced-techniques" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Advanced Techniques
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Advanced Techniques">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#technique-1-layer-duplication-for-scenarios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technique 1: Layer Duplication for Scenarios
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#technique-2-selective-export" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technique 2: Selective Export
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#technique-3-layer-based-collaboration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technique 3: Layer-Based Collaboration
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#technique-4-progressive-disclosure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technique 4: Progressive Disclosure
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#technique-5-layer-filtering-for-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technique 5: Layer Filtering for Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#best-practices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Best Practices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Best Practices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#naming-conventions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Naming Conventions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#layer-organization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layer Organization
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#visual-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Visual Management
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#performance-tips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Performance Tips
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Troubleshooting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#issue-cant-see-layers-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: Can't See Layers Panel
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-layer-is-locked" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: Layer is Locked
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-elements-not-visible" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: Elements Not Visible
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-cant-select-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: Can't Select Elements
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-export-doesnt-show-all-content" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: Export Doesn't Show All Content
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#issue-too-many-layers-to-manage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Issue: Too Many Layers to Manage
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#layer-reference-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Layer Reference Summary
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Layer Reference Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tab-1-adm-cycle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab 1: ADM Cycle
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tab-2-architecture-domains" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab 2: Architecture Domains
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tab-3-capability-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab 3: Capability Assessment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tab-4-migration-roadmap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab 4: Migration Roadmap
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tab-5-stakeholder-engagement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tab 5: Stakeholder Engagement
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration-with-togaf-adm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration with TOGAF ADM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-for-maximum-productivity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips for Maximum Productivity
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="togafopen-group-drawio-layers-guide">TOGAF/Open Group DrawIO Layers Guide<a class="headerlink" href="#togafopen-group-drawio-layers-guide" title="Permanent link">&para;</a></h1>
+<p>This guide explains how to use the enhanced v2 DrawIO template with <strong>34 layers across 5 tabs</strong> for maximum organization and flexibility.</p>
+<h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
+<p>The enhanced Open Group DrawIO template maximizes DrawIO's layer capabilities to organize TOGAF ADM content logically. Each tab contains 6-8 dedicated layers that can be independently toggled, locked, and exported.</p>
+<h3 id="why-use-layers">Why Use Layers?<a class="headerlink" href="#why-use-layers" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Organization</strong>: Separate different types of content (phases, stakeholders, risks)</li>
+<li><strong>Focus</strong>: Show only relevant information by hiding other layers</li>
+<li><strong>Collaboration</strong>: Different team members can work on different layers</li>
+<li><strong>Presentations</strong>: Create tailored views for different audiences</li>
+<li><strong>Scenarios</strong>: Compare alternatives by toggling layers</li>
+</ul>
+<h2 id="template-structure">Template Structure<a class="headerlink" href="#template-structure" title="Permanent link">&para;</a></h2>
+<h3 id="version-comparison">Version Comparison<a class="headerlink" href="#version-comparison" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Basic (v1)</th>
+<th>Enhanced (v2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tabs</td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Total Layers</td>
+<td>15</td>
+<td>34</td>
+</tr>
+<tr>
+<td>Layers per Tab</td>
+<td>3-5</td>
+<td>6-8</td>
+</tr>
+<tr>
+<td>Stakeholder Tab</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Labeled Connections</td>
+<td>Basic</td>
+<td>Detailed</td>
+</tr>
+<tr>
+<td>Organization Level</td>
+<td>Good</td>
+<td>Excellent</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tab-by-tab-layer-guide">Tab-by-Tab Layer Guide<a class="headerlink" href="#tab-by-tab-layer-guide" title="Permanent link">&para;</a></h2>
+<h3 id="tab-1-togaf-adm-cycle-7-layers">Tab 1: TOGAF ADM Cycle (7 Layers)<a class="headerlink" href="#tab-1-togaf-adm-cycle-7-layers" title="Permanent link">&para;</a></h3>
+<p><strong>Purpose</strong>: Visualize the complete TOGAF Architecture Development Method cycle</p>
+<h4 id="layers">Layers:<a class="headerlink" href="#layers" title="Permanent link">&para;</a></h4>
+<ol>
+<li><strong>Preliminary Phase</strong></li>
+<li>Foundation and setup elements</li>
+<li>Architecture framework tailoring</li>
+<li>
+<p>Toggle: Show/hide preliminary work</p>
+</li>
+<li>
+<p><strong>Phases A-B (Vision and Business)</strong></p>
+</li>
+<li>Architecture Vision (Phase A)</li>
+<li>Business Architecture (Phase B)</li>
+<li>
+<p>Toggle: Focus on strategic and business phases</p>
+</li>
+<li>
+<p><strong>Phases C-D (Systems and Technology)</strong></p>
+</li>
+<li>Information Systems Architecture (Phase C)</li>
+<li>Technology Architecture (Phase D)</li>
+<li>
+<p>Toggle: Focus on technical architecture</p>
+</li>
+<li>
+<p><strong>Phases E-F (Implementation)</strong></p>
+</li>
+<li>Opportunities &amp; Solutions (Phase E)</li>
+<li>Migration Planning (Phase F)</li>
+<li>
+<p>Toggle: Focus on implementation planning</p>
+</li>
+<li>
+<p><strong>Phases G-H (Governance and Change)</strong></p>
+</li>
+<li>Implementation Governance (Phase G)</li>
+<li>Architecture Change Management (Phase H)</li>
+<li>
+<p>Toggle: Focus on governance and continuous improvement</p>
+</li>
+<li>
+<p><strong>Requirements Management</strong></p>
+</li>
+<li>Central requirements management hub</li>
+<li>Always visible across all phases</li>
+<li>
+<p>Toggle: Show/hide requirements context</p>
+</li>
+<li>
+<p><strong>Notes and Documentation</strong></p>
+</li>
+<li>Layer organization guide</li>
+<li>Key deliverables legend</li>
+<li>Best practices notes</li>
+<li>Toggle: Hide for clean presentations</li>
+</ol>
+<p><strong>Use Cases</strong>:
+- <strong>Executive View</strong>: Show only Phases A-B, E-F, and Requirements
+- <strong>Technical View</strong>: Show Phases C-D and Technology details
+- <strong>Governance View</strong>: Show Phases G-H and Requirements
+- <strong>Complete View</strong>: Show all layers for comprehensive understanding</p>
+<h3 id="tab-2-architecture-domains-8-layers">Tab 2: Architecture Domains (8 Layers)<a class="headerlink" href="#tab-2-architecture-domains-8-layers" title="Permanent link">&para;</a></h3>
+<p><strong>Purpose</strong>: Organize the four TOGAF architecture domains with detailed sub-layers</p>
+<h4 id="layers_1">Layers:<a class="headerlink" href="#layers_1" title="Permanent link">&para;</a></h4>
+<ol>
+<li><strong>Business - Structure</strong></li>
+<li>Organizational units</li>
+<li>Business roles and actors</li>
+<li>Locations</li>
+<li>
+<p>Toggle: Focus on organizational structure</p>
+</li>
+<li>
+<p><strong>Business - Processes</strong></p>
+</li>
+<li>Business processes and functions</li>
+<li>Business services</li>
+<li>Value streams and capabilities</li>
+<li>
+<p>Toggle: Focus on business operations</p>
+</li>
+<li>
+<p><strong>Data - Entities and Models</strong></p>
+</li>
+<li>Data entities and objects</li>
+<li>Logical data models</li>
+<li>Data dictionary</li>
+<li>
+<p>Toggle: Focus on data structures</p>
+</li>
+<li>
+<p><strong>Data - Flows and Governance</strong></p>
+</li>
+<li>Data flows and lifecycle</li>
+<li>Data quality and security</li>
+<li>Master data management</li>
+<li>
+<p>Toggle: Focus on data management</p>
+</li>
+<li>
+<p><strong>Application - Portfolio</strong></p>
+</li>
+<li>Application components</li>
+<li>Application services</li>
+<li>Application landscape</li>
+<li>
+<p>Toggle: Focus on application inventory</p>
+</li>
+<li>
+<p><strong>Application - Integration</strong></p>
+</li>
+<li>Integration patterns</li>
+<li>APIs and web services</li>
+<li>Middleware and messaging</li>
+<li>
+<p>Toggle: Focus on integration architecture</p>
+</li>
+<li>
+<p><strong>Technology - Infrastructure</strong></p>
+</li>
+<li>Servers, storage, networks</li>
+<li>Cloud platforms (IaaS, PaaS, SaaS)</li>
+<li>System software and security</li>
+<li>
+<p>Toggle: Focus on technology platform</p>
+</li>
+<li>
+<p><strong>Cross-Domain Relationships</strong></p>
+</li>
+<li>Relationships between domains</li>
+<li>Dependencies and flows</li>
+<li>Toggle: Show/hide domain connections</li>
+</ol>
+<p><strong>Use Cases</strong>:
+- <strong>Business Stakeholder View</strong>: Show Business layers + Cross-Domain
+- <strong>Data Architecture View</strong>: Show Data layers + Cross-Domain
+- <strong>Application Architecture View</strong>: Show Application layers + Cross-Domain
+- <strong>Infrastructure View</strong>: Show Technology layer + Application Portfolio
+- <strong>Integration View</strong>: Show Application Integration + Data Flows + Technology
+- <strong>Complete Architecture</strong>: Show all layers for holistic view</p>
+<h3 id="tab-3-capability-assessment-6-layers">Tab 3: Capability Assessment (6 Layers)<a class="headerlink" href="#tab-3-capability-assessment-6-layers" title="Permanent link">&para;</a></h3>
+<p><strong>Purpose</strong>: Track capability maturity across architecture areas</p>
+<h4 id="layers_2">Layers:<a class="headerlink" href="#layers_2" title="Permanent link">&para;</a></h4>
+<ol>
+<li><strong>Enterprise Architecture Capabilities</strong></li>
+<li>EA practice maturity</li>
+<li>Framework management</li>
+<li>
+<p>Toggle: Focus on EA function</p>
+</li>
+<li>
+<p><strong>Domain Architecture Capabilities</strong></p>
+</li>
+<li>Business, Data, Application, Technology architecture capabilities</li>
+<li>Domain-specific maturity</li>
+<li>
+<p>Toggle: Focus on domain expertise</p>
+</li>
+<li>
+<p><strong>Governance Capabilities</strong></p>
+</li>
+<li>Architecture governance</li>
+<li>Standards and compliance management</li>
+<li>
+<p>Toggle: Focus on governance maturity</p>
+</li>
+<li>
+<p><strong>Delivery Capabilities</strong></p>
+</li>
+<li>Solution architecture</li>
+<li>Portfolio and change management</li>
+<li>
+<p>Toggle: Focus on delivery excellence</p>
+</li>
+<li>
+<p><strong>Gap Analysis</strong></p>
+</li>
+<li>Gap indicators between current and target</li>
+<li>Priority levels</li>
+<li>
+<p>Toggle: Show/hide gaps for clean current/target view</p>
+</li>
+<li>
+<p><strong>Action Plans</strong></p>
+</li>
+<li>Improvement actions per capability</li>
+<li>Priority markers</li>
+<li>Toggle: Show/hide action items</li>
+</ol>
+<p><strong>Use Cases</strong>:
+- <strong>Current State Assessment</strong>: Show Layers 1-4 only
+- <strong>Target State Vision</strong>: Show Layers 1-4 with target values highlighted
+- <strong>Gap Analysis View</strong>: Show all layers except Action Plans
+- <strong>Action Planning</strong>: Show Layers 1-4 + Gap Analysis + Action Plans
+- <strong>Executive Summary</strong>: Hide Action Plans, show gaps only for high-priority items</p>
+<h3 id="tab-4-migration-roadmap-7-layers">Tab 4: Migration Roadmap (7 Layers)<a class="headerlink" href="#tab-4-migration-roadmap-7-layers" title="Permanent link">&para;</a></h3>
+<p><strong>Purpose</strong>: Plan and track architecture transformation initiatives</p>
+<h4 id="layers_3">Layers:<a class="headerlink" href="#layers_3" title="Permanent link">&para;</a></h4>
+<ol>
+<li><strong>Timeline</strong></li>
+<li>Quarterly milestones (Q1-Q4 2025)</li>
+<li>Time-based organization</li>
+<li>
+<p>Toggle: Always visible for context</p>
+</li>
+<li>
+<p><strong>Foundation Initiatives</strong></p>
+</li>
+<li>EA framework setup</li>
+<li>Architecture repository</li>
+<li>Governance establishment</li>
+<li>
+<p>Toggle: Focus on foundational work</p>
+</li>
+<li>
+<p><strong>Quick Wins</strong></p>
+</li>
+<li>Process documentation</li>
+<li>Tool evaluation</li>
+<li>Training programs</li>
+<li>
+<p>Toggle: Focus on early value delivery</p>
+</li>
+<li>
+<p><strong>Strategic Initiatives</strong></p>
+</li>
+<li>Target architecture definition</li>
+<li>Gap analysis and migration planning</li>
+<li>Implementation phases</li>
+<li>
+<p>Toggle: Focus on transformation projects</p>
+</li>
+<li>
+<p><strong>Dependencies</strong></p>
+</li>
+<li>Initiative dependencies</li>
+<li>Critical path</li>
+<li>
+<p>Toggle: Show/hide dependency arrows</p>
+</li>
+<li>
+<p><strong>Resources and Budget</strong></p>
+</li>
+<li>Budget allocation per quarter</li>
+<li>Team size (FTEs)</li>
+<li>
+<p>Toggle: Show/hide resource planning</p>
+</li>
+<li>
+<p><strong>Risks and Mitigation</strong></p>
+</li>
+<li>Risk identification per quarter</li>
+<li>Mitigation strategies</li>
+<li>Toggle: Show/hide risk management</li>
+</ol>
+<p><strong>Use Cases</strong>:
+- <strong>Initiative Planning</strong>: Show Timeline + Initiative layers only
+- <strong>Resource Planning</strong>: Show Timeline + Resources layer
+- <strong>Risk Management</strong>: Show Timeline + Strategic Initiatives + Risks
+- <strong>Dependency Analysis</strong>: Show Initiative layers + Dependencies
+- <strong>Executive Roadmap</strong>: Show Timeline + Strategic Initiatives + Resources
+- <strong>Complete Project View</strong>: Show all layers</p>
+<h3 id="tab-5-stakeholder-engagement-6-layers">Tab 5: Stakeholder Engagement (6 Layers)<a class="headerlink" href="#tab-5-stakeholder-engagement-6-layers" title="Permanent link">&para;</a></h3>
+<p><strong>Purpose</strong>: Map stakeholders and plan communication</p>
+<h4 id="layers_4">Layers:<a class="headerlink" href="#layers_4" title="Permanent link">&para;</a></h4>
+<ol>
+<li><strong>Executive Stakeholders</strong></li>
+<li>CEO, CIO, CFO, Board</li>
+<li>Strategic decision makers</li>
+<li>High power and influence</li>
+<li>
+<p>Toggle: Focus on executive engagement</p>
+</li>
+<li>
+<p><strong>Business Stakeholders</strong></p>
+</li>
+<li>Business unit leaders</li>
+<li>Product managers</li>
+<li>Operations teams</li>
+<li>
+<p>Toggle: Focus on business engagement</p>
+</li>
+<li>
+<p><strong>Technical Stakeholders</strong></p>
+</li>
+<li>Enterprise architects</li>
+<li>Solution architects</li>
+<li>Developers</li>
+<li>Infrastructure and security teams</li>
+<li>
+<p>Toggle: Focus on technical engagement</p>
+</li>
+<li>
+<p><strong>Stakeholder Concerns</strong></p>
+</li>
+<li>Concerns per stakeholder group</li>
+<li>Pain points and priorities</li>
+<li>
+<p>Toggle: Overlay concerns on stakeholders</p>
+</li>
+<li>
+<p><strong>Communication Plan</strong></p>
+</li>
+<li>Meeting cadence per group</li>
+<li>Communication channels</li>
+<li>Engagement strategy</li>
+<li>
+<p>Toggle: Show/hide communication details</p>
+</li>
+<li>
+<p><strong>Influence and Power</strong></p>
+</li>
+<li>Power level indicators</li>
+<li>Influence mapping</li>
+<li>Toggle: Highlight stakeholder prioritization</li>
+</ol>
+<p><strong>Use Cases</strong>:
+- <strong>Stakeholder Mapping</strong>: Show all stakeholder layers only
+- <strong>Communication Planning</strong>: Show Communication Plan + Executive/Business layers
+- <strong>Power Analysis</strong>: Show Influence layer overlaid on stakeholders
+- <strong>Engagement Strategy</strong>: Show all layers for comprehensive view
+- <strong>Executive Presentation</strong>: Show only Executive + Communication layers</p>
+<h2 id="layer-panel-controls">Layer Panel Controls<a class="headerlink" href="#layer-panel-controls" title="Permanent link">&para;</a></h2>
+<h3 id="opening-the-layers-panel">Opening the Layers Panel<a class="headerlink" href="#opening-the-layers-panel" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Method 1</strong>: Menu → View → Layers</li>
+<li><strong>Method 2</strong>: Keyboard shortcut: <code>Cmd+Shift+L</code> (Mac) or <code>Ctrl+Shift+L</code> (Windows/Linux)</li>
+</ol>
+<h3 id="layer-panel-features">Layer Panel Features<a class="headerlink" href="#layer-panel-features" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Icon</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Eye icon</td>
+<td>👁</td>
+<td>Toggle layer visibility</td>
+</tr>
+<tr>
+<td>Lock icon</td>
+<td>🔒</td>
+<td>Lock/unlock layer for editing</td>
+</tr>
+<tr>
+<td>Plus icon</td>
+<td>+</td>
+<td>Add new layer</td>
+</tr>
+<tr>
+<td>Pencil icon</td>
+<td>✏️</td>
+<td>Rename layer</td>
+</tr>
+<tr>
+<td>Trash icon</td>
+<td>🗑</td>
+<td>Delete layer</td>
+</tr>
+<tr>
+<td>Three dots</td>
+<td>⋮</td>
+<td>Layer options menu</td>
+</tr>
+</tbody>
+</table>
+<h3 id="layer-operations">Layer Operations<a class="headerlink" href="#layer-operations" title="Permanent link">&para;</a></h3>
+<h4 id="toggle-visibility">Toggle Visibility<a class="headerlink" href="#toggle-visibility" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Click the eye icon next to layer name</li>
+<li>Hidden layers: Eye icon with slash through it</li>
+<li>Visible layers: Open eye icon</li>
+</ul>
+<h4 id="lockunlock-layer">Lock/Unlock Layer<a class="headerlink" href="#lockunlock-layer" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Click lock icon to prevent edits</li>
+<li>Locked layers: Closed lock icon</li>
+<li>Unlocked layers: Open lock icon</li>
+</ul>
+<h4 id="reorder-layers">Reorder Layers<a class="headerlink" href="#reorder-layers" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Drag layer up/down in the panel</li>
+<li>Higher layers appear on top</li>
+</ul>
+<h2 id="common-workflows">Common Workflows<a class="headerlink" href="#common-workflows" title="Permanent link">&para;</a></h2>
+<h3 id="workflow-1-executive-presentation">Workflow 1: Executive Presentation<a class="headerlink" href="#workflow-1-executive-presentation" title="Permanent link">&para;</a></h3>
+<p><strong>Objective</strong>: Create clean view for executive stakeholders</p>
+<p><strong>Steps</strong>:
+1. Open <strong>Tab 1 (ADM Cycle)</strong>
+2. Hide layers: Preliminary, Systems-Tech, Annotations
+3. Show layers: Vision-Business, Implementation, Requirements
+4. Switch to <strong>Tab 4 (Roadmap)</strong>
+5. Hide layers: Quick Wins, Dependencies, Risks
+6. Show layers: Timeline, Strategic Initiatives, Resources
+7. Export as PDF with visible layers only</p>
+<p><strong>Result</strong>: Focused presentation showing strategic phases and key initiatives</p>
+<h3 id="workflow-2-technical-architecture-workshop">Workflow 2: Technical Architecture Workshop<a class="headerlink" href="#workflow-2-technical-architecture-workshop" title="Permanent link">&para;</a></h3>
+<p><strong>Objective</strong>: Detailed technical architecture session</p>
+<p><strong>Steps</strong>:
+1. Open <strong>Tab 2 (Architecture Domains)</strong>
+2. Show only: Data layers, Application layers, Technology layer, Cross-Domain
+3. Hide: Business layers
+4. Lock layers you're not editing
+5. Work on each technical layer sequentially
+6. Use Cross-Domain layer to document integrations</p>
+<p><strong>Result</strong>: Detailed technical architecture without business clutter</p>
+<h3 id="workflow-3-capability-gap-analysis">Workflow 3: Capability Gap Analysis<a class="headerlink" href="#workflow-3-capability-gap-analysis" title="Permanent link">&para;</a></h3>
+<p><strong>Objective</strong>: Assess maturity and identify improvement areas</p>
+<p><strong>Steps</strong>:
+1. Open <strong>Tab 3 (Capability Assessment)</strong>
+2. Phase 1: Show only capability layers (1-4), fill current state
+3. Phase 2: Add target state values
+4. Phase 3: Show Gap Analysis layer, review gaps
+5. Phase 4: Show Action Plans layer, plan improvements
+6. Create filtered exports: Current State (layers 1-4), Gaps (layers 1-5), Complete (all layers)</p>
+<p><strong>Result</strong>: Comprehensive capability assessment with actionable plans</p>
+<h3 id="workflow-4-migration-planning">Workflow 4: Migration Planning<a class="headerlink" href="#workflow-4-migration-planning" title="Permanent link">&para;</a></h3>
+<p><strong>Objective</strong>: Build quarterly transformation roadmap</p>
+<p><strong>Steps</strong>:
+1. Open <strong>Tab 4 (Migration Roadmap)</strong>
+2. Phase 1: Show Timeline + Foundation + Quick Wins layers
+   - Populate Q1 initiatives
+3. Phase 2: Add Strategic Initiatives layer
+   - Populate Q2-Q4 initiatives
+4. Phase 3: Show Resources layer
+   - Add budget and team size
+5. Phase 4: Show Risks layer
+   - Identify risks per quarter
+6. Phase 5: Show Dependencies layer
+   - Connect related initiatives</p>
+<p><strong>Result</strong>: Complete roadmap with resources, risks, and dependencies</p>
+<h3 id="workflow-5-stakeholder-engagement-planning">Workflow 5: Stakeholder Engagement Planning<a class="headerlink" href="#workflow-5-stakeholder-engagement-planning" title="Permanent link">&para;</a></h3>
+<p><strong>Objective</strong>: Map stakeholders and plan communication</p>
+<p><strong>Steps</strong>:
+1. Open <strong>Tab 5 (Stakeholder Engagement)</strong>
+2. Phase 1: Show all stakeholder layers (1-3)
+   - Map all stakeholders
+3. Phase 2: Show Concerns and Influence layers
+   - Document concerns and power levels
+4. Phase 3: Show Communication Plan layer
+   - Define engagement approach
+5. Create stakeholder-specific views by showing only relevant layers</p>
+<p><strong>Result</strong>: Comprehensive stakeholder management strategy</p>
+<h2 id="advanced-techniques">Advanced Techniques<a class="headerlink" href="#advanced-techniques" title="Permanent link">&para;</a></h2>
+<h3 id="technique-1-layer-duplication-for-scenarios">Technique 1: Layer Duplication for Scenarios<a class="headerlink" href="#technique-1-layer-duplication-for-scenarios" title="Permanent link">&para;</a></h3>
+<p><strong>Use Case</strong>: Compare current state vs multiple future scenarios</p>
+<p><strong>Steps</strong>:
+1. Duplicate Application Portfolio layer 3 times
+2. Rename: "Current State", "Scenario A", "Scenario B"
+3. Populate each scenario
+4. Toggle between scenarios to compare
+5. Use different colors per scenario</p>
+<h3 id="technique-2-selective-export">Technique 2: Selective Export<a class="headerlink" href="#technique-2-selective-export" title="Permanent link">&para;</a></h3>
+<p><strong>Use Case</strong>: Export different views for different audiences</p>
+<p><strong>Steps</strong>:
+1. Configure layers for audience (e.g., hide technical details for business)
+2. File → Export As → PDF/PNG
+3. Check "Selection Only" if needed
+4. Export includes only visible layers
+5. Reconfigure layers and export again for next audience</p>
+<h3 id="technique-3-layer-based-collaboration">Technique 3: Layer-Based Collaboration<a class="headerlink" href="#technique-3-layer-based-collaboration" title="Permanent link">&para;</a></h3>
+<p><strong>Use Case</strong>: Multiple team members work on same diagram</p>
+<p><strong>Steps</strong>:
+1. Assign layers to team members
+2. Lock layers you're not responsible for
+3. Work on your assigned layers only
+4. Use layer naming: "[Owner] - [Layer Name]"
+5. Merge by showing all layers</p>
+<h3 id="technique-4-progressive-disclosure">Technique 4: Progressive Disclosure<a class="headerlink" href="#technique-4-progressive-disclosure" title="Permanent link">&para;</a></h3>
+<p><strong>Use Case</strong>: Build complexity gradually in presentation</p>
+<p><strong>Steps</strong>:
+1. Start with only foundational layers visible
+2. Progressively show additional layers
+3. Use for live presentations or training
+4. Example order: Business Structure → Business Processes → Data → Applications → Technology</p>
+<h3 id="technique-5-layer-filtering-for-analysis">Technique 5: Layer Filtering for Analysis<a class="headerlink" href="#technique-5-layer-filtering-for-analysis" title="Permanent link">&para;</a></h3>
+<p><strong>Use Case</strong>: Analyze specific architecture aspects</p>
+<p><strong>Steps</strong>:
+1. Create analysis combinations:
+   - Data flow analysis: Data Flows + Application Integration + Technology
+   - Security analysis: All layers with security-related elements
+   - Cost analysis: Application Portfolio + Technology + Resources
+2. Document layer combinations for reuse
+3. Save different .drawio files for different analyses</p>
+<h2 id="best-practices">Best Practices<a class="headerlink" href="#best-practices" title="Permanent link">&para;</a></h2>
+<h3 id="naming-conventions">Naming Conventions<a class="headerlink" href="#naming-conventions" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Descriptive names</strong>: Use clear, specific layer names</li>
+<li><strong>Hierarchy indication</strong>: Use prefixes for related layers</li>
+<li>Example: "Business - Structure", "Business - Processes"</li>
+<li><strong>Owner tags</strong>: Add owner in brackets for collaborative work</li>
+<li>Example: "[John] - Application Integration"</li>
+</ul>
+<h3 id="layer-organization">Layer Organization<a class="headerlink" href="#layer-organization" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Logical grouping</strong>: Keep related content on same layer</li>
+<li><strong>Consistent positioning</strong>: Place similar layers in same order across tabs</li>
+<li><strong>Background layer</strong>: Create a "Background" layer for static elements</li>
+<li><strong>Annotation layer</strong>: Always have a documentation/notes layer</li>
+</ul>
+<h3 id="visual-management">Visual Management<a class="headerlink" href="#visual-management" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Color coding</strong>: Use consistent colors per architecture domain</li>
+<li><strong>Font sizes</strong>: Larger for higher-level concepts, smaller for details</li>
+<li><strong>Line styles</strong>: Solid for strong relationships, dashed for weak</li>
+<li><strong>Shape styles</strong>: Consistent per element type</li>
+</ul>
+<h3 id="performance-tips">Performance Tips<a class="headerlink" href="#performance-tips" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Limit visible layers</strong>: Hide unnecessary layers for better performance</li>
+<li><strong>Simplify complex layers</strong>: Break into multiple simpler layers</li>
+<li><strong>Lock static layers</strong>: Prevent accidental edits</li>
+<li><strong>Regular cleanup</strong>: Remove unused elements</li>
+</ul>
+<h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
+<h3 id="issue-cant-see-layers-panel">Issue: Can't See Layers Panel<a class="headerlink" href="#issue-cant-see-layers-panel" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Menu → View → Layers
+- Or keyboard shortcut: <code>Cmd+Shift+L</code> / <code>Ctrl+Shift+L</code></p>
+<h3 id="issue-layer-is-locked">Issue: Layer is Locked<a class="headerlink" href="#issue-layer-is-locked" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Click lock icon in Layers panel
+- Open lock means editable</p>
+<h3 id="issue-elements-not-visible">Issue: Elements Not Visible<a class="headerlink" href="#issue-elements-not-visible" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Check layer visibility (eye icon)
+- Check if element is behind others (reorder layers)
+- Check if element color matches background</p>
+<h3 id="issue-cant-select-elements">Issue: Can't Select Elements<a class="headerlink" href="#issue-cant-select-elements" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Layer might be locked - unlock it
+- Element might be on hidden layer - show all layers
+- Check if clicking on locked layer</p>
+<h3 id="issue-export-doesnt-show-all-content">Issue: Export Doesn't Show All Content<a class="headerlink" href="#issue-export-doesnt-show-all-content" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Ensure all desired layers are visible before export
+- Check export settings for "Selection Only" option
+- Try exporting with all layers visible first</p>
+<h3 id="issue-too-many-layers-to-manage">Issue: Too Many Layers to Manage<a class="headerlink" href="#issue-too-many-layers-to-manage" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Group related layers using naming convention
+- Hide completed work layers
+- Consider creating separate .drawio files for different aspects
+- Use layer descriptions for better organization</p>
+<h2 id="layer-reference-summary">Layer Reference Summary<a class="headerlink" href="#layer-reference-summary" title="Permanent link">&para;</a></h2>
+<h3 id="tab-1-adm-cycle">Tab 1: ADM Cycle<a class="headerlink" href="#tab-1-adm-cycle" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Preliminary Phase</li>
+<li>Phases A-B (Vision and Business)</li>
+<li>Phases C-D (Systems and Technology)</li>
+<li>Phases E-F (Implementation)</li>
+<li>Phases G-H (Governance and Change)</li>
+<li>Requirements Management</li>
+<li>Notes and Documentation</li>
+</ol>
+<h3 id="tab-2-architecture-domains">Tab 2: Architecture Domains<a class="headerlink" href="#tab-2-architecture-domains" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Business - Structure</li>
+<li>Business - Processes</li>
+<li>Data - Entities and Models</li>
+<li>Data - Flows and Governance</li>
+<li>Application - Portfolio</li>
+<li>Application - Integration</li>
+<li>Technology - Infrastructure</li>
+<li>Cross-Domain Relationships</li>
+</ol>
+<h3 id="tab-3-capability-assessment">Tab 3: Capability Assessment<a class="headerlink" href="#tab-3-capability-assessment" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Enterprise Architecture Capabilities</li>
+<li>Domain Architecture Capabilities</li>
+<li>Governance Capabilities</li>
+<li>Delivery Capabilities</li>
+<li>Gap Analysis</li>
+<li>Action Plans</li>
+</ol>
+<h3 id="tab-4-migration-roadmap">Tab 4: Migration Roadmap<a class="headerlink" href="#tab-4-migration-roadmap" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Timeline</li>
+<li>Foundation Initiatives</li>
+<li>Quick Wins</li>
+<li>Strategic Initiatives</li>
+<li>Dependencies</li>
+<li>Resources and Budget</li>
+<li>Risks and Mitigation</li>
+</ol>
+<h3 id="tab-5-stakeholder-engagement">Tab 5: Stakeholder Engagement<a class="headerlink" href="#tab-5-stakeholder-engagement" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Executive Stakeholders</li>
+<li>Business Stakeholders</li>
+<li>Technical Stakeholders</li>
+<li>Stakeholder Concerns</li>
+<li>Communication Plan</li>
+<li>Influence and Power</li>
+</ol>
+<h2 id="integration-with-togaf-adm">Integration with TOGAF ADM<a class="headerlink" href="#integration-with-togaf-adm" title="Permanent link">&para;</a></h2>
+<p>The layer organization directly maps to TOGAF ADM workflow:</p>
+<table>
+<thead>
+<tr>
+<th>ADM Phase</th>
+<th>Primary Tab</th>
+<th>Relevant Layers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preliminary</td>
+<td>Tab 1</td>
+<td>Layer 1 (Preliminary)</td>
+</tr>
+<tr>
+<td>Phase A (Vision)</td>
+<td>Tab 1 + Tab 5</td>
+<td>Vision-Business + All Stakeholder layers</td>
+</tr>
+<tr>
+<td>Phase B (Business)</td>
+<td>Tab 2</td>
+<td>Business layers</td>
+</tr>
+<tr>
+<td>Phase C (Information Systems)</td>
+<td>Tab 2</td>
+<td>Data + Application layers</td>
+</tr>
+<tr>
+<td>Phase D (Technology)</td>
+<td>Tab 2</td>
+<td>Technology + Application Integration</td>
+</tr>
+<tr>
+<td>Phase E (Opportunities)</td>
+<td>Tab 4</td>
+<td>Strategic Initiatives</td>
+</tr>
+<tr>
+<td>Phase F (Migration Planning)</td>
+<td>Tab 4</td>
+<td>All Roadmap layers</td>
+</tr>
+<tr>
+<td>Phase G (Governance)</td>
+<td>Tab 3</td>
+<td>Governance Capabilities</td>
+</tr>
+<tr>
+<td>Phase H (Change)</td>
+<td>Tab 1 + Tab 3</td>
+<td>Governance layers + Capability Assessment</td>
+</tr>
+<tr>
+<td>Requirements Management</td>
+<td>Tab 1</td>
+<td>Layer 6 (Requirements)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tips-for-maximum-productivity">Tips for Maximum Productivity<a class="headerlink" href="#tips-for-maximum-productivity" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Start Simple</strong>: Begin with few visible layers, add complexity gradually</li>
+<li><strong>Use Templates</strong>: Save common layer configurations as templates</li>
+<li><strong>Document Conventions</strong>: Keep a layer usage guide for your team</li>
+<li><strong>Regular Reviews</strong>: Review layer usage weekly, archive unused layers</li>
+<li><strong>Stakeholder Views</strong>: Create standard views for different stakeholder types</li>
+<li><strong>Version Control</strong>: Use git with .drawio files to track layer changes</li>
+<li><strong>Backup Regularly</strong>: Export important views as PDF for backup</li>
+<li><strong>Keyboard Shortcuts</strong>: Learn layer panel shortcuts for speed</li>
+<li><strong>Color Consistency</strong>: Maintain consistent colors across all tabs</li>
+<li><strong>Progressive Complexity</strong>: Add layers as architecture evolves</li>
+</ol>
+<h2 id="resources">Resources<a class="headerlink" href="#resources" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://www.diagrams.net/doc/">DrawIO Documentation</a></li>
+<li><a href="https://pubs.opengroup.org/togaf-standard/">TOGAF 10 Standard</a></li>
+<li><a href="https://pubs.opengroup.org/archimate3-doc/">ArchiMate TOGAF Integration</a></li>
+<li>Main template README: <a href="README.md">README.md</a></li>
+<li>TOGAF Templates Guide: <a href="../OPENGROUP-TEMPLATES/">OPENGROUP-TEMPLATES.md</a></li>
+</ul>
+<hr />
+<p><strong>Last Updated</strong>: January 2026<br />
+<strong>Template Version</strong>: 2.0 (Enhanced with maximized layers)<br />
+<strong>Total Layers</strong>: 34 layers across 5 tabs</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+    
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 19:28:44 UTC"><span class="timeago" datetime="2026-01-25T19:28:44+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 19:28:44 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Created">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/your-github-username/template-archi_bmad" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener" title="linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../js/timeago.min.js"></script>
+      
+        <script src="../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../javascripts/extra.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

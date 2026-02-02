@@ -1,0 +1,2667 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Enterprise Architecture Template using BMAD Method with TOGAF and ArchiMate">
+      
+      
+        <meta name="author" content="Enterprise Architecture Team">
+      
+      
+        <link rel="canonical" href="https://your-github-username.github.io/template-archi_bmad/_bmad/modules/bmea/workflows/4-transformation/gap-analysis/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Gap Analysis Workflow - BMAD Enterprise Architecture Template</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../css/timeago.css">
+    
+      <link rel="stylesheet" href="../../../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#gap-analysis-workflow" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../../../.." title="BMAD Enterprise Architecture Template" class="md-header__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            BMAD Enterprise Architecture Template
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Gap Analysis Workflow
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../getting-started/overview/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../bmea/introduction/" class="md-tabs__link">
+          
+  
+  
+  BMEA Module
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../architecture/vision/" class="md-tabs__link">
+          
+  
+  
+  Architecture
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../integration/bmad-integration/" class="md-tabs__link">
+          
+  
+  
+  Integration
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../reference/togaf/" class="md-tabs__link">
+          
+  
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../about/changelog/" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../../../.." title="BMAD Enterprise Architecture Template" class="md-nav__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    BMAD Enterprise Architecture Template
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMEA Module
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    BMEA Module
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/howto-use-bmea/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to Use BMEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/workflows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/capabilities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Capability Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/target/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Target Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/bmad-integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMAD Integration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/document-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Document Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/work-packages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Work Packages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/togaf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TOGAF ADM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/archimate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ArchiMate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Agent
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#workflow-id" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow ID
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#togaf-phase" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOGAF Phase
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inputs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#process-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Process Steps
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Process Steps">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-baseline-current-state-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Baseline Current State Architecture
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-compare-current-vs-target" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Compare Current vs Target
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-identify-gaps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Identify Gaps
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-categorize-gaps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: Categorize Gaps
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-assess-gap-impact" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: Assess Gap Impact
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-define-solution-building-blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: Define Solution Building Blocks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-7-prioritize-gaps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 7: Prioritize Gaps
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-8-create-gap-register" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 8: Create Gap Register
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#outputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outputs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Outputs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#primary-deliverables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Primary Deliverables
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#supporting-artifacts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supporting Artifacts
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#duration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Duration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#success-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Success Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next Steps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-for-success" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips for Success
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tips for Success">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#current-state-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Current State Documentation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gap-identification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gap Identification
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#impact-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Impact Assessment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#prioritization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prioritization
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-challenges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Challenges
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Common Challenges">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#challenge-incomplete-current-state-knowledge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Incomplete Current State Knowledge
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-too-many-gaps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Too Many Gaps
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-everything-is-high-priority" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Everything is High Priority
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-disagreement-on-priorities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Disagreement on Priorities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-lack-of-cost-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Lack of Cost Data
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#template-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Template Files
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration-with-bmad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration with BMAD
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="gap-analysis-workflow">Gap Analysis Workflow<a class="headerlink" href="#gap-analysis-workflow" title="Permanent link">&para;</a></h1>
+<h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
+<p>Perform comprehensive gap analysis comparing current state architecture to target state architecture, identifying gaps, assessing their impact, and prioritizing transformation initiatives. This is a critical bridge between architecture design and transformation planning.</p>
+<h2 id="agent">Agent<a class="headerlink" href="#agent" title="Permanent link">&para;</a></h2>
+<p><strong>Enterprise Architect</strong></p>
+<h2 id="workflow-id">Workflow ID<a class="headerlink" href="#workflow-id" title="Permanent link">&para;</a></h2>
+<p><code>*gap-analysis</code></p>
+<h2 id="purpose">Purpose<a class="headerlink" href="#purpose" title="Permanent link">&para;</a></h2>
+<p>Systematically compare current and target architectures across all domains (business, data, application, technology), identify and categorize gaps, assess their business impact, and create a prioritized transformation backlog that feeds into roadmap planning.</p>
+<h2 id="togaf-phase">TOGAF Phase<a class="headerlink" href="#togaf-phase" title="Permanent link">&para;</a></h2>
+<p><strong>Phase E</strong> (partial) - Opportunities and Solutions</p>
+<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Capability assessment completed (<code>*capability-assessment</code>)</li>
+<li>Business architecture defined (<code>*business-architecture</code>)</li>
+<li>Target architecture defined (<code>*target-architecture</code>)</li>
+<li>Architecture principles established</li>
+<li>Current state documented (at least at high level)</li>
+</ul>
+<h2 id="inputs">Inputs<a class="headerlink" href="#inputs" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Capability-Maturity-Assessment.md (current state)</li>
+<li>Capability-Map.md (target capabilities)</li>
+<li>Business-Architecture.md (target business)</li>
+<li>Target-Architecture.md (data/app/tech target)</li>
+<li>Current architecture documentation</li>
+<li>Business-Drivers.md (strategic priorities)</li>
+<li>Architecture-Principles.md</li>
+</ul>
+<h2 id="process-steps">Process Steps<a class="headerlink" href="#process-steps" title="Permanent link">&para;</a></h2>
+<h3 id="step-1-baseline-current-state-architecture">Step 1: Baseline Current State Architecture<a class="headerlink" href="#step-1-baseline-current-state-architecture" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-5 days</p>
+<p><strong>Activities</strong>:
+1. Document current state business architecture
+2. Document current state application landscape
+3. Document current state data architecture
+4. Document current state technology infrastructure
+5. Identify current capability maturity levels
+6. Document current processes and services
+7. Create current state architecture models
+8. Validate current state with stakeholders</p>
+<p><strong>Current State Elements to Document</strong>:</p>
+<p><strong>Business Architecture (Current)</strong>:
+- Current operating model
+- Existing business processes (as-is)
+- Current organization structure
+- Business services currently provided
+- Business objects/data currently managed</p>
+<p><strong>Application Architecture (Current)</strong>:
+- Application inventory (all systems)
+- Application dependencies and integrations
+- Application age and technical debt
+- Application business criticality
+- Application licenses and vendors</p>
+<p><strong>Data Architecture (Current)</strong>:
+- Current data sources and systems of record
+- Data silos and redundancy
+- Data quality issues
+- Data governance maturity
+- Data integration landscape</p>
+<p><strong>Technology Architecture (Current)</strong>:
+- Infrastructure inventory (servers, storage, network)
+- Technology stack (languages, frameworks, platforms)
+- Deployment patterns (on-premise, cloud, hybrid)
+- Technical debt and obsolescence
+- Monitoring and operational maturity</p>
+<p><strong>Documentation Approach</strong>:
+- Use interviews and workshops
+- Review existing documentation (if available)
+- Conduct technical assessments
+- Document "as-is" not "as-documented"
+- Focus on facts, not opinions
+- Identify pain points and issues</p>
+<p><strong>Output</strong>: Current-State-Architecture.md + Current-State-Models.drawio</p>
+<h3 id="step-2-compare-current-vs-target">Step 2: Compare Current vs Target<a class="headerlink" href="#step-2-compare-current-vs-target" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-4 days</p>
+<p><strong>Activities</strong>:
+1. Compare business capabilities (current vs target maturity)
+2. Compare business processes (current vs target)
+3. Compare application landscape (current vs target)
+4. Compare data architecture (current vs target)
+5. Compare technology architecture (current vs target)
+6. Map current components to target components
+7. Identify components to retire, retain, transform, replace
+8. Create gap analysis matrices</p>
+<p><strong>Comparison Dimensions</strong>:</p>
+<p><strong>Capability Maturity Gaps</strong>:
+- Current maturity level (L1-5)
+- Target maturity level (L1-5)
+- Maturity gap (target - current)
+- Strategic importance
+- Priority for improvement</p>
+<p><strong>Business Process Gaps</strong>:
+- Missing processes (not exist in current state)
+- Process inefficiencies (exist but inefficient)
+- Process automation opportunities
+- Process standardization needs
+- Process digitalization gaps</p>
+<p><strong>Application Gaps</strong>:
+- Missing applications (functionality not available)
+- Redundant applications (multiple systems, same function)
+- Outdated applications (technical debt)
+- Integration gaps (systems don't integrate)
+- Build vs. buy decisions (should we build or buy)</p>
+<p><strong>Data Gaps</strong>:
+- Missing data (needed but not captured)
+- Data quality issues (inaccurate, incomplete)
+- Data silos (not shared across systems)
+- Data governance gaps (no ownership, standards)
+- Master data management gaps</p>
+<p><strong>Technology Gaps</strong>:
+- Infrastructure capacity gaps (insufficient compute/storage)
+- Technology obsolescence (unsupported versions)
+- Cloud readiness gaps (not cloud-native)
+- Security gaps (vulnerabilities, compliance)
+- DevOps maturity gaps</p>
+<p><strong>Comparison Matrix Example</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Current State | Target State | Gap Type | Action
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>─────────────────────────────────────────────────
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Manual CRM    | Automated CRM| New      | Build/Buy
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>3 Order Sys   | 1 Order Sys  | Redundant| Consolidate
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>No MDM        | Customer MDM | Missing  | Implement
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>On-Prem       | Cloud-Native | Transform| Migrate
+</span></code></pre></div></p>
+<p><strong>Output</strong>: Gap-Analysis-Matrix.md + Comparison-Models.drawio</p>
+<h3 id="step-3-identify-gaps">Step 3: Identify Gaps<a class="headerlink" href="#step-3-identify-gaps" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. List all identified gaps
+2. Describe each gap clearly
+3. Document gap context (why it exists)
+4. Identify gap owner (who's responsible)
+5. Link gaps to business drivers
+6. Link gaps to architecture principles
+7. Document gap dependencies
+8. Create comprehensive gap register</p>
+<p><strong>Gap Identification Categories</strong>:</p>
+<p><strong>Missing Capabilities</strong>:
+- Business capabilities that don't exist
+- Application functionality not available
+- Data not captured or managed
+- Infrastructure not provisioned</p>
+<p><strong>Maturity Gaps</strong>:
+- Capabilities exist but are immature
+- Processes are manual (should be automated)
+- Data quality is poor (should be high quality)
+- Technology is outdated (should be modern)</p>
+<p><strong>Performance Gaps</strong>:
+- Capabilities exist but underperform
+- Applications are slow or unreliable
+- Data is stale or inaccurate
+- Infrastructure doesn't scale</p>
+<p><strong>Compliance Gaps</strong>:
+- Regulatory requirements not met
+- Security standards not satisfied
+- Audit requirements not fulfilled
+- Privacy requirements not addressed</p>
+<p><strong>Integration Gaps</strong>:
+- Systems don't communicate
+- Data isn't shared
+- Processes aren't connected
+- APIs don't exist or are inadequate</p>
+<p><strong>Gap Description Template</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Gap ID: GAP-XXX
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Gap Name: [Clear, concise name]
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>Description: [What is the gap]
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>Current State: [What we have today]
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>Target State: [What we need]
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>Gap Type: [Missing/Maturity/Performance/Compliance/Integration]
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>Business Impact: [How it affects business]
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>Linked to: [Business drivers, capabilities, principles]
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>Dependencies: [Prerequisites or related gaps]
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>Owner: [Business/IT owner]
+</span></code></pre></div></p>
+<p><strong>Output</strong>: Gap-Register.md (comprehensive list)</p>
+<h3 id="step-4-categorize-gaps">Step 4: Categorize Gaps<a class="headerlink" href="#step-4-categorize-gaps" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Categorize gaps by domain (business/data/app/tech)
+2. Categorize gaps by type (missing/maturity/performance/etc.)
+3. Categorize gaps by action (build/buy/retire/transform)
+4. Tag gaps with business drivers
+5. Tag gaps with capabilities impacted
+6. Create gap categorization matrix
+7. Identify gap clusters (related gaps)</p>
+<p><strong>Domain Categorization</strong>:
+- <strong>Business</strong>: Processes, services, organization
+- <strong>Data</strong>: Data entities, quality, governance
+- <strong>Application</strong>: Systems, functionality, integration
+- <strong>Technology</strong>: Infrastructure, platforms, tools
+- <strong>Cross-Cutting</strong>: Security, governance, compliance</p>
+<p><strong>Action Categorization</strong>:
+- <strong>Build</strong>: Develop new capability internally
+- <strong>Buy</strong>: Purchase commercial solution
+- <strong>Partner</strong>: Use SaaS or managed service
+- <strong>Transform</strong>: Modify existing system/process
+- <strong>Replace</strong>: Retire old, implement new
+- <strong>Retire</strong>: Decommission without replacement
+- <strong>Retain</strong>: Keep as-is (not a gap)</p>
+<p><strong>Gap Tagging</strong>:
+Tag each gap with:
+- Business driver (which strategic objective)
+- Capability impacted (capability ID)
+- Architecture principle (if related)
+- Regulatory requirement (if compliance gap)
+- Strategic importance (critical/high/medium/low)</p>
+<p><strong>Gap Clusters</strong>:
+Identify related gaps that should be addressed together:
+- Customer data gaps (MDM + data quality + integration)
+- Legacy modernization (replace app + migrate data + new infrastructure)
+- Cloud migration (app refactor + infrastructure + DevOps)</p>
+<p><strong>Output</strong>: Gap-Categorization-Matrix.md + Gap-Clusters.md</p>
+<h3 id="step-5-assess-gap-impact">Step 5: Assess Gap Impact<a class="headerlink" href="#step-5-assess-gap-impact" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-4 days</p>
+<p><strong>Activities</strong>:
+1. Assess business impact of each gap
+2. Assess technical complexity to close gap
+3. Estimate cost to close gap (rough order of magnitude)
+4. Estimate timeline to close gap
+5. Identify risks of not closing gap
+6. Identify risks of closing gap
+7. Assess dependencies between gaps
+8. Create impact assessment matrix</p>
+<p><strong>Business Impact Assessment</strong>:</p>
+<p><strong>Revenue Impact</strong>:
+- Revenue at risk if not addressed
+- Revenue opportunity if addressed
+- Customer impact (acquisition, retention, satisfaction)</p>
+<p><strong>Cost Impact</strong>:
+- Operational costs (inefficiency, manual work)
+- Compliance costs (fines, penalties)
+- Risk costs (security breaches, outages)</p>
+<p><strong>Strategic Impact</strong>:
+- Enables strategic initiative (blocks if not addressed)
+- Competitive advantage (differentiation)
+- Time to market (speed, agility)</p>
+<p><strong>Operational Impact</strong>:
+- Process efficiency (productivity gains)
+- Quality improvement (error reduction)
+- Risk reduction (security, compliance, resilience)</p>
+<p><strong>Impact Scoring</strong> (1-5 scale):
+- <strong>5 - Critical</strong>: Blocks strategic objective, high business risk
+- <strong>4 - High</strong>: Significant business impact, competitive disadvantage
+- <strong>3 - Medium</strong>: Moderate impact, efficiency/quality issues
+- <strong>2 - Low</strong>: Minor inconvenience, small impact
+- <strong>1 - Minimal</strong>: Negligible impact</p>
+<p><strong>Technical Complexity Assessment</strong>:</p>
+<p><strong>Complexity Factors</strong>:
+- Technical difficulty (simple to very complex)
+- Dependencies (number of systems/processes affected)
+- Data migration complexity
+- Integration complexity
+- Organizational change complexity
+- Vendor dependency
+- Skills availability</p>
+<p><strong>Complexity Scoring</strong> (1-5 scale):
+- <strong>5 - Very Complex</strong>: Multiple systems, major change, high risk
+- <strong>4 - Complex</strong>: Significant technical challenge, some risk
+- <strong>3 - Moderate</strong>: Standard complexity, manageable
+- <strong>2 - Simple</strong>: Straightforward technical solution
+- <strong>1 - Trivial</strong>: Minimal technical effort</p>
+<p><strong>Cost Estimation</strong>:
+Rough order of magnitude (ROM):
+- Development/implementation cost
+- Infrastructure/platform cost
+- License/subscription cost
+- Migration cost
+- Training cost
+- Ongoing operational cost</p>
+<p><strong>Timeline Estimation</strong>:
+- Quick win: 1-3 months
+- Short term: 3-6 months
+- Medium term: 6-12 months
+- Long term: 12-24 months
+- Strategic: 24+ months</p>
+<p><strong>Output</strong>: Gap-Impact-Assessment.md + Impact-Matrix.md</p>
+<h3 id="step-6-define-solution-building-blocks">Step 6: Define Solution Building Blocks<a class="headerlink" href="#step-6-define-solution-building-blocks" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Define reusable solution components
+2. Map solution building blocks to gaps
+3. Identify common patterns across gaps
+4. Define standard solutions for gap types
+5. Identify opportunities for reuse
+6. Document build vs. buy recommendations
+7. Create solution building blocks catalog</p>
+<p><strong>Solution Building Blocks (SBBs)</strong>:</p>
+<p><strong>Definition</strong>:
+- Reusable architectural components
+- Standard solutions to common problems
+- Can be physical (app, platform) or logical (pattern, standard)
+- Used across multiple projects/work packages</p>
+<p><strong>Types of SBBs</strong>:</p>
+<p><strong>Application Building Blocks (ABBs)</strong>:
+- Packaged applications (CRM, ERP, etc.)
+- Custom applications or microservices
+- Integration platforms
+- Data platforms
+- AI/ML platforms</p>
+<p><strong>Technology Building Blocks (TBBs)</strong>:
+- Cloud platforms (AWS, Azure, GCP)
+- Container orchestration (Kubernetes)
+- CI/CD platforms
+- Monitoring platforms
+- Security platforms</p>
+<p><strong>Pattern Building Blocks</strong>:
+- Integration patterns (API gateway, event-driven)
+- Data patterns (MDM, data lake, CDC)
+- Deployment patterns (blue-green, canary)
+- Security patterns (zero trust, IAM)</p>
+<p><strong>SBB Documentation</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>SBB ID: SBB-XXX
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>SBB Name: [Clear name]
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>Type: [ABB/TBB/Pattern]
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>Description: [What it does]
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>Addresses Gaps: [Gap IDs]
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>Build/Buy: [Build internally or buy]
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>Vendor Options: [If buy, which vendors]
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>Cost: [ROM cost]
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>Timeline: [Time to implement]
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>Dependencies: [Other SBBs required]
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>Standards: [Standards it implements]
+</span></code></pre></div></p>
+<p><strong>Build vs. Buy Analysis</strong>:</p>
+<p><strong>Build When</strong>:
+- Core competency or competitive advantage
+- Unique requirements not met by COTS
+- Integration with proprietary systems
+- Long-term cost advantage</p>
+<p><strong>Buy When</strong>:
+- Commodity functionality
+- Proven solutions available
+- Faster time to market
+- Lower total cost of ownership
+- Skills not available internally</p>
+<p><strong>Output</strong>: Solution-Building-Blocks.md + Build-Buy-Analysis.md</p>
+<h3 id="step-7-prioritize-gaps">Step 7: Prioritize Gaps<a class="headerlink" href="#step-7-prioritize-gaps" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Define prioritization criteria
+2. Score gaps against criteria
+3. Calculate priority scores
+4. Rank gaps by priority
+5. Group gaps into waves/phases
+6. Consider dependencies and sequencing
+7. Validate priorities with leadership
+8. Create prioritized transformation backlog</p>
+<p><strong>Prioritization Criteria</strong>:</p>
+<p><strong>Business Value</strong> (40% weight):
+- Strategic alignment
+- Revenue impact
+- Cost reduction
+- Risk mitigation
+- Customer impact</p>
+<p><strong>Urgency</strong> (20% weight):
+- Regulatory deadlines
+- Competitive pressure
+- Business pain level
+- Strategic timeline</p>
+<p><strong>Feasibility</strong> (25% weight):
+- Technical complexity
+- Cost (affordability)
+- Resource availability
+- Risk (implementation risk)
+- Dependencies</p>
+<p><strong>Architectural Fit</strong> (15% weight):
+- Principles compliance
+- Reusability potential
+- Strategic architecture alignment
+- Technical debt reduction</p>
+<p><strong>Priority Scoring Formula</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Priority Score = (Business Value × 0.40) + (Urgency × 0.20) + 
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>                 (Feasibility × 0.25) + (Architectural Fit × 0.15)
+</span></code></pre></div></p>
+<p><strong>Prioritization Framework</strong> (MoSCoW):
+- <strong>Must Have</strong>: Critical, regulatory, high business value, low risk
+- <strong>Should Have</strong>: Important, high value, manageable complexity
+- <strong>Could Have</strong>: Desirable, good value, lower priority
+- <strong>Won't Have (now)</strong>: Defer to future, low priority, high complexity</p>
+<p><strong>Sequencing Considerations</strong>:
+- <strong>Quick wins first</strong>: Build momentum, demonstrate value
+- <strong>Foundation before dependent</strong>: Infrastructure before applications
+- <strong>High value, low complexity</strong>: Maximize ROI early
+- <strong>Strategic enablers</strong>: Capabilities that enable other projects
+- <strong>Risk reduction</strong>: Address high-risk gaps early</p>
+<p><strong>Transformation Waves</strong>:
+- <strong>Wave 1 (0-6 months)</strong>: Quick wins + critical gaps
+- <strong>Wave 2 (6-12 months)</strong>: High value gaps + infrastructure
+- <strong>Wave 3 (12-18 months)</strong>: Major transformations
+- <strong>Wave 4 (18-24 months)</strong>: Strategic initiatives
+- <strong>Wave 5 (24+ months)</strong>: Continuous improvement</p>
+<p><strong>Output</strong>: Gap-Prioritization.md + Transformation-Backlog.md</p>
+<h3 id="step-8-create-gap-register">Step 8: Create Gap Register<a class="headerlink" href="#step-8-create-gap-register" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Consolidate all gap analysis artifacts
+2. Create comprehensive gap register
+3. Document gaps with full details
+4. Link gaps to work packages (preview)
+5. Create executive summary
+6. Prepare gap analysis report
+7. Create stakeholder presentations
+8. Obtain approval to proceed to roadmapping</p>
+<p><strong>Gap Register Contents</strong>:</p>
+<p><strong>For Each Gap</strong>:
+- Gap ID and name
+- Description (current → target)
+- Domain and category
+- Business impact score
+- Technical complexity score
+- Cost estimate (ROM)
+- Timeline estimate
+- Priority score and ranking
+- Recommended action (build/buy/transform/etc.)
+- Solution building blocks
+- Dependencies
+- Risks
+- Owner</p>
+<p><strong>Gap Register Organization</strong>:
+- Prioritized list (high to low)
+- Grouped by domain (business/data/app/tech)
+- Grouped by wave (1-5)
+- Grouped by capability
+- Filterable by multiple dimensions</p>
+<p><strong>Gap Analysis Report Structure</strong>:
+1. <strong>Executive Summary</strong>
+   - Key findings (top gaps)
+   - Transformation scope and scale
+   - Investment requirements
+   - Timeline and phases</p>
+<ol>
+<li><strong>Current State Assessment</strong></li>
+<li>Current architecture overview</li>
+<li>Key strengths to leverage</li>
+<li>
+<p>Major pain points and issues</p>
+</li>
+<li>
+<p><strong>Target Architecture Overview</strong></p>
+</li>
+<li>Target state vision</li>
+<li>
+<p>Key differences from current</p>
+</li>
+<li>
+<p><strong>Gap Analysis</strong></p>
+</li>
+<li>Gap summary (count by type/domain)</li>
+<li>Critical gaps (must address)</li>
+<li>High-impact gaps</li>
+<li>
+<p>Gap clusters</p>
+</li>
+<li>
+<p><strong>Prioritization</strong></p>
+</li>
+<li>Prioritization approach</li>
+<li>Transformation waves</li>
+<li>Quick wins</li>
+<li>
+<p>Strategic initiatives</p>
+</li>
+<li>
+<p><strong>Investment and Timeline</strong></p>
+</li>
+<li>Cost estimates by wave</li>
+<li>Resource requirements</li>
+<li>
+<p>Timeline overview</p>
+</li>
+<li>
+<p><strong>Risks and Dependencies</strong></p>
+</li>
+<li>Critical dependencies</li>
+<li>Key risks</li>
+<li>
+<p>Mitigation strategies</p>
+</li>
+<li>
+<p><strong>Next Steps</strong></p>
+</li>
+<li>Roadmap development</li>
+<li>Work package definition</li>
+<li>Governance approach</li>
+</ol>
+<p><strong>Approval Requirements</strong>:
+- Executive sponsor sign-off
+- Architecture Review Board approval
+- Transformation governance approval
+- Budget and resource commitment</p>
+<p><strong>Output</strong>: Gap-Register.md + Gap-Analysis-Report.md + Executive-Presentation.pptx</p>
+<h2 id="outputs">Outputs<a class="headerlink" href="#outputs" title="Permanent link">&para;</a></h2>
+<h3 id="primary-deliverables">Primary Deliverables<a class="headerlink" href="#primary-deliverables" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Current-State-Architecture.md</strong>: Documented current state</li>
+<li><strong>Gap-Analysis-Matrix.md</strong>: Current vs target comparison</li>
+<li><strong>Gap-Register.md</strong>: Comprehensive list of all gaps</li>
+<li><strong>Gap-Categorization-Matrix.md</strong>: Gaps organized by domain/type/action</li>
+<li><strong>Gap-Impact-Assessment.md</strong>: Business impact and complexity assessment</li>
+<li><strong>Solution-Building-Blocks.md</strong>: Reusable solution components</li>
+<li><strong>Gap-Prioritization.md</strong>: Prioritized transformation backlog</li>
+<li><strong>Transformation-Backlog.md</strong>: Phased list of gaps to address</li>
+<li><strong>Gap-Analysis-Report.md</strong>: Comprehensive report for stakeholders</li>
+</ol>
+<h3 id="supporting-artifacts">Supporting Artifacts<a class="headerlink" href="#supporting-artifacts" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Current state models (ArchiMate or diagrams)</li>
+<li>Comparison matrices</li>
+<li>Impact scoring matrices</li>
+<li>Build vs. buy analysis</li>
+<li>Executive presentation</li>
+<li>Stakeholder validation records</li>
+</ul>
+<h2 id="duration">Duration<a class="headerlink" href="#duration" title="Permanent link">&para;</a></h2>
+<p><strong>Total</strong>: 3-5 weeks</p>
+<h2 id="success-criteria">Success Criteria<a class="headerlink" href="#success-criteria" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Current state architecture documented and validated</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Comprehensive gap analysis completed (all domains)</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> All gaps categorized and described</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Business impact assessed for each gap</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Solution building blocks defined</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Gaps prioritized and sequenced</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Transformation waves defined</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Gap register complete and approved</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Executive and governance approval obtained</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Ready to proceed to roadmap planning</li>
+</ul>
+<h2 id="next-steps">Next Steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
+<p>After completing gap analysis:
+1. Create transformation roadmap: <code>*ea-roadmap</code> (define work packages and timeline)
+2. Define work packages for each gap or gap cluster
+3. Begin detailed planning for Wave 1 initiatives
+4. Start ARB reviews for major initiatives
+5. Initiate vendor selection processes (if buy decisions)</p>
+<h2 id="tips-for-success">Tips for Success<a class="headerlink" href="#tips-for-success" title="Permanent link">&para;</a></h2>
+<h3 id="current-state-documentation">Current State Documentation<a class="headerlink" href="#current-state-documentation" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Focus on facts, not blame</li>
+<li>Document "as-is" not "as-should-be"</li>
+<li>Identify pain points and issues</li>
+<li>Engage stakeholders for validation</li>
+<li>Don't spend too long on current state (timebox it)</li>
+</ul>
+<h3 id="gap-identification">Gap Identification<a class="headerlink" href="#gap-identification" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Be comprehensive but not exhaustive</li>
+<li>Focus on strategic gaps (not every small issue)</li>
+<li>Link gaps to business drivers</li>
+<li>Document dependencies clearly</li>
+<li>Group related gaps into clusters</li>
+</ul>
+<h3 id="impact-assessment">Impact Assessment<a class="headerlink" href="#impact-assessment" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Use consistent criteria</li>
+<li>Get business input on business impact</li>
+<li>Be realistic about complexity</li>
+<li>Consider total cost of ownership</li>
+<li>Factor in organizational change</li>
+</ul>
+<h3 id="prioritization">Prioritization<a class="headerlink" href="#prioritization" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Link to business strategy (not just technical merit)</li>
+<li>Balance quick wins with strategic initiatives</li>
+<li>Consider dependencies and sequencing</li>
+<li>Get executive alignment early</li>
+<li>Be willing to defer lower-priority gaps</li>
+</ul>
+<h2 id="common-challenges">Common Challenges<a class="headerlink" href="#common-challenges" title="Permanent link">&para;</a></h2>
+<h3 id="challenge-incomplete-current-state-knowledge">Challenge: Incomplete Current State Knowledge<a class="headerlink" href="#challenge-incomplete-current-state-knowledge" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Timebox current state assessment
+- Focus on high-level (don't go too deep)
+- Accept gaps in current state knowledge
+- Document assumptions
+- Refine during implementation</p>
+<h3 id="challenge-too-many-gaps">Challenge: Too Many Gaps<a class="headerlink" href="#challenge-too-many-gaps" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Focus on strategic gaps (not every issue)
+- Consolidate similar gaps
+- Group gaps into clusters
+- Ruthlessly prioritize
+- Phase over multiple years</p>
+<h3 id="challenge-everything-is-high-priority">Challenge: Everything is High Priority<a class="headerlink" href="#challenge-everything-is-high-priority" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Apply strict prioritization criteria
+- Force rank if needed
+- Show resource constraints clearly
+- Get executive alignment on trade-offs
+- Phase initiatives over multiple waves</p>
+<h3 id="challenge-disagreement-on-priorities">Challenge: Disagreement on Priorities<a class="headerlink" href="#challenge-disagreement-on-priorities" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Use objective criteria and data
+- Facilitate structured decision-making
+- Show business value clearly
+- Link to strategic objectives
+- Escalate to governance if needed
+- Accept that some subjectivity is normal</p>
+<h3 id="challenge-lack-of-cost-data">Challenge: Lack of Cost Data<a class="headerlink" href="#challenge-lack-of-cost-data" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Use rough order of magnitude (ROM)
+- Benchmark against similar projects
+- Use vendor estimates (if buy)
+- Document assumptions
+- Refine estimates during roadmap planning</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h2>
+<ul>
+<li>TOGAF 10: Phase E - Opportunities and Solutions</li>
+<li>TOGAF 10: Gap Analysis Technique</li>
+<li>ArchiMate 3.2: Implementation &amp; Migration Layer (for gap modeling)</li>
+<li>Prioritization frameworks (MoSCoW, WSJF, Cost of Delay)</li>
+</ul>
+<h2 id="template-files">Template Files<a class="headerlink" href="#template-files" title="Permanent link">&para;</a></h2>
+<p>Located in <code>_bmad/modules/bmea/templates/ea-templates/</code>:
+- RAID-Log-template.md (for tracking gaps as risks/issues)
+- Architecture-Roadmap-template.md (gaps become work packages)</p>
+<h2 id="integration-with-bmad">Integration with BMAD<a class="headerlink" href="#integration-with-bmad" title="Permanent link">&para;</a></h2>
+<p>Gap analysis directly feeds BMAD implementation:</p>
+<p><strong>PM Agent Context</strong>:
+- Gap Register → Work package priorities
+- Solution Building Blocks → Product features
+- Business impact → Business case for PRDs</p>
+<p><strong>Transformation Flow</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Gap-123: Customer MDM capability missing
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>  ↓ (grouped into work package)
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>WP-05: Implement Customer Master Data Management
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>  ↓ (handed to PM)
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>PRD-05: Customer MDM Platform
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>  ↓ (BMAD development)
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>Implementation using BMAD Method
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>  ↓ (gap closed)
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>Capability maturity improved (L1 → L3)
+</span></code></pre></div></p>
+<p><strong>Traceability</strong>:
+- Gap → Work Package → PRD → Epic → Story → Code → Gap Closure
+- Gap Impact → Business Value → KPIs → Measurement</p>
+<p><strong>Gap Register Usage</strong>:
+- RAID-Log-template.md tracks gaps as issues/risks
+- Architecture-Roadmap-template.md converts gaps to work packages
+- PM Agent references gap analysis when creating PRDs
+- SM Agent monitors gap closure progress</p>
+<hr />
+<p><strong>Workflow Type</strong>: Analysis<br />
+<strong>Frequency</strong>: Every 2-3 years, or when major architecture changes<br />
+<strong>Complexity</strong>: Medium-High<br />
+<strong>Stakeholder Involvement</strong>: High<br />
+<strong>TOGAF Phase</strong>: E - Opportunities and Solutions</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+    
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Created">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/your-github-username/template-archi_bmad" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener" title="linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../../../../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../../../../../../js/timeago.min.js"></script>
+      
+        <script src="../../../../../../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../../../../../../javascripts/extra.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

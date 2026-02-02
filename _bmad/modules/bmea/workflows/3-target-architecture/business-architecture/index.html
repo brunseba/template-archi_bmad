@@ -1,0 +1,2525 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Enterprise Architecture Template using BMAD Method with TOGAF and ArchiMate">
+      
+      
+        <meta name="author" content="Enterprise Architecture Team">
+      
+      
+        <link rel="canonical" href="https://your-github-username.github.io/template-archi_bmad/_bmad/modules/bmea/workflows/3-target-architecture/business-architecture/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Business Architecture Workflow - BMAD Enterprise Architecture Template</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../css/timeago.css">
+    
+      <link rel="stylesheet" href="../../../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#business-architecture-workflow" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../../../.." title="BMAD Enterprise Architecture Template" class="md-header__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            BMAD Enterprise Architecture Template
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Business Architecture Workflow
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../getting-started/overview/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../bmea/introduction/" class="md-tabs__link">
+          
+  
+  
+  BMEA Module
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../architecture/vision/" class="md-tabs__link">
+          
+  
+  
+  Architecture
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../integration/bmad-integration/" class="md-tabs__link">
+          
+  
+  
+  Integration
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../reference/togaf/" class="md-tabs__link">
+          
+  
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../about/changelog/" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../../../.." title="BMAD Enterprise Architecture Template" class="md-nav__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    BMAD Enterprise Architecture Template
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMEA Module
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    BMEA Module
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/howto-use-bmea/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to Use BMEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/workflows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/capabilities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Capability Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/target/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Target Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/bmad-integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMAD Integration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/document-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Document Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/work-packages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Work Packages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/togaf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TOGAF ADM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/archimate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ArchiMate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Agent
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#workflow-id" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow ID
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#togaf-phase" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOGAF Phase
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inputs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#process-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Process Steps
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Process Steps">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-define-target-operating-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Define Target Operating Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-design-value-streams" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Design Value Streams
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-model-business-processes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Model Business Processes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-define-organization-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: Define Organization Structure
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-specify-business-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: Specify Business Services
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-model-business-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: Model Business Objects
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-7-create-archimate-business-layer-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 7: Create ArchiMate Business Layer Models
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-8-validate-with-stakeholders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 8: Validate with Stakeholders
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#outputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outputs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Outputs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#primary-deliverables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Primary Deliverables
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#supporting-artifacts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supporting Artifacts
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#duration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Duration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#success-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Success Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next Steps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-for-success" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips for Success
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tips for Success">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#operating-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operating Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#value-streams" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Value Streams
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#process-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Process Modeling
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#archimate-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ArchiMate Modeling
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-challenges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Challenges
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Common Challenges">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#challenge-too-much-detail-too-soon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Too Much Detail Too Soon
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-disagreement-on-operating-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Disagreement on Operating Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-organization-design-resistance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Organization Design Resistance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-process-organization-misalignment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Process-Organization Misalignment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-overwhelming-number-of-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Overwhelming Number of Services
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#template-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Template Files
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#archimate-templates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ArchiMate Templates
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration-with-bmad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration with BMAD
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="business-architecture-workflow">Business Architecture Workflow<a class="headerlink" href="#business-architecture-workflow" title="Permanent link">&para;</a></h1>
+<h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
+<p>Design the target state business architecture defining the operating model, value streams, business processes, organization structure, and business services. This is TOGAF Phase B focusing on the future state business architecture.</p>
+<h2 id="agent">Agent<a class="headerlink" href="#agent" title="Permanent link">&para;</a></h2>
+<p><strong>Business Architect</strong></p>
+<h2 id="workflow-id">Workflow ID<a class="headerlink" href="#workflow-id" title="Permanent link">&para;</a></h2>
+<p><code>*business-architecture</code></p>
+<h2 id="purpose">Purpose<a class="headerlink" href="#purpose" title="Permanent link">&para;</a></h2>
+<p>Create a comprehensive business architecture that defines how the organization will operate in the target state, including value delivery mechanisms, business capabilities, processes, services, and organizational structures required to achieve strategic objectives.</p>
+<h2 id="togaf-phase">TOGAF Phase<a class="headerlink" href="#togaf-phase" title="Permanent link">&para;</a></h2>
+<p><strong>Phase B</strong> - Business Architecture (Target State)</p>
+<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
+<ul>
+<li>EA vision completed (<code>*ea-vision</code>)</li>
+<li>Capability assessment completed (<code>*capability-assessment</code>)</li>
+<li>Architecture principles established</li>
+<li>Stakeholder concerns documented</li>
+<li>Business strategy understood</li>
+</ul>
+<h2 id="inputs">Inputs<a class="headerlink" href="#inputs" title="Permanent link">&para;</a></h2>
+<ul>
+<li>EA-Vision.md</li>
+<li>Architecture-Principles.md</li>
+<li>Capability-Map.md</li>
+<li>Capability-Maturity-Assessment.md</li>
+<li>Business-Drivers.md</li>
+<li>Stakeholder-Concerns.md</li>
+<li>Current business processes (if documented)</li>
+<li>Industry reference architectures</li>
+</ul>
+<h2 id="process-steps">Process Steps<a class="headerlink" href="#process-steps" title="Permanent link">&para;</a></h2>
+<h3 id="step-1-define-target-operating-model">Step 1: Define Target Operating Model<a class="headerlink" href="#step-1-define-target-operating-model" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-5 days</p>
+<p><strong>Activities</strong>:
+1. Define strategic operating model choices
+2. Determine organization structure approach
+3. Define process standardization vs. flexibility
+4. Determine centralization vs. decentralization
+5. Define sourcing strategy (internal/external)
+6. Document governance and decision rights
+7. Create high-level operating model blueprint
+8. Validate with leadership</p>
+<p><strong>Operating Model Dimensions</strong>:</p>
+<p><strong>Standardization</strong>:
+- <strong>High</strong>: Common processes across organization (efficiency focus)
+- <strong>Low</strong>: Diverse processes per business unit (customization focus)</p>
+<p><strong>Integration</strong>:
+- <strong>High</strong>: Shared data and systems (coordination focus)
+- <strong>Low</strong>: Independent operations (autonomy focus)</p>
+<p><strong>Operating Model Types</strong> (based on standardization + integration):
+- <strong>Coordination</strong>: Low standardization, high integration (shared customer data)
+- <strong>Diversification</strong>: Low standardization, low integration (holding company)
+- <strong>Replication</strong>: High standardization, low integration (franchise model)
+- <strong>Unification</strong>: High standardization, high integration (centralized operations)</p>
+<p><strong>Key Decisions</strong>:
+- Centralized vs. decentralized functions
+- Shared services vs. embedded capabilities
+- Geographic operating model
+- Customer engagement model
+- Channel strategy
+- Partner ecosystem approach</p>
+<p><strong>Output</strong>: Target-Operating-Model.md</p>
+<h3 id="step-2-design-value-streams">Step 2: Design Value Streams<a class="headerlink" href="#step-2-design-value-streams" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-4 days</p>
+<p><strong>Activities</strong>:
+1. Identify core value streams (end-to-end)
+2. Define value stream stages
+3. Map stakeholders involved in each stage
+4. Identify capabilities required per stage
+5. Document value delivered at each stage
+6. Define value stream metrics
+7. Create value stream maps (visual)
+8. Validate with business stakeholders</p>
+<p><strong>Value Stream Characteristics</strong>:
+- End-to-end perspective (trigger to outcome)
+- Customer-centric or stakeholder-centric
+- Cross-functional (spans organization)
+- Measurable value delivery
+- Repeatable and optimizable</p>
+<p><strong>Example Value Streams</strong>:
+- Customer Acquisition (Marketing → Sales → Onboarding)
+- Order-to-Cash (Order → Fulfillment → Payment)
+- Service Delivery (Request → Delivery → Closure)
+- Product Development (Concept → Launch → Support)
+- Incident Resolution (Detection → Resolution → Prevention)</p>
+<p><strong>Value Stream Mapping Elements</strong>:
+- <strong>Stages</strong>: Major steps in value delivery
+- <strong>Stakeholders</strong>: Who is involved (customer, partners, internal)
+- <strong>Capabilities</strong>: What capabilities are exercised
+- <strong>Value</strong>: What value is created at each stage
+- <strong>Metrics</strong>: How performance is measured (lead time, quality, cost)
+- <strong>Pain Points</strong>: Current problems or inefficiencies
+- <strong>Opportunities</strong>: Where improvements can be made</p>
+<p><strong>ArchiMate Modeling</strong>:
+Use Strategy and Business layers:
+- <strong>Value Stream</strong> (strategy layer)
+- <strong>Business Process</strong> elements (business layer)
+- <strong>Business Actor</strong> and <strong>Business Role</strong>
+- <strong>Flow</strong> relationships showing sequence</p>
+<p><strong>Output</strong>: Value-Stream-Maps.drawio + Value-Stream-Definitions.md</p>
+<h3 id="step-3-model-business-processes">Step 3: Model Business Processes<a class="headerlink" href="#step-3-model-business-processes" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 5-7 days</p>
+<p><strong>Activities</strong>:
+1. Identify key business processes
+2. Map processes to capabilities
+3. Define process scope and boundaries
+4. Document process steps (high-level)
+5. Identify process inputs and outputs
+6. Define process roles and responsibilities (RACI)
+7. Specify process triggers and events
+8. Create process models (BPMN or ArchiMate)
+9. Validate with process owners</p>
+<p><strong>Process Hierarchy</strong>:
+- <strong>Level 0</strong>: Value streams (end-to-end)
+- <strong>Level 1</strong>: Core business processes (major functions)
+- <strong>Level 2</strong>: Sub-processes (detailed activities)
+- <strong>Level 3</strong>: Tasks and activities (if needed for key processes)</p>
+<p><strong>Process Documentation Elements</strong>:
+- <strong>Process Name</strong>: Clear, action-oriented (verb-noun)
+- <strong>Purpose</strong>: Why this process exists
+- <strong>Scope</strong>: What's included/excluded
+- <strong>Trigger</strong>: What initiates the process
+- <strong>Inputs</strong>: Information or materials needed
+- <strong>Activities</strong>: Steps to execute (sequence)
+- <strong>Decisions</strong>: Choice points in the process
+- <strong>Outputs</strong>: What the process produces
+- <strong>Roles</strong>: Who performs each activity (RACI)
+- <strong>Systems</strong>: Applications supporting the process
+- <strong>Metrics</strong>: How process performance is measured</p>
+<p><strong>ArchiMate Modeling</strong>:
+Use Business layer:
+- <strong>Business Process</strong> elements
+- <strong>Business Service</strong> (what process provides)
+- <strong>Business Object</strong> (what process manipulates)
+- <strong>Business Actor/Role</strong> (who performs)
+- <strong>Triggering</strong> and <strong>Flow</strong> relationships</p>
+<p><strong>Process Prioritization</strong>:
+Focus detailed modeling on:
+- Processes undergoing transformation
+- Processes with significant pain points
+- Processes critical to strategic objectives
+- Processes with high business value
+- Processes requiring compliance</p>
+<p><strong>Output</strong>: Business-Process-Models.drawio + Process-Definitions.md</p>
+<h3 id="step-4-define-organization-structure">Step 4: Define Organization Structure<a class="headerlink" href="#step-4-define-organization-structure" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Define target organizational structure
+2. Identify key roles and responsibilities
+3. Map roles to business processes
+4. Define reporting relationships
+5. Specify decision-making authority
+6. Document accountability (RACI matrices)
+7. Identify skill requirements per role
+8. Address organizational changes from current state
+9. Create organization models</p>
+<p><strong>Organizational Elements to Define</strong>:
+- <strong>Structure</strong>: Hierarchical, matrix, flat, hybrid
+- <strong>Business Units</strong>: Divisions, departments, teams
+- <strong>Roles</strong>: Positions with specific responsibilities
+- <strong>Locations</strong>: Geographic distribution
+- <strong>Reporting</strong>: Solid line, dotted line relationships
+- <strong>Governance</strong>: Decision rights and accountability</p>
+<p><strong>RACI Matrix</strong>:
+Create RACI for key processes and capabilities:
+- <strong>R</strong> (Responsible): Who does the work
+- <strong>A</strong> (Accountable): Who approves/owns outcome
+- <strong>C</strong> (Consulted): Who provides input
+- <strong>I</strong> (Informed): Who needs to know</p>
+<p><strong>Organizational Principles</strong>:
+Reference Architecture-Principles.md for:
+- Span of control guidelines
+- Decision delegation philosophy
+- Centralized vs. decentralized functions
+- Matrix vs. hierarchical approach</p>
+<p><strong>Change Impact Analysis</strong>:
+- Roles to be created
+- Roles to be eliminated or changed
+- Skills to be developed
+- Reporting relationships to change
+- Change management implications</p>
+<p><strong>Output</strong>: Organization-Model.md + RACI-Matrix.md</p>
+<h3 id="step-5-specify-business-services">Step 5: Specify Business Services<a class="headerlink" href="#step-5-specify-business-services" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Identify business services offered
+2. Define service scope and purpose
+3. Document service consumers (internal/external)
+4. Specify service interfaces (how consumed)
+5. Define service level expectations
+6. Map services to capabilities
+7. Map services to processes that realize them
+8. Create business services catalog
+9. Model in ArchiMate</p>
+<p><strong>Business Service Definition</strong>:
+- <strong>Service Name</strong>: Clear, customer-facing name
+- <strong>Purpose</strong>: What value the service provides
+- <strong>Consumers</strong>: Who uses the service
+- <strong>Provider</strong>: Which business unit provides it
+- <strong>Interface</strong>: How service is accessed (channel, API, portal)
+- <strong>Service Level</strong>: Performance expectations (response time, availability)
+- <strong>Capabilities Required</strong>: What capabilities enable the service
+- <strong>Processes</strong>: Which processes realize the service</p>
+<p><strong>Service Types</strong>:
+- <strong>Customer-Facing Services</strong>: Directly consumed by external customers
+- <strong>Internal Services</strong>: Consumed by internal business units
+- <strong>Shared Services</strong>: Common services used across organization
+- <strong>Platform Services</strong>: Foundation services (e.g., identity, payments)</p>
+<p><strong>Example Services</strong>:
+- Customer Onboarding Service
+- Order Management Service
+- Payment Processing Service
+- Customer Support Service
+- Reporting and Analytics Service</p>
+<p><strong>ArchiMate Modeling</strong>:
+- <strong>Business Service</strong> elements (business layer)
+- <strong>Serves</strong> relationships to business actors
+- <strong>Realizes</strong> by business processes
+- <strong>Accesses</strong> business objects (data)</p>
+<p><strong>Output</strong>: Business-Services-Catalog.md</p>
+<h3 id="step-6-model-business-objects">Step 6: Model Business Objects<a class="headerlink" href="#step-6-model-business-objects" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Identify key business objects (entities)
+2. Define business object attributes (high-level)
+3. Document business object lifecycle
+4. Identify relationships between objects
+5. Map objects to processes that create/use them
+6. Define data ownership and stewardship
+7. Create conceptual data model
+8. Model in ArchiMate</p>
+<p><strong>Business Objects to Identify</strong>:
+- <strong>Core Business Objects</strong>: Customer, Product, Order, Contract, etc.
+- <strong>Supporting Objects</strong>: Invoice, Shipment, Payment, etc.
+- <strong>Reference Data</strong>: Category, Status, Type, etc.</p>
+<p><strong>Business Object Definition</strong>:
+- <strong>Object Name</strong>: Clear business term
+- <strong>Definition</strong>: What the object represents
+- <strong>Key Attributes</strong>: Important properties (high-level)
+- <strong>Lifecycle</strong>: States the object goes through
+- <strong>Ownership</strong>: Who is responsible for data quality
+- <strong>Relationships</strong>: How it relates to other objects
+- <strong>Used By</strong>: Which processes use this object</p>
+<p><strong>Lifecycle States Example</strong> (Order):
+- Created → Validated → Approved → Fulfilled → Closed → Archived</p>
+<p><strong>ArchiMate Modeling</strong>:
+- <strong>Business Object</strong> elements (business layer)
+- <strong>Association</strong> relationships between objects
+- <strong>Access</strong> by business processes
+- <strong>Represents</strong> by data objects (application layer link)</p>
+<p><strong>Output</strong>: Business-Objects-Model.md + Conceptual-Data-Model.drawio</p>
+<h3 id="step-7-create-archimate-business-layer-models">Step 7: Create ArchiMate Business Layer Models<a class="headerlink" href="#step-7-create-archimate-business-layer-models" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-4 days</p>
+<p><strong>Activities</strong>:
+1. Create business motivation view (goals, outcomes)
+2. Create capability realization view
+3. Create value stream view
+4. Create business process view
+5. Create organization view
+6. Create business service view
+7. Create complete business architecture model
+8. Document viewpoints for different stakeholders
+9. Validate models with stakeholders</p>
+<p><strong>ArchiMate Business Layer Views</strong>:</p>
+<p><strong>1. Business Motivation View</strong>:
+- Stakeholders, Drivers, Goals, Outcomes
+- Capabilities required to achieve goals
+- Value propositions</p>
+<p><strong>2. Capability Realization View</strong>:
+- Capabilities (from capability map)
+- Business processes that realize capabilities
+- Business services that expose capabilities
+- Organizational units responsible</p>
+<p><strong>3. Value Stream View</strong>:
+- Value streams (end-to-end)
+- Business processes in sequence
+- Stakeholders involved
+- Value delivered at each stage</p>
+<p><strong>4. Business Process View</strong>:
+- Core business processes
+- Process decomposition
+- Process flow and relationships
+- Roles performing processes
+- Services provided by processes</p>
+<p><strong>5. Organization View</strong>:
+- Business actors (roles, units)
+- Relationships and reporting
+- Process accountability</p>
+<p><strong>6. Business Service View</strong>:
+- Business services offered
+- Service consumers
+- Processes realizing services
+- Business objects accessed</p>
+<p><strong>Viewpoint Selection</strong>:
+Tailor views to stakeholder needs:
+- <strong>Executive View</strong>: Goals, outcomes, capabilities, value
+- <strong>Business Leader View</strong>: Processes, organization, services
+- <strong>Process Owner View</strong>: Detailed process, roles, objects
+- <strong>Architect View</strong>: Complete model with all relationships</p>
+<p><strong>Output</strong>: Business-Architecture-Models.drawio (ArchiMate)</p>
+<h3 id="step-8-validate-with-stakeholders">Step 8: Validate with Stakeholders<a class="headerlink" href="#step-8-validate-with-stakeholders" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Prepare validation materials
+2. Conduct stakeholder review sessions
+3. Walk through business architecture artifacts
+4. Gather feedback and questions
+5. Address concerns and gaps
+6. Refine architecture based on feedback
+7. Obtain stakeholder approval
+8. Document decisions and assumptions</p>
+<p><strong>Validation Approach</strong>:
+- One-on-one reviews with key stakeholders
+- Workshop sessions for process validation
+- Executive presentation for approval
+- Use visual models (easier to understand)
+- Focus on value and outcomes
+- Address "what's different" explicitly</p>
+<p><strong>Validation Questions</strong>:
+- Does this support our strategic objectives?
+- Can we realistically implement this?
+- What are the risks and dependencies?
+- What is the business impact and value?
+- What changes from current state?
+- What's the timeline and investment required?
+- Do we have the capabilities and skills?</p>
+<p><strong>Feedback Incorporation</strong>:
+- Document all feedback
+- Categorize (major change, minor refinement, clarification)
+- Prioritize based on impact
+- Update architecture artifacts
+- Track decisions in decision log
+- Communicate changes to stakeholders</p>
+<p><strong>Output</strong>: Validated Business-Architecture.md + Stakeholder-Approval.md</p>
+<h2 id="outputs">Outputs<a class="headerlink" href="#outputs" title="Permanent link">&para;</a></h2>
+<h3 id="primary-deliverables">Primary Deliverables<a class="headerlink" href="#primary-deliverables" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Target-Operating-Model.md</strong>: Strategic operating model definition</li>
+<li><strong>Value-Stream-Maps.drawio</strong>: End-to-end value stream visualizations</li>
+<li><strong>Business-Process-Models.drawio</strong>: Key business process models</li>
+<li><strong>Organization-Model.md</strong>: Target organizational structure and roles</li>
+<li><strong>Business-Services-Catalog.md</strong>: Complete business services catalog</li>
+<li><strong>Business-Objects-Model.md</strong>: Key business entities and relationships</li>
+<li><strong>Business-Architecture-Models.drawio</strong>: Complete ArchiMate business layer models</li>
+<li><strong>Business-Architecture.md</strong>: Comprehensive business architecture document</li>
+</ol>
+<h3 id="supporting-artifacts">Supporting Artifacts<a class="headerlink" href="#supporting-artifacts" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Process definitions (detailed for key processes)</li>
+<li>RACI matrices</li>
+<li>Decision logs</li>
+<li>Stakeholder validation records</li>
+<li>Change impact analysis</li>
+<li>ArchiMate viewpoints for different audiences</li>
+</ul>
+<h2 id="duration">Duration<a class="headerlink" href="#duration" title="Permanent link">&para;</a></h2>
+<p><strong>Total</strong>: 3-6 weeks (depends on scope and complexity)</p>
+<h2 id="success-criteria">Success Criteria<a class="headerlink" href="#success-criteria" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Target operating model defined and agreed</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Core value streams mapped and validated</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Key business processes modeled</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Target organization structure defined</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Business services catalog complete</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Business objects identified and modeled</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> ArchiMate business layer models created</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Stakeholder validation and approval obtained</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Clear linkage to EA vision and capabilities</li>
+</ul>
+<h2 id="next-steps">Next Steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
+<p>After completing business architecture:
+1. Design target technology architecture: <code>*target-architecture</code> (Phases C-D)
+2. Perform gap analysis between current and target: <code>*gap-analysis</code>
+3. Create transformation roadmap: <code>*ea-roadmap</code>
+4. Hand off process designs for detailed modeling
+5. Begin change impact assessment</p>
+<h2 id="tips-for-success">Tips for Success<a class="headerlink" href="#tips-for-success" title="Permanent link">&para;</a></h2>
+<h3 id="operating-model">Operating Model<a class="headerlink" href="#operating-model" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Start with strategy (don't just copy best practices)</li>
+<li>Make explicit choices (standardization, integration, sourcing)</li>
+<li>Link operating model to business strategy and goals</li>
+<li>Consider organizational culture and change capacity</li>
+<li>Be realistic about timeline for transformation</li>
+</ul>
+<h3 id="value-streams">Value Streams<a class="headerlink" href="#value-streams" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Focus on customer value (not internal efficiency alone)</li>
+<li>Keep value streams high-level (5-7 stages typical)</li>
+<li>Involve business stakeholders in mapping</li>
+<li>Identify pain points and opportunities explicitly</li>
+<li>Use value streams to drive process priorities</li>
+</ul>
+<h3 id="process-modeling">Process Modeling<a class="headerlink" href="#process-modeling" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Don't model everything (focus on strategic processes)</li>
+<li>Keep process models high-level initially</li>
+<li>Use standard notation (BPMN or ArchiMate)</li>
+<li>Document assumptions and decisions</li>
+<li>Validate with process owners and performers</li>
+</ul>
+<h3 id="archimate-modeling">ArchiMate Modeling<a class="headerlink" href="#archimate-modeling" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Start simple, add detail incrementally</li>
+<li>Use viewpoints for different stakeholders</li>
+<li>Keep models clean and readable</li>
+<li>Link business layer to strategy layer (motivation)</li>
+<li>Prepare for application layer linkage (next phase)</li>
+</ul>
+<h2 id="common-challenges">Common Challenges<a class="headerlink" href="#common-challenges" title="Permanent link">&para;</a></h2>
+<h3 id="challenge-too-much-detail-too-soon">Challenge: Too Much Detail Too Soon<a class="headerlink" href="#challenge-too-much-detail-too-soon" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Focus on strategic and transformational processes first
+- Keep models high-level (Level 1-2 processes)
+- Defer detailed modeling until implementation
+- Use progressive elaboration approach
+- Prioritize based on business value</p>
+<h3 id="challenge-disagreement-on-operating-model">Challenge: Disagreement on Operating Model<a class="headerlink" href="#challenge-disagreement-on-operating-model" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Facilitate structured decision-making
+- Use tradeoff analysis (pros/cons of options)
+- Link choices to business strategy explicitly
+- Consider phased approach (evolve operating model)
+- Get executive alignment early</p>
+<h3 id="challenge-organization-design-resistance">Challenge: Organization Design Resistance<a class="headerlink" href="#challenge-organization-design-resistance" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Involve stakeholders in design process
+- Explain rationale for changes clearly
+- Show link to business outcomes
+- Address change concerns explicitly
+- Phase organizational changes if needed
+- Provide transition support plan</p>
+<h3 id="challenge-process-organization-misalignment">Challenge: Process-Organization Misalignment<a class="headerlink" href="#challenge-process-organization-misalignment" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Processes should follow value streams (not org chart)
+- Use RACI to clarify accountability without changing org
+- Consider matrix structure if needed
+- Align organization to key processes over time
+- Accept some misalignment initially</p>
+<h3 id="challenge-overwhelming-number-of-services">Challenge: Overwhelming Number of Services<a class="headerlink" href="#challenge-overwhelming-number-of-services" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Start with customer-facing services
+- Add shared services that enable multiple processes
+- Consolidate similar services
+- Use service hierarchy (composite services)
+- Defer detailed service design to later phase</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h2>
+<ul>
+<li>TOGAF 10: Phase B - Business Architecture</li>
+<li>TOGAF 10: Operating Models</li>
+<li>ArchiMate 3.2: Business Layer</li>
+<li>ArchiMate 3.2: Strategy Layer</li>
+<li>Value Stream Mapping guides</li>
+<li>BPMN 2.0 Specification</li>
+</ul>
+<h2 id="template-files">Template Files<a class="headerlink" href="#template-files" title="Permanent link">&para;</a></h2>
+<p>Located in <code>_bmad/modules/bmea/templates/ea-templates/</code>:
+- Business-Architecture-template.md
+- Capability-Map-template.md (capability linkage)
+- Requirements-EA-template.md (process requirements)</p>
+<h2 id="archimate-templates">ArchiMate Templates<a class="headerlink" href="#archimate-templates" title="Permanent link">&para;</a></h2>
+<p>Located in <code>_bmad/modules/bmea/templates/archimate/</code>:
+- archimate-customer-template-v2.drawio (Business layer tabs)
+- Use Business Process, Business Service, Business Actor, Business Object elements
+- Link to Strategy layer (capabilities, goals)</p>
+<h2 id="integration-with-bmad">Integration with BMAD<a class="headerlink" href="#integration-with-bmad" title="Permanent link">&para;</a></h2>
+<p>Business architecture provides critical context for BMAD development:</p>
+<p><strong>PM Agent Context</strong>:
+- Value streams guide epic and feature breakdown
+- Business processes provide context for PRDs
+- Business services define product boundaries</p>
+<p><strong>Analyst Agent Context</strong>:
+- Business processes → user stories
+- Business objects → data requirements
+- Business services → acceptance criteria</p>
+<p><strong>Architect Agent Context</strong>:
+- Business services → application services
+- Business objects → data architecture
+- Organization model → deployment and access control</p>
+<p><strong>Traceability</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Business Goal → Capability → Value Stream → Business Process → Business Service
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  → PRD → Epic → Story → Application Service → Code
+</span></code></pre></div></p>
+<p>When implementing in BMAD:
+- Business processes become user journeys
+- Business services define feature boundaries
+- Business objects drive data model design
+- Value streams guide product roadmap</p>
+<hr />
+<p><strong>Workflow Type</strong>: Design<br />
+<strong>Frequency</strong>: Every 2-3 years, or with major strategic change<br />
+<strong>Complexity</strong>: High<br />
+<strong>Stakeholder Involvement</strong>: Very High<br />
+<strong>TOGAF Phase</strong>: B - Business Architecture (Target State)</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+    
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Created">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/your-github-username/template-archi_bmad" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener" title="linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../../../../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../../../../../../js/timeago.min.js"></script>
+      
+        <script src="../../../../../../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../../../../../../javascripts/extra.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

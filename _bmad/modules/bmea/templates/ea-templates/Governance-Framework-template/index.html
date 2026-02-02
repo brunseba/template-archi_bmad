@@ -1,0 +1,2900 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Enterprise Architecture Template using BMAD Method with TOGAF and ArchiMate">
+      
+      
+        <meta name="author" content="Enterprise Architecture Team">
+      
+      
+        <link rel="canonical" href="https://your-github-username.github.io/template-archi_bmad/_bmad/modules/bmea/templates/ea-templates/Governance-Framework-template/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Enterprise Architecture Governance Framework - BMAD Enterprise Architecture Template</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../css/timeago.css">
+    
+      <link rel="stylesheet" href="../../../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#enterprise-architecture-governance-framework" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../../../.." title="BMAD Enterprise Architecture Template" class="md-header__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            BMAD Enterprise Architecture Template
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Enterprise Architecture Governance Framework
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../getting-started/overview/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../bmea/introduction/" class="md-tabs__link">
+          
+  
+  
+  BMEA Module
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../architecture/vision/" class="md-tabs__link">
+          
+  
+  
+  Architecture
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../integration/bmad-integration/" class="md-tabs__link">
+          
+  
+  
+  Integration
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../reference/togaf/" class="md-tabs__link">
+          
+  
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../about/changelog/" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../../../.." title="BMAD Enterprise Architecture Template" class="md-nav__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    BMAD Enterprise Architecture Template
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMEA Module
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    BMEA Module
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/howto-use-bmea/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to Use BMEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/workflows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/capabilities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Capability Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/target/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Target Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/bmad-integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMAD Integration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/document-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Document Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/work-packages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Work Packages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/togaf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TOGAF ADM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/archimate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ArchiMate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#executive-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Executive Summary
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-governance-purpose-and-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Governance Purpose and Objectives
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Governance Purpose and Objectives">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Purpose
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Objectives
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Scope
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-governance-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Governance Structure
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Governance Structure">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-architecture-review-board-arb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Architecture Review Board (ARB)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-architecture-steering-committee" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Architecture Steering Committee
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-domain-architecture-teams" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Domain Architecture Teams
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-roles-and-responsibilities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Roles and Responsibilities
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Roles and Responsibilities">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-executive-sponsor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Executive Sponsor
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-chief-enterprise-architect" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Chief Enterprise Architect
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-domain-architects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Domain Architects
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-solution-architects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 Solution Architects
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-project-managers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 Project Managers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-business-stakeholders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 Business Stakeholders
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-governance-processes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Governance Processes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Governance Processes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-architecture-review-process" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Architecture Review Process
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-exception-process" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Exception Process
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-compliance-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Compliance Verification
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-architecture-artifacts-and-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Architecture Artifacts and Repository
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Architecture Artifacts and Repository">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-required-artifacts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Required Artifacts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-architecture-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Architecture Repository
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-architecture-standards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Architecture Standards
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-architecture-decision-records-adrs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Architecture Decision Records (ADRs)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Architecture Decision Records (ADRs)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Purpose
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-when-to-create-adr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 When to Create ADR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-adr-template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 ADR Template
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-metrics-and-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Metrics and Reporting
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Metrics and Reporting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-architecture-governance-metrics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 Architecture Governance Metrics
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-reporting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 Reporting
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73-escalation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3 Escalation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-change-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Change Management
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Change Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-architecture-change-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 Architecture Change Types
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-change-process" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2 Change Process
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-governance-maturity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Governance Maturity
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Governance Maturity">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-maturity-levels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 Maturity Levels
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-maturity-improvement-plan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 Maturity Improvement Plan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-integration-with-sdlcpmo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Integration with SDLC/PMO
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Integration with SDLC/PMO">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-project-gates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1 Project Gates
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102-agile-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2 Agile Integration
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-governance-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Governance Tools
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Governance Tools">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-current-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.1 Current Tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-future-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.2 Future Tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-success-factors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Success Factors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Success Factors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121-critical-success-factors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.1 Critical Success Factors
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#122-risks-to-governance-effectiveness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.2 Risks to Governance Effectiveness
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-review-and-updates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Review and Updates
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-approval" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Approval
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appendices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Appendices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#appendix-a-raci-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendix A: RACI Matrix
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#appendix-b-arb-meeting-template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendix B: ARB Meeting Template
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="enterprise-architecture-governance-framework">Enterprise Architecture Governance Framework<a class="headerlink" href="#enterprise-architecture-governance-framework" title="Permanent link">&para;</a></h1>
+<p><strong>Organization</strong>: [Organization Name]<br />
+<strong>Date</strong>: [Date]<br />
+<strong>Version</strong>: 1.0<br />
+<strong>Author</strong>: [Enterprise Architect Name]<br />
+<strong>Status</strong>: [Draft | In Review | Approved]</p>
+<hr />
+<h2 id="executive-summary">Executive Summary<a class="headerlink" href="#executive-summary" title="Permanent link">&para;</a></h2>
+<p>This document defines the governance framework for Enterprise Architecture within [Organization Name]. It establishes the structure, processes, roles, and responsibilities for ensuring architecture decisions align with business strategy and comply with established principles and standards.</p>
+<h2 id="1-governance-purpose-and-objectives">1. Governance Purpose and Objectives<a class="headerlink" href="#1-governance-purpose-and-objectives" title="Permanent link">&para;</a></h2>
+<h3 id="11-purpose">1.1 Purpose<a class="headerlink" href="#11-purpose" title="Permanent link">&para;</a></h3>
+<p>The EA Governance Framework ensures that:
+- Architecture decisions support business goals
+- Architecture principles and standards are followed
+- Technology investments are aligned and optimized
+- Architecture risks are identified and managed
+- Compliance requirements are met</p>
+<h3 id="12-objectives">1.2 Objectives<a class="headerlink" href="#12-objectives" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Provide clear decision-making authority for architecture</li>
+<li>Ensure architecture compliance across all initiatives</li>
+<li>Balance control with agility and innovation</li>
+<li>Enable consistent architecture practices</li>
+<li>Manage architecture lifecycle and evolution</li>
+</ol>
+<h3 id="13-scope">1.3 Scope<a class="headerlink" href="#13-scope" title="Permanent link">&para;</a></h3>
+<p>This governance framework applies to:
+- All architecture domains (Business, Data, Application, Technology)
+- All IT projects and initiatives
+- Technology investments and vendor selections
+- Architecture artifacts and standards
+- Architecture change requests</p>
+<h2 id="2-governance-structure">2. Governance Structure<a class="headerlink" href="#2-governance-structure" title="Permanent link">&para;</a></h2>
+<h3 id="21-architecture-review-board-arb">2.1 Architecture Review Board (ARB)<a class="headerlink" href="#21-architecture-review-board-arb" title="Permanent link">&para;</a></h3>
+<p><strong>Purpose</strong>: Primary governance body for architecture decisions</p>
+<p><strong>Composition</strong>:
+- Chief Enterprise Architect (Chair)
+- Domain Architects (Business, Data, Application, Technology)
+- CIO or delegate
+- Business representatives (rotating based on domain)
+- Security Architect
+- Chief Technology Officer or delegate</p>
+<p><strong>Meeting Frequency</strong>: [Weekly | Bi-weekly | Monthly]</p>
+<p><strong>Quorum</strong>: [Minimum members required for decisions]</p>
+<p><strong>Decision Authority</strong>:
+- Architecture standard approvals
+- Principle exception approvals
+- Major architecture decisions
+- Technology selections exceeding $[amount]
+- Architecture compliance waivers</p>
+<h3 id="22-architecture-steering-committee">2.2 Architecture Steering Committee<a class="headerlink" href="#22-architecture-steering-committee" title="Permanent link">&para;</a></h3>
+<p><strong>Purpose</strong>: Strategic oversight and alignment</p>
+<p><strong>Composition</strong>:
+- Executive Sponsor (Chair)
+- CIO
+- Chief Enterprise Architect
+- Business Unit Leaders
+- CFO or delegate</p>
+<p><strong>Meeting Frequency</strong>: [Monthly | Quarterly]</p>
+<p><strong>Decision Authority</strong>:
+- EA program direction and priorities
+- Architecture investment allocation
+- EA resource commitments
+- Escalated ARB decisions
+- Strategic architecture initiatives</p>
+<h3 id="23-domain-architecture-teams">2.3 Domain Architecture Teams<a class="headerlink" href="#23-domain-architecture-teams" title="Permanent link">&para;</a></h3>
+<p><strong>Purpose</strong>: Domain-specific architecture development and review</p>
+<p><strong>Teams</strong>:
+- Business Architecture Team
+- Data Architecture Team
+- Application Architecture Team
+- Technology Architecture Team</p>
+<p><strong>Composition</strong>: Domain architects and specialists</p>
+<p><strong>Meeting Frequency</strong>: [Weekly | As needed]</p>
+<p><strong>Responsibilities</strong>:
+- Develop domain-specific architectures
+- Review domain-specific designs
+- Maintain domain standards and patterns
+- Provide input to ARB decisions</p>
+<h2 id="3-roles-and-responsibilities">3. Roles and Responsibilities<a class="headerlink" href="#3-roles-and-responsibilities" title="Permanent link">&para;</a></h2>
+<h3 id="31-executive-sponsor">3.1 Executive Sponsor<a class="headerlink" href="#31-executive-sponsor" title="Permanent link">&para;</a></h3>
+<p><strong>Accountability</strong>: Overall EA program success</p>
+<p><strong>Responsibilities</strong>:
+- Provide executive sponsorship and visibility
+- Secure resources and budget
+- Remove organizational barriers
+- Make strategic architecture decisions
+- Chair Architecture Steering Committee</p>
+<h3 id="32-chief-enterprise-architect">3.2 Chief Enterprise Architect<a class="headerlink" href="#32-chief-enterprise-architect" title="Permanent link">&para;</a></h3>
+<p><strong>Accountability</strong>: EA program execution and architecture quality</p>
+<p><strong>Responsibilities</strong>:
+- Lead Enterprise Architecture function
+- Chair Architecture Review Board
+- Develop and maintain architecture principles
+- Ensure architecture compliance
+- Manage architecture repository
+- Report to Architecture Steering Committee
+- Resolve architecture conflicts</p>
+<h3 id="33-domain-architects">3.3 Domain Architects<a class="headerlink" href="#33-domain-architects" title="Permanent link">&para;</a></h3>
+<p><strong>Accountability</strong>: Domain-specific architecture quality</p>
+<p><strong>Responsibilities</strong>:
+- Develop domain architectures
+- Define domain standards and patterns
+- Review domain-specific designs
+- Participate in ARB decisions
+- Support project teams
+- Maintain domain architecture artifacts</p>
+<h3 id="34-solution-architects">3.4 Solution Architects<a class="headerlink" href="#34-solution-architects" title="Permanent link">&para;</a></h3>
+<p><strong>Accountability</strong>: Project/solution architecture compliance</p>
+<p><strong>Responsibilities</strong>:
+- Design solutions aligned with EA
+- Submit designs for ARB review
+- Implement architecture decisions
+- Document architecture decisions (ADRs)
+- Report compliance issues
+- Request principle exceptions when needed</p>
+<h3 id="35-project-managers">3.5 Project Managers<a class="headerlink" href="#35-project-managers" title="Permanent link">&para;</a></h3>
+<p><strong>Accountability</strong>: Ensuring projects comply with EA</p>
+<p><strong>Responsibilities</strong>:
+- Include architecture review in project plans
+- Schedule ARB reviews at appropriate gates
+- Ensure team follows architecture standards
+- Escalate architecture issues
+- Track architecture compliance</p>
+<h3 id="36-business-stakeholders">3.6 Business Stakeholders<a class="headerlink" href="#36-business-stakeholders" title="Permanent link">&para;</a></h3>
+<p><strong>Accountability</strong>: Business perspective on architecture</p>
+<p><strong>Responsibilities</strong>:
+- Provide business requirements
+- Participate in architecture reviews
+- Validate architecture alignment with business needs
+- Approve business architecture
+- Support architecture adoption</p>
+<h2 id="4-governance-processes">4. Governance Processes<a class="headerlink" href="#4-governance-processes" title="Permanent link">&para;</a></h2>
+<h3 id="41-architecture-review-process">4.1 Architecture Review Process<a class="headerlink" href="#41-architecture-review-process" title="Permanent link">&para;</a></h3>
+<p><strong>Trigger Points</strong>:
+- Project initiation (concept/vision)
+- Design phase completion
+- Before major technology decisions
+- Significant architecture changes
+- Exception requests</p>
+<p><strong>Review Levels</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Criteria</th>
+<th>Approver</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Level 1: Informal</td>
+<td>Small changes, standard patterns</td>
+<td>Domain Architect</td>
+<td>1-2 days</td>
+</tr>
+<tr>
+<td>Level 2: Standard</td>
+<td>Most projects, standard review</td>
+<td>ARB</td>
+<td>1 week</td>
+</tr>
+<tr>
+<td>Level 3: Comprehensive</td>
+<td>Large/complex projects, new technology</td>
+<td>ARB + deep-dive</td>
+<td>2-3 weeks</td>
+</tr>
+<tr>
+<td>Level 4: Strategic</td>
+<td>Enterprise-wide impact, major investment</td>
+<td>Steering Committee</td>
+<td>3-4 weeks</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Review Process</strong>:
+1. <strong>Submission</strong>: Project submits architecture artifacts
+2. <strong>Completeness Check</strong>: EA team validates completeness
+3. <strong>Domain Review</strong>: Domain architects review relevant areas
+4. <strong>ARB Review</strong>: Formal ARB meeting review
+5. <strong>Decision</strong>: Approve | Approve with conditions | Defer | Reject
+6. <strong>Documentation</strong>: Decision and rationale documented
+7. <strong>Communication</strong>: Decision communicated to stakeholders
+8. <strong>Follow-up</strong>: Compliance verification</p>
+<h3 id="42-exception-process">4.2 Exception Process<a class="headerlink" href="#42-exception-process" title="Permanent link">&para;</a></h3>
+<p><strong>When to Request Exception</strong>:
+- Architecture principle cannot be followed
+- Architecture standard is not suitable
+- Business need requires deviation
+- New technology not in standards</p>
+<p><strong>Exception Request Contents</strong>:
+- Principle/standard being violated
+- Business justification
+- Alternatives considered
+- Risks and mitigation
+- Proposed duration (temporary vs permanent)
+- Impact assessment</p>
+<p><strong>Exception Approval</strong>:
+- <strong>Temporary (&lt;6 months)</strong>: Chief Enterprise Architect
+- <strong>Long-term (&gt;6 months)</strong>: ARB
+- <strong>Permanent/Principle change</strong>: Steering Committee</p>
+<p><strong>Exception Tracking</strong>:
+- All exceptions logged in architecture repository
+- Regular review of active exceptions
+- Sunset plan for temporary exceptions
+- Metrics on exception rates</p>
+<h3 id="43-compliance-verification">4.3 Compliance Verification<a class="headerlink" href="#43-compliance-verification" title="Permanent link">&para;</a></h3>
+<p><strong>Methods</strong>:
+- Architecture review at project gates
+- Code/design reviews
+- Automated compliance scanning (where possible)
+- Architecture audits
+- Post-implementation reviews</p>
+<p><strong>Frequency</strong>:
+- Ongoing during project delivery
+- Post-implementation review within 3 months
+- Annual architecture compliance audit</p>
+<p><strong>Non-Compliance Handling</strong>:
+1. <strong>Detection</strong>: Identify non-compliance
+2. <strong>Documentation</strong>: Log issue and impact
+3. <strong>Notification</strong>: Inform project team and sponsors
+4. <strong>Remediation Plan</strong>: Develop plan to address
+5. <strong>Escalation</strong>: Escalate if not resolved
+6. <strong>Tracking</strong>: Track to resolution</p>
+<h2 id="5-architecture-artifacts-and-repository">5. Architecture Artifacts and Repository<a class="headerlink" href="#5-architecture-artifacts-and-repository" title="Permanent link">&para;</a></h2>
+<h3 id="51-required-artifacts">5.1 Required Artifacts<a class="headerlink" href="#51-required-artifacts" title="Permanent link">&para;</a></h3>
+<p><strong>Strategic Level</strong>:
+- EA Vision
+- Architecture Principles
+- Architecture Standards
+- Technology Roadmap</p>
+<p><strong>Domain Level</strong>:
+- Business Architecture
+- Data Architecture
+- Application Architecture
+- Technology Architecture</p>
+<p><strong>Solution Level</strong>:
+- Solution Architecture Documents
+- Architecture Decision Records (ADRs)
+- Integration Specifications
+- Security Architecture</p>
+<h3 id="52-architecture-repository">5.2 Architecture Repository<a class="headerlink" href="#52-architecture-repository" title="Permanent link">&para;</a></h3>
+<p><strong>Location</strong>: [Tool/System name and URL]</p>
+<p><strong>Contents</strong>:
+- Architecture artifacts and models
+- Architecture standards and patterns
+- Technology catalog
+- Architecture decisions (ADRs)
+- Exception log
+- Compliance reports</p>
+<p><strong>Maintenance</strong>:
+- Document versioning and history
+- Regular reviews and updates
+- Obsolescence management
+- Access control</p>
+<h3 id="53-architecture-standards">5.3 Architecture Standards<a class="headerlink" href="#53-architecture-standards" title="Permanent link">&para;</a></h3>
+<p><strong>Categories</strong>:
+- Technology standards (approved/deprecated/emerging)
+- Design patterns and anti-patterns
+- Integration patterns
+- Security standards
+- Data standards
+- API standards</p>
+<p><strong>Maintenance</strong>:
+- Annual review of all standards
+- New technology evaluation process
+- Deprecation process for old standards
+- Communication of changes</p>
+<h2 id="6-architecture-decision-records-adrs">6. Architecture Decision Records (ADRs)<a class="headerlink" href="#6-architecture-decision-records-adrs" title="Permanent link">&para;</a></h2>
+<h3 id="61-purpose">6.1 Purpose<a class="headerlink" href="#61-purpose" title="Permanent link">&para;</a></h3>
+<p>Document significant architecture decisions, context, and rationale</p>
+<h3 id="62-when-to-create-adr">6.2 When to Create ADR<a class="headerlink" href="#62-when-to-create-adr" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Significant technology selection</li>
+<li>Architectural pattern adoption</li>
+<li>Deviation from standards</li>
+<li>Security architecture decisions</li>
+<li>Data architecture decisions</li>
+<li>Integration approach decisions</li>
+</ul>
+<h3 id="63-adr-template">6.3 ADR Template<a class="headerlink" href="#63-adr-template" title="Permanent link">&para;</a></h3>
+<div class="language-markdown highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="gh"># ADR-[number]: [Title]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="gs">**Date**</span>: [Date]
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="gs">**Status**</span>: [Proposed | Accepted | Superseded]
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="gs">**Deciders**</span>: [Who made this decision]
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="gu">## Context</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>[What is the issue we&#39;re addressing?]
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="gu">## Decision</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>[What is the change we&#39;re proposing/making?]
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="gu">## Rationale</span>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>[Why this decision?]
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="gu">## Consequences</span>
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="gs">**Positive**</span>:
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a><span class="k">-</span><span class="w"> </span>[Benefit 1]
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a><span class="k">-</span><span class="w"> </span>[Benefit 2]
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a><span class="gs">**Negative**</span>:
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a><span class="k">-</span><span class="w"> </span>[Trade-off 1]
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a><span class="k">-</span><span class="w"> </span>[Trade-off 2]
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a><span class="gu">## Alternatives Considered</span>
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a><span class="k">-</span><span class="w"> </span>[<span class="nl">Alternative 1</span>]: <span class="na">[Why not chosen]</span>
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a><span class="k">-</span><span class="w"> </span>[<span class="nl">Alternative 2</span>]: <span class="na">[Why not chosen]</span>
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>
+</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a><span class="gu">## Related Decisions</span>
+</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a><span class="k">-</span><span class="w"> </span>ADR-XXX: [Related decision]
+</span></code></pre></div>
+<h2 id="7-metrics-and-reporting">7. Metrics and Reporting<a class="headerlink" href="#7-metrics-and-reporting" title="Permanent link">&para;</a></h2>
+<h3 id="71-architecture-governance-metrics">7.1 Architecture Governance Metrics<a class="headerlink" href="#71-architecture-governance-metrics" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Target</th>
+<th>Frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>% Projects reviewed by ARB</td>
+<td>100%</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>Architecture review cycle time</td>
+<td>&lt;5 days</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>% Projects compliant</td>
+<td>&gt;90%</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>Exception rate</td>
+<td>&lt;10%</td>
+<td>Monthly</td>
+</tr>
+<tr>
+<td>Exception closure rate</td>
+<td>&gt;80% in 6 months</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>Architecture debt</td>
+<td>Trending down</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>Technology standard violations</td>
+<td>&lt;5%</td>
+<td>Quarterly</td>
+</tr>
+</tbody>
+</table>
+<h3 id="72-reporting">7.2 Reporting<a class="headerlink" href="#72-reporting" title="Permanent link">&para;</a></h3>
+<p><strong>Monthly Report</strong>:
+- ARB meeting summary
+- Reviews conducted
+- Decisions made
+- Exception requests
+- Compliance status</p>
+<p><strong>Quarterly Report</strong>:
+- Architecture program status
+- Key metrics and trends
+- Major decisions and impacts
+- Architecture debt status
+- Upcoming priorities</p>
+<p><strong>Annual Report</strong>:
+- EA program achievements
+- Architecture maturity assessment
+- Principle and standard updates
+- Strategic recommendations</p>
+<h3 id="73-escalation">7.3 Escalation<a class="headerlink" href="#73-escalation" title="Permanent link">&para;</a></h3>
+<p><strong>Escalation Path</strong>:
+1. Domain Architect
+2. Chief Enterprise Architect
+3. ARB
+4. Architecture Steering Committee
+5. Executive Leadership</p>
+<p><strong>Escalation Criteria</strong>:
+- Deadlock in ARB
+- Business-critical timeline impact
+- Significant cost implications
+- Strategic direction needed
+- Persistent non-compliance</p>
+<h2 id="8-change-management">8. Change Management<a class="headerlink" href="#8-change-management" title="Permanent link">&para;</a></h2>
+<h3 id="81-architecture-change-types">8.1 Architecture Change Types<a class="headerlink" href="#81-architecture-change-types" title="Permanent link">&para;</a></h3>
+<p><strong>Type 1 - Standards Refresh</strong>: Regular updates to standards
+<strong>Type 2 - Principle Modification</strong>: Changes to architecture principles
+<strong>Type 3 - Governance Process</strong>: Changes to governance processes
+<strong>Type 4 - Organization</strong>: Changes to roles and structure</p>
+<h3 id="82-change-process">8.2 Change Process<a class="headerlink" href="#82-change-process" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Proposal</strong>: Change proposed with justification</li>
+<li><strong>Impact Analysis</strong>: Assess impacts</li>
+<li><strong>Review</strong>: Appropriate body reviews</li>
+<li><strong>Approval</strong>: Decision made</li>
+<li><strong>Communication</strong>: Changes communicated</li>
+<li><strong>Implementation</strong>: Changes implemented</li>
+<li><strong>Verification</strong>: Confirm implementation</li>
+</ol>
+<h2 id="9-governance-maturity">9. Governance Maturity<a class="headerlink" href="#9-governance-maturity" title="Permanent link">&para;</a></h2>
+<h3 id="91-maturity-levels">9.1 Maturity Levels<a class="headerlink" href="#91-maturity-levels" title="Permanent link">&para;</a></h3>
+<p><strong>Level 1 - Initial</strong>: Ad hoc, reactive governance
+<strong>Level 2 - Managed</strong>: Basic processes defined
+<strong>Level 3 - Defined</strong>: Processes documented and followed
+<strong>Level 4 - Quantitatively Managed</strong>: Measured and controlled
+<strong>Level 5 - Optimizing</strong>: Continuous improvement</p>
+<p><strong>Current Maturity</strong>: [Level]
+<strong>Target Maturity</strong>: [Level]
+<strong>Timeline</strong>: [When to achieve]</p>
+<h3 id="92-maturity-improvement-plan">9.2 Maturity Improvement Plan<a class="headerlink" href="#92-maturity-improvement-plan" title="Permanent link">&para;</a></h3>
+<p>[Outline steps to improve governance maturity]</p>
+<h2 id="10-integration-with-sdlcpmo">10. Integration with SDLC/PMO<a class="headerlink" href="#10-integration-with-sdlcpmo" title="Permanent link">&para;</a></h2>
+<h3 id="101-project-gates">10.1 Project Gates<a class="headerlink" href="#101-project-gates" title="Permanent link">&para;</a></h3>
+<p>Architecture reviews integrated at:
+- <strong>Gate 0</strong> (Concept): Architecture vision
+- <strong>Gate 1</strong> (Initiation): Architecture approach
+- <strong>Gate 2</strong> (Design): Detailed architecture review
+- <strong>Gate 3</strong> (Implementation): Compliance check
+- <strong>Gate 4</strong> (Closure): Post-implementation review</p>
+<h3 id="102-agile-integration">10.2 Agile Integration<a class="headerlink" href="#102-agile-integration" title="Permanent link">&para;</a></h3>
+<p>For agile projects:
+- Architecture review in Sprint 0
+- Architecture owner role
+- Regular architecture sync
+- Incremental architecture review
+- Architecture retrospectives</p>
+<h2 id="11-governance-tools">11. Governance Tools<a class="headerlink" href="#11-governance-tools" title="Permanent link">&para;</a></h2>
+<h3 id="111-current-tools">11.1 Current Tools<a class="headerlink" href="#111-current-tools" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Architecture Repository: [Tool name]</li>
+<li>Modeling Tool: [Tool name]</li>
+<li>Decision Log: [Tool name]</li>
+<li>Compliance Scanning: [Tool name]</li>
+<li>Reporting: [Tool name]</li>
+</ul>
+<h3 id="112-future-tools">11.2 Future Tools<a class="headerlink" href="#112-future-tools" title="Permanent link">&para;</a></h3>
+<p>[Tools planned for adoption]</p>
+<h2 id="12-success-factors">12. Success Factors<a class="headerlink" href="#12-success-factors" title="Permanent link">&para;</a></h2>
+<h3 id="121-critical-success-factors">12.1 Critical Success Factors<a class="headerlink" href="#121-critical-success-factors" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Strong executive sponsorship</li>
+<li>Clear decision rights</li>
+<li>Lightweight, value-add processes</li>
+<li>Architecture competency and credibility</li>
+<li>Stakeholder engagement</li>
+<li>Effective communication</li>
+<li>Balance control with agility</li>
+</ol>
+<h3 id="122-risks-to-governance-effectiveness">12.2 Risks to Governance Effectiveness<a class="headerlink" href="#122-risks-to-governance-effectiveness" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Impact</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Governance seen as bureaucracy</td>
+<td>Low adoption</td>
+<td>Focus on value, streamline processes</td>
+</tr>
+<tr>
+<td>Lack of resources</td>
+<td>Inconsistent reviews</td>
+<td>Prioritize, secure commitment</td>
+</tr>
+<tr>
+<td>Skills gap</td>
+<td>Poor decisions</td>
+<td>Training, external support</td>
+</tr>
+<tr>
+<td>Resistance to compliance</td>
+<td>Standards ignored</td>
+<td>Executive support, enforcement</td>
+</tr>
+</tbody>
+</table>
+<h2 id="13-review-and-updates">13. Review and Updates<a class="headerlink" href="#13-review-and-updates" title="Permanent link">&para;</a></h2>
+<p>This governance framework should be reviewed:
+- Annually as standard process
+- When organizational changes occur
+- When governance proves ineffective
+- When business strategy significantly changes</p>
+<h2 id="14-approval">14. Approval<a class="headerlink" href="#14-approval" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Name</th>
+<th>Signature</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Executive Sponsor</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Chief Information Officer</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Chief Enterprise Architect</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Legal/Compliance</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="appendices">Appendices<a class="headerlink" href="#appendices" title="Permanent link">&para;</a></h2>
+<h3 id="appendix-a-raci-matrix">Appendix A: RACI Matrix<a class="headerlink" href="#appendix-a-raci-matrix" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Activity</th>
+<th>Exec Sponsor</th>
+<th>CIO</th>
+<th>Chief EA</th>
+<th>Domain Architects</th>
+<th>Solution Architects</th>
+<th>PM</th>
+<th>Business</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Set EA Direction</td>
+<td>A</td>
+<td>R</td>
+<td>R</td>
+<td>C</td>
+<td>I</td>
+<td>I</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Approve Principles</td>
+<td>A</td>
+<td>R</td>
+<td>R</td>
+<td>C</td>
+<td>I</td>
+<td>I</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Define Standards</td>
+<td>I</td>
+<td>C</td>
+<td>A</td>
+<td>R</td>
+<td>C</td>
+<td>I</td>
+<td>I</td>
+</tr>
+<tr>
+<td>Architecture Review</td>
+<td>I</td>
+<td>I</td>
+<td>A</td>
+<td>R</td>
+<td>R</td>
+<td>C</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Approve Exceptions</td>
+<td>C</td>
+<td>A</td>
+<td>R</td>
+<td>C</td>
+<td>R</td>
+<td>I</td>
+<td>I</td>
+</tr>
+<tr>
+<td>Verify Compliance</td>
+<td>I</td>
+<td>C</td>
+<td>A</td>
+<td>R</td>
+<td>I</td>
+<td>R</td>
+<td>I</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Legend</strong>: R=Responsible, A=Accountable, C=Consulted, I=Informed</p>
+<h3 id="appendix-b-arb-meeting-template">Appendix B: ARB Meeting Template<a class="headerlink" href="#appendix-b-arb-meeting-template" title="Permanent link">&para;</a></h3>
+<p><strong>Agenda Template</strong>:
+1. Review of decisions from last meeting
+2. Compliance report
+3. New review requests
+4. Exception requests
+5. Standards updates
+6. Architecture debt review
+7. AOB</p>
+<hr />
+<p><strong>Document History</strong></p>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Date</th>
+<th>Author</th>
+<th>Changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.1</td>
+<td>[Date]</td>
+<td>[Author]</td>
+<td>Initial draft</td>
+</tr>
+<tr>
+<td>1.0</td>
+<td>[Date]</td>
+<td>[Author]</td>
+<td>Approved version</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><em>This governance framework is based on TOGAF Architecture Governance and industry best practices.</em></p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+    
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Created">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/your-github-username/template-archi_bmad" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener" title="linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../../../../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../../../../../../js/timeago.min.js"></script>
+      
+        <script src="../../../../../../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../../../../../../javascripts/extra.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

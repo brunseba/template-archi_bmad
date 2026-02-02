@@ -1,0 +1,2888 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Enterprise Architecture Template using BMAD Method with TOGAF and ArchiMate">
+      
+      
+        <meta name="author" content="Enterprise Architecture Team">
+      
+      
+        <link rel="canonical" href="https://your-github-username.github.io/template-archi_bmad/_bmad/modules/bmea/templates/ea-templates/RAID-Log-template/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>RAID Log - BMAD Enterprise Architecture Template</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../css/timeago.css">
+    
+      <link rel="stylesheet" href="../../../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#raid-log" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../../../.." title="BMAD Enterprise Architecture Template" class="md-header__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            BMAD Enterprise Architecture Template
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              RAID Log
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../getting-started/overview/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../bmea/introduction/" class="md-tabs__link">
+          
+  
+  
+  BMEA Module
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../architecture/vision/" class="md-tabs__link">
+          
+  
+  
+  Architecture
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../integration/bmad-integration/" class="md-tabs__link">
+          
+  
+  
+  Integration
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../reference/togaf/" class="md-tabs__link">
+          
+  
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../about/changelog/" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../../../.." title="BMAD Enterprise Architecture Template" class="md-nav__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    BMAD Enterprise Architecture Template
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMEA Module
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    BMEA Module
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/howto-use-bmea/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to Use BMEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/workflows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/capabilities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Capability Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/target/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Target Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/bmad-integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMAD Integration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/document-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Document Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/work-packages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Work Packages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/togaf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TOGAF ADM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/archimate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ArchiMate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#risks-assumptions-issues-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risks, Assumptions, Issues, Dependencies
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#document-control" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Document Control
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-risks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. RISKS
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. RISKS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-risk-register" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Risk Register
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-risk-categories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Risk Categories
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-risk-scoring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Risk Scoring
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-detailed-risk-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Detailed Risk Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. ASSUMPTIONS
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. ASSUMPTIONS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-assumption-register" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Assumption Register
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-assumption-categories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Assumption Categories
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-detailed-assumption-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Detailed Assumption Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-issues" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. ISSUES
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. ISSUES">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-issue-register" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Issue Register
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-issue-categories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Issue Categories
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-issue-priority" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Issue Priority
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-detailed-issue-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 Detailed Issue Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. DEPENDENCIES
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. DEPENDENCIES">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-dependency-register" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Dependency Register
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-dependency-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Dependency Types
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-dependency-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Dependency Status
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54-detailed-dependency-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 Detailed Dependency Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-raid-management-process" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. RAID Management Process
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. RAID Management Process">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-identification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Identification
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 Assessment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-response-planning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 Response Planning
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-monitoring-and-review" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4 Monitoring and Review
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#65-closure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5 Closure
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-raid-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. RAID Dashboard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. RAID Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-current-status-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 Current Status Summary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-trends" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 Trends
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-action-items" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Action Items
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Action Items">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-critical-actions-required" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 Critical Actions Required
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-escalations-required" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2 Escalations Required
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-integration-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Integration Points
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Integration Points">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-related-documents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 Related Documents
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-togaf-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 TOGAF Integration
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93-bmad-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3 BMAD Integration
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-appendices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Appendices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Appendices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-raid-item-template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1 RAID Item Template
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102-change-log" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2 Change Log
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#approval" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Approval
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="raid-log">RAID Log<a class="headerlink" href="#raid-log" title="Permanent link">&para;</a></h1>
+<h2 id="risks-assumptions-issues-dependencies">Risks, Assumptions, Issues, Dependencies<a class="headerlink" href="#risks-assumptions-issues-dependencies" title="Permanent link">&para;</a></h2>
+<p><strong>Program/Project</strong>: [EA Program / Work Package Name]<br />
+<strong>Version</strong>: 1.0<br />
+<strong>Date</strong>: YYYY-MM-DD<br />
+<strong>Owner</strong>: [Program Manager / Enterprise Architect]<br />
+<strong>Review Frequency</strong>: Weekly</p>
+<h2 id="document-control">Document Control<a class="headerlink" href="#document-control" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>Date</th>
+<th>Author</th>
+<th>Changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>YYYY-MM-DD</td>
+<td>[Author]</td>
+<td>Initial creation</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="1-overview">1. Overview<a class="headerlink" href="#1-overview" title="Permanent link">&para;</a></h2>
+<p><strong>Purpose</strong>: Track and manage Risks, Assumptions, Issues, and Dependencies (RAID) for the Enterprise Architecture program or work package.</p>
+<p><strong>RAID Summary</strong>:
+| Category | Total | Open | Closed | High Priority |
+|----------|-------|------|--------|---------------|
+| Risks | [N] | [N] | [N] | [N] |
+| Assumptions | [N] | [N] | [N] | [N] |
+| Issues | [N] | [N] | [N] | [N] |
+| Dependencies | [N] | [N] | [N] | [N] |</p>
+<p><strong>Status Indicators</strong>:
+- 🔴 Critical/High - Immediate attention required
+- 🟡 Medium - Monitor closely
+- 🟢 Low - Track and manage
+- ✅ Closed - Resolved/Completed</p>
+<hr />
+<h2 id="2-risks">2. RISKS<a class="headerlink" href="#2-risks" title="Permanent link">&para;</a></h2>
+<h3 id="21-risk-register">2.1 Risk Register<a class="headerlink" href="#21-risk-register" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Risk Description</th>
+<th>Category</th>
+<th>Impact</th>
+<th>Probability</th>
+<th>Score</th>
+<th>Status</th>
+<th>Owner</th>
+<th>Mitigation Plan</th>
+<th>Review Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R-001</td>
+<td>[Risk description]</td>
+<td>Technical</td>
+<td>High</td>
+<td>Medium</td>
+<td>🔴 15</td>
+<td>Open</td>
+<td>[Name]</td>
+<td>[Mitigation strategy]</td>
+<td>YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>R-002</td>
+<td>[Risk description]</td>
+<td>Business</td>
+<td>Medium</td>
+<td>High</td>
+<td>🟡 12</td>
+<td>Open</td>
+<td>[Name]</td>
+<td>[Mitigation strategy]</td>
+<td>YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>R-003</td>
+<td>[Risk description]</td>
+<td>Resource</td>
+<td>Low</td>
+<td>Medium</td>
+<td>🟢 6</td>
+<td>Open</td>
+<td>[Name]</td>
+<td>[Mitigation strategy]</td>
+<td>YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>R-004</td>
+<td>[Risk description]</td>
+<td>Financial</td>
+<td>High</td>
+<td>Low</td>
+<td>🟡 9</td>
+<td>Closed</td>
+<td>[Name]</td>
+<td>[How resolved]</td>
+<td>YYYY-MM-DD</td>
+</tr>
+</tbody>
+</table>
+<h3 id="22-risk-categories">2.2 Risk Categories<a class="headerlink" href="#22-risk-categories" title="Permanent link">&para;</a></h3>
+<p><strong>Technical Risks</strong>: Technology complexity, integration challenges, skills gaps<br />
+<strong>Business Risks</strong>: Change resistance, process impact, operational disruption<br />
+<strong>Resource Risks</strong>: Staff availability, funding, vendor capability<br />
+<strong>Financial Risks</strong>: Budget overrun, ROI not achieved, cost increase<br />
+<strong>Schedule Risks</strong>: Timeline delays, dependency issues, resource constraints<br />
+<strong>External Risks</strong>: Regulatory changes, vendor stability, market shifts</p>
+<h3 id="23-risk-scoring">2.3 Risk Scoring<a class="headerlink" href="#23-risk-scoring" title="Permanent link">&para;</a></h3>
+<p><strong>Impact Scale</strong> (1-5):
+- 1: Negligible - Minimal impact
+- 2: Minor - Small delays or cost increases
+- 3: Moderate - Noticeable impact on schedule/budget
+- 4: Major - Significant impact, may require scope changes
+- 5: Critical - Program/project at risk of failure</p>
+<p><strong>Probability Scale</strong> (1-5):
+- 1: Rare - &lt;10% chance
+- 2: Unlikely - 10-25% chance
+- 3: Possible - 25-50% chance
+- 4: Likely - 50-75% chance
+- 5: Almost Certain - &gt;75% chance</p>
+<p><strong>Risk Score</strong> = Impact × Probability</p>
+<p><strong>Priority Levels</strong>:
+- 🔴 High (15-25): Immediate action required
+- 🟡 Medium (6-14): Monitor and plan mitigation
+- 🟢 Low (1-5): Track and manage</p>
+<h3 id="24-detailed-risk-analysis">2.4 Detailed Risk Analysis<a class="headerlink" href="#24-detailed-risk-analysis" title="Permanent link">&para;</a></h3>
+<h4 id="risk-r-001-technical-integration-complexity">Risk R-001: [Technical Integration Complexity]<a class="headerlink" href="#risk-r-001-technical-integration-complexity" title="Permanent link">&para;</a></h4>
+<p><strong>Description</strong>: Integration between legacy systems and new EA platform may be more complex than anticipated, leading to delays and increased costs.</p>
+<p><strong>Category</strong>: Technical<br />
+<strong>Impact</strong>: High (4) - Could delay Phase 1 by 6-8 weeks<br />
+<strong>Probability</strong>: Medium (3) - Integration always has unknowns<br />
+<strong>Risk Score</strong>: 🔴 12</p>
+<p><strong>Triggers</strong>:
+- Discovery of undocumented system dependencies
+- Legacy system API limitations
+- Data format incompatibilities</p>
+<p><strong>Impact Analysis</strong>:
+- Schedule: +6-8 weeks delay
+- Budget: +$200K for additional integration effort
+- Quality: Potential for data quality issues
+- Stakeholders: Business units dependent on integration affected</p>
+<p><strong>Mitigation Strategy</strong>:
+1. <strong>Preventive</strong>: 
+   - Conduct detailed integration assessment before Phase 1 start
+   - Engage legacy system SMEs early
+   - Create integration proof-of-concept
+   - Document all system dependencies upfront</p>
+<ol>
+<li><strong>Contingency</strong>:</li>
+<li>Allocate 20% contingency time for integration</li>
+<li>Identify alternative integration approaches</li>
+<li>Have vendor integration specialists on standby</li>
+</ol>
+<p><strong>Mitigation Owner</strong>: [Solution Architect]<br />
+<strong>Budget</strong>: $50K for PoC, $150K contingency<br />
+<strong>Timeline</strong>: Assessment in Q1, PoC in Q2  </p>
+<p><strong>Monitoring</strong>:
+- Weekly integration status reviews
+- Monthly dependency mapping updates
+- Track integration velocity metrics</p>
+<p><strong>Status</strong>: Open - Mitigation in progress<br />
+<strong>Next Review</strong>: YYYY-MM-DD</p>
+<p>[Repeat structure for other high-priority risks]</p>
+<hr />
+<h2 id="3-assumptions">3. ASSUMPTIONS<a class="headerlink" href="#3-assumptions" title="Permanent link">&para;</a></h2>
+<h3 id="31-assumption-register">3.1 Assumption Register<a class="headerlink" href="#31-assumption-register" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Assumption</th>
+<th>Category</th>
+<th>Impact if False</th>
+<th>Validation Method</th>
+<th>Owner</th>
+<th>Validated?</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A-001</td>
+<td>[Assumption text]</td>
+<td>Resource</td>
+<td>High</td>
+<td>Resource commitments</td>
+<td>[Name]</td>
+<td>✅ Yes</td>
+<td>YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>A-002</td>
+<td>[Assumption text]</td>
+<td>Business</td>
+<td>Medium</td>
+<td>Stakeholder confirmation</td>
+<td>[Name]</td>
+<td>⏳ Pending</td>
+<td>YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>A-003</td>
+<td>[Assumption text]</td>
+<td>Technical</td>
+<td>High</td>
+<td>Technical PoC</td>
+<td>[Name]</td>
+<td>❌ No</td>
+<td>YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>A-004</td>
+<td>[Assumption text]</td>
+<td>Financial</td>
+<td>Critical</td>
+<td>Budget approval</td>
+<td>[Name]</td>
+<td>✅ Yes</td>
+<td>YYYY-MM-DD</td>
+</tr>
+</tbody>
+</table>
+<h3 id="32-assumption-categories">3.2 Assumption Categories<a class="headerlink" href="#32-assumption-categories" title="Permanent link">&para;</a></h3>
+<p><strong>Resource Assumptions</strong>: Staff availability, skills, capacity<br />
+<strong>Business Assumptions</strong>: Process stability, change readiness, prioritization<br />
+<strong>Technical Assumptions</strong>: Technology maturity, performance, compatibility<br />
+<strong>Financial Assumptions</strong>: Budget availability, cost estimates, ROI projections<br />
+<strong>External Assumptions</strong>: Vendor delivery, regulatory stability, market conditions</p>
+<h3 id="33-detailed-assumption-analysis">3.3 Detailed Assumption Analysis<a class="headerlink" href="#33-detailed-assumption-analysis" title="Permanent link">&para;</a></h3>
+<h4 id="assumption-a-001-business-unit-resource-commitment">Assumption A-001: [Business Unit Resource Commitment]<a class="headerlink" href="#assumption-a-001-business-unit-resource-commitment" title="Permanent link">&para;</a></h4>
+<p><strong>Assumption</strong>: Business units will provide dedicated subject matter experts (SMEs) for 50% of their time during requirements and testing phases (Q2-Q3 2026).</p>
+<p><strong>Category</strong>: Resource<br />
+<strong>Criticality</strong>: High - Without SME support, requirements will be incomplete and testing inadequate</p>
+<p><strong>Impact if False</strong>:
+- Requirements gathering delayed by 4-6 weeks
+- Testing quality compromised
+- User adoption at risk due to poor fit
+- Potential project failure</p>
+<p><strong>Validation Method</strong>:
+1. Written commitment from each BU VP
+2. Named SME assignments with backups
+3. Resource calendars blocked in advance
+4. Monthly resource availability checks</p>
+<p><strong>Validation Owner</strong>: [Program Manager]<br />
+<strong>Target Validation Date</strong>: End of Q1 2026<br />
+<strong>Status</strong>: ✅ Validated - Commitments received from all BUs</p>
+<p><strong>Evidence</strong>:
+- Email confirmations from 5 VPs (dated 2026-01-15)
+- Named SMEs: [List names and roles]
+- Backups identified for each SME
+- Resource calendars updated</p>
+<p><strong>Contingency if False</strong>:
+- Hire external consultants to supplement ($200K)
+- Reduce scope to focus on critical capabilities
+- Extend timeline by 2 months</p>
+<p><strong>Last Reviewed</strong>: YYYY-MM-DD<br />
+<strong>Next Review</strong>: YYYY-MM-DD</p>
+<p>[Repeat for other critical assumptions]</p>
+<hr />
+<h2 id="4-issues">4. ISSUES<a class="headerlink" href="#4-issues" title="Permanent link">&para;</a></h2>
+<h3 id="41-issue-register">4.1 Issue Register<a class="headerlink" href="#41-issue-register" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Issue Description</th>
+<th>Category</th>
+<th>Priority</th>
+<th>Impact</th>
+<th>Raised Date</th>
+<th>Owner</th>
+<th>Resolution Plan</th>
+<th>Target Date</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I-001</td>
+<td>[Issue description]</td>
+<td>Technical</td>
+<td>🔴 High</td>
+<td>High</td>
+<td>YYYY-MM-DD</td>
+<td>[Name]</td>
+<td>[Resolution plan]</td>
+<td>YYYY-MM-DD</td>
+<td>Open</td>
+</tr>
+<tr>
+<td>I-002</td>
+<td>[Issue description]</td>
+<td>Resource</td>
+<td>🟡 Medium</td>
+<td>Medium</td>
+<td>YYYY-MM-DD</td>
+<td>[Name]</td>
+<td>[Resolution plan]</td>
+<td>YYYY-MM-DD</td>
+<td>In Progress</td>
+</tr>
+<tr>
+<td>I-003</td>
+<td>[Issue description]</td>
+<td>Process</td>
+<td>🟢 Low</td>
+<td>Low</td>
+<td>YYYY-MM-DD</td>
+<td>[Name]</td>
+<td>[Resolution plan]</td>
+<td>YYYY-MM-DD</td>
+<td>Open</td>
+</tr>
+<tr>
+<td>I-004</td>
+<td>[Issue description]</td>
+<td>Business</td>
+<td>🔴 High</td>
+<td>High</td>
+<td>YYYY-MM-DD</td>
+<td>[Name]</td>
+<td>[How resolved]</td>
+<td>YYYY-MM-DD</td>
+<td>Closed</td>
+</tr>
+</tbody>
+</table>
+<h3 id="42-issue-categories">4.2 Issue Categories<a class="headerlink" href="#42-issue-categories" title="Permanent link">&para;</a></h3>
+<p><strong>Technical Issues</strong>: System defects, performance problems, integration failures<br />
+<strong>Resource Issues</strong>: Staff unavailability, skills gaps, capacity constraints<br />
+<strong>Business Issues</strong>: Process conflicts, policy constraints, stakeholder concerns<br />
+<strong>Vendor Issues</strong>: Delivery delays, quality problems, contract disputes<br />
+<strong>Process Issues</strong>: Workflow bottlenecks, approval delays, communication gaps</p>
+<h3 id="43-issue-priority">4.3 Issue Priority<a class="headerlink" href="#43-issue-priority" title="Permanent link">&para;</a></h3>
+<p><strong>🔴 High (Critical)</strong>:
+- Blocking work or critical path
+- Significant cost or schedule impact
+- High stakeholder visibility
+- <strong>Resolution target</strong>: 1-3 days</p>
+<p><strong>🟡 Medium</strong>:
+- Impact on quality or scope
+- Moderate cost or schedule impact
+- <strong>Resolution target</strong>: 1-2 weeks</p>
+<p><strong>🟢 Low</strong>:
+- Minor inconvenience
+- Minimal impact
+- <strong>Resolution target</strong>: 1 month or backlog</p>
+<h3 id="44-detailed-issue-analysis">4.4 Detailed Issue Analysis<a class="headerlink" href="#44-detailed-issue-analysis" title="Permanent link">&para;</a></h3>
+<h4 id="issue-i-001-architecture-review-board-capacity">Issue I-001: [Architecture Review Board Capacity]<a class="headerlink" href="#issue-i-001-architecture-review-board-capacity" title="Permanent link">&para;</a></h4>
+<p><strong>Description</strong>: ARB can only meet bi-weekly but work packages require weekly architecture reviews for Phase 1. Current 2-week review cycle causing delays.</p>
+<p><strong>Category</strong>: Process<br />
+<strong>Priority</strong>: 🔴 High<br />
+<strong>Impact</strong>: High - 1-week delay per design, 4-6 weeks cumulative delay in Phase 1</p>
+<p><strong>Raised By</strong>: [Solution Architect]<br />
+<strong>Raised Date</strong>: 2026-01-10<br />
+<strong>Blocking</strong>: Work packages WP-01, WP-03</p>
+<p><strong>Root Cause Analysis</strong>:
+- ARB members have conflicting priorities
+- ARB agenda overloaded with operational items
+- No clear criteria for what requires full ARB vs sub-group review</p>
+<p><strong>Resolution Plan</strong>:
+1. <strong>Short-term</strong> (1 week):
+   - Add weekly ARB "express" sessions for critical Phase 1 items
+   - Delegate non-critical reviews to Architecture Sub-Committee
+   - Pre-review designs offline to reduce meeting time</p>
+<ol>
+<li><strong>Long-term</strong> (1 month):</li>
+<li>Define clear escalation criteria (ARB vs sub-committee)</li>
+<li>Create fast-track review process for standard patterns</li>
+<li>Increase ARB capacity by adding domain architects</li>
+<li>Implement async review for low-risk decisions</li>
+</ol>
+<p><strong>Owner</strong>: [Enterprise Architect]<br />
+<strong>Support</strong>: [Program Manager, ARB Chair]<br />
+<strong>Budget</strong>: $0 (process change)<br />
+<strong>Target Resolution</strong>: 2026-01-20  </p>
+<p><strong>Status</strong>: In Progress
+- ✅ Express sessions scheduled (Tue/Thu 3-4pm)
+- ✅ Sub-committee terms of reference drafted
+- ⏳ Escalation criteria in review
+- ⏳ Fast-track process being piloted</p>
+<p><strong>Progress Updates</strong>:
+- 2026-01-12: Proposed express sessions, ARB agreed
+- 2026-01-15: First express session held, reviewed 2 designs
+- 2026-01-18: Sub-committee charter approved</p>
+<p><strong>Next Actions</strong>:
+- Finalize escalation criteria (by 2026-01-20)
+- Document fast-track process (by 2026-01-25)
+- Assess effectiveness after 2 weeks</p>
+<p><strong>Last Reviewed</strong>: YYYY-MM-DD<br />
+<strong>Next Review</strong>: YYYY-MM-DD</p>
+<p>[Repeat for other high-priority issues]</p>
+<hr />
+<h2 id="5-dependencies">5. DEPENDENCIES<a class="headerlink" href="#5-dependencies" title="Permanent link">&para;</a></h2>
+<h3 id="51-dependency-register">5.1 Dependency Register<a class="headerlink" href="#51-dependency-register" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Dependency Description</th>
+<th>Type</th>
+<th>Dependent On</th>
+<th>Required By</th>
+<th>Owner</th>
+<th>Status</th>
+<th>Due Date</th>
+<th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D-001</td>
+<td>[Dependency description]</td>
+<td>Internal</td>
+<td>[WP-02]</td>
+<td>[WP-01]</td>
+<td>[Name]</td>
+<td>🟢 On Track</td>
+<td>YYYY-MM-DD</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>D-002</td>
+<td>[Dependency description]</td>
+<td>External</td>
+<td>[Vendor]</td>
+<td>[WP-03]</td>
+<td>[Name]</td>
+<td>🟡 At Risk</td>
+<td>YYYY-MM-DD</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>D-003</td>
+<td>[Dependency description]</td>
+<td>Technical</td>
+<td>[Platform]</td>
+<td>[WP-05]</td>
+<td>[Name]</td>
+<td>🔴 Blocked</td>
+<td>YYYY-MM-DD</td>
+<td>High</td>
+</tr>
+<tr>
+<td>D-004</td>
+<td>[Dependency description]</td>
+<td>Business</td>
+<td>[BU Approval]</td>
+<td>[WP-04]</td>
+<td>[Name]</td>
+<td>✅ Complete</td>
+<td>YYYY-MM-DD</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h3 id="52-dependency-types">5.2 Dependency Types<a class="headerlink" href="#52-dependency-types" title="Permanent link">&para;</a></h3>
+<p><strong>Internal Dependencies</strong>: Between work packages, teams, or components within the program<br />
+<strong>External Dependencies</strong>: On external parties (vendors, partners, other programs)<br />
+<strong>Technical Dependencies</strong>: Technology platform, infrastructure, tools<br />
+<strong>Business Dependencies</strong>: Business decisions, approvals, process changes<br />
+<strong>Resource Dependencies</strong>: Staff availability, budget approval, facilities</p>
+<h3 id="53-dependency-status">5.3 Dependency Status<a class="headerlink" href="#53-dependency-status" title="Permanent link">&para;</a></h3>
+<p><strong>🟢 On Track</strong>: Dependency on schedule to be met<br />
+<strong>🟡 At Risk</strong>: Potential delay or issue identified<br />
+<strong>🔴 Blocked</strong>: Dependency not being met, causing delays<br />
+<strong>✅ Complete</strong>: Dependency satisfied  </p>
+<h3 id="54-detailed-dependency-analysis">5.4 Detailed Dependency Analysis<a class="headerlink" href="#54-detailed-dependency-analysis" title="Permanent link">&para;</a></h3>
+<h4 id="dependency-d-001-data-governance-framework-required-for-cdp">Dependency D-001: [Data Governance Framework Required for CDP]<a class="headerlink" href="#dependency-d-001-data-governance-framework-required-for-cdp" title="Permanent link">&para;</a></h4>
+<p><strong>Description</strong>: Work Package WP-01 (Customer Data Platform) depends on WP-02 (Data Governance Framework) to define data quality rules, ownership model, and stewardship processes.</p>
+<p><strong>Type</strong>: Internal - Work Package Dependency<br />
+<strong>Dependent</strong>: WP-01 (Customer Data Platform)<br />
+<strong>Dependency</strong>: WP-02 (Data Governance Framework)<br />
+<strong>Criticality</strong>: High - Without governance, CDP data quality will be poor</p>
+<p><strong>Timeline</strong>:
+- WP-02 must complete: End of Month 2 (Q1 2026)
+- WP-01 requires governance: Start of Month 3 (Q1 2026)
+- Buffer: 2 weeks</p>
+<p><strong>Owner</strong>: [CDO / Data Governance Lead]<br />
+<strong>Stakeholders</strong>: [CDP Project Manager, Business Analysts]</p>
+<p><strong>Specific Requirements from WP-02</strong>:
+1. Data quality rules defined
+2. Data ownership model established
+3. Data steward roles assigned
+4. Master data management process documented
+5. Data governance tools selected</p>
+<p><strong>Impact if Not Met</strong>:
+- WP-01 delayed by 4 weeks
+- CDP data quality targets not achievable (65% vs 90% target)
+- Business adoption at risk
+- Phase 1 milestone at risk</p>
+<p><strong>Mitigation Plan</strong>:
+1. <strong>Advance Planning</strong>:
+   - Start WP-02 governance design in Month 1
+   - Run WP-02 governance workshops early
+   - Define minimum viable governance for WP-01</p>
+<ol>
+<li><strong>Contingency</strong>:</li>
+<li>If WP-02 delayed, implement interim governance rules</li>
+<li>Phase WP-01 to start with less complex data</li>
+<li>Add 2-week buffer in WP-01 schedule</li>
+</ol>
+<p><strong>Monitoring</strong>:
+- Weekly checkpoint between WP-01 and WP-02 leads
+- WP-02 milestones tracked on critical path
+- Early warning if WP-02 slips by &gt;3 days</p>
+<p><strong>Status</strong>: 🟢 On Track<br />
+<strong>Progress</strong>: 60% complete
+- ✅ Data quality rules drafted
+- ✅ Ownership model defined
+- ⏳ Steward assignments in progress
+- ⏳ MDM process being documented</p>
+<p><strong>Last Reviewed</strong>: YYYY-MM-DD<br />
+<strong>Next Checkpoint</strong>: YYYY-MM-DD</p>
+<p>[Repeat for other critical dependencies]</p>
+<hr />
+<h2 id="6-raid-management-process">6. RAID Management Process<a class="headerlink" href="#6-raid-management-process" title="Permanent link">&para;</a></h2>
+<h3 id="61-identification">6.1 Identification<a class="headerlink" href="#61-identification" title="Permanent link">&para;</a></h3>
+<p><strong>How items are identified</strong>:
+- Weekly team meetings
+- Stakeholder feedback
+- Status reports
+- Architecture reviews
+- Lessons learned sessions</p>
+<p><strong>Who can raise RAID items</strong>:
+- Any team member
+- Stakeholders
+- Vendors
+- External parties</p>
+<h3 id="62-assessment">6.2 Assessment<a class="headerlink" href="#62-assessment" title="Permanent link">&para;</a></h3>
+<p><strong>Risk Assessment</strong>: Evaluate impact and probability, calculate score<br />
+<strong>Assumption Validation</strong>: Identify validation method and owner<br />
+<strong>Issue Prioritization</strong>: Assess urgency and impact<br />
+<strong>Dependency Mapping</strong>: Identify type, criticality, and timeline</p>
+<h3 id="63-response-planning">6.3 Response Planning<a class="headerlink" href="#63-response-planning" title="Permanent link">&para;</a></h3>
+<p><strong>Risks</strong>: Define mitigation strategy (avoid, reduce, transfer, accept)<br />
+<strong>Assumptions</strong>: Create validation plan and contingency<br />
+<strong>Issues</strong>: Develop resolution plan with timeline<br />
+<strong>Dependencies</strong>: Establish monitoring and contingency plans</p>
+<h3 id="64-monitoring-and-review">6.4 Monitoring and Review<a class="headerlink" href="#64-monitoring-and-review" title="Permanent link">&para;</a></h3>
+<p><strong>Review Frequency</strong>:
+- <strong>Weekly</strong>: Program team reviews all RAID items
+- <strong>Monthly</strong>: Steering committee reviews high-priority items
+- <strong>Quarterly</strong>: Comprehensive RAID review and cleanup</p>
+<p><strong>Escalation Criteria</strong>:
+- Risk score ≥15 → Escalate to Steering Committee
+- Issue blocking critical path → Escalate immediately
+- Assumption validation failed → Escalate to sponsor
+- Dependency blocked &gt;1 week → Escalate to PMO</p>
+<h3 id="65-closure">6.5 Closure<a class="headerlink" href="#65-closure" title="Permanent link">&para;</a></h3>
+<p><strong>Risks</strong>: Can be closed when mitigated, transferred, or accepted<br />
+<strong>Assumptions</strong>: Closed when validated or converted to risk/issue<br />
+<strong>Issues</strong>: Closed when resolved and solution verified<br />
+<strong>Dependencies</strong>: Closed when satisfied or no longer relevant</p>
+<hr />
+<h2 id="7-raid-dashboard">7. RAID Dashboard<a class="headerlink" href="#7-raid-dashboard" title="Permanent link">&para;</a></h2>
+<h3 id="71-current-status-summary">7.1 Current Status Summary<a class="headerlink" href="#71-current-status-summary" title="Permanent link">&para;</a></h3>
+<p><strong>As of</strong>: [Date]</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>RISKS                    ASSUMPTIONS
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>━━━━━━━━━━━━━━━━━━━━    ━━━━━━━━━━━━━━━━━━━━
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Total:     15            Total:     12
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>🔴 High:    4            ✅ Validated: 8
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>🟡 Medium:  7            ⏳ Pending:   3
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>🟢 Low:     4            ❌ Invalid:   1
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>ISSUES                   DEPENDENCIES
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>━━━━━━━━━━━━━━━━━━━━    ━━━━━━━━━━━━━━━━━━━━
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>Total:      8            Total:     10
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>🔴 High:    2            🟢 On Track:  6
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>🟡 Medium:  3            🟡 At Risk:   2
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>🟢 Low:     3            🔴 Blocked:   1
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>                         ✅ Complete:  1
+</span></code></pre></div>
+<h3 id="72-trends">7.2 Trends<a class="headerlink" href="#72-trends" title="Permanent link">&para;</a></h3>
+<p><strong>Risks</strong>:
+- New risks identified this week: [N]
+- Risks closed this week: [N]
+- Trend: [↑ Increasing / → Stable / ↓ Decreasing]</p>
+<p><strong>Assumptions</strong>:
+- Assumptions validated this week: [N]
+- New assumptions identified: [N]
+- Invalid assumptions converted to risks: [N]</p>
+<p><strong>Issues</strong>:
+- New issues raised this week: [N]
+- Issues resolved this week: [N]
+- Average resolution time: [X days]</p>
+<p><strong>Dependencies</strong>:
+- Dependencies at risk: [N]
+- Dependencies blocked: [N]
+- Dependencies completed: [N]</p>
+<hr />
+<h2 id="8-action-items">8. Action Items<a class="headerlink" href="#8-action-items" title="Permanent link">&para;</a></h2>
+<h3 id="81-critical-actions-required">8.1 Critical Actions Required<a class="headerlink" href="#81-critical-actions-required" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Action</th>
+<th>Owner</th>
+<th>Due Date</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ACT-001</td>
+<td>[Action from risk R-001]</td>
+<td>[Name]</td>
+<td>YYYY-MM-DD</td>
+<td>Open</td>
+</tr>
+<tr>
+<td>ACT-002</td>
+<td>[Action from issue I-001]</td>
+<td>[Name]</td>
+<td>YYYY-MM-DD</td>
+<td>In Progress</td>
+</tr>
+<tr>
+<td>ACT-003</td>
+<td>[Action from dependency D-002]</td>
+<td>[Name]</td>
+<td>YYYY-MM-DD</td>
+<td>Open</td>
+</tr>
+</tbody>
+</table>
+<h3 id="82-escalations-required">8.2 Escalations Required<a class="headerlink" href="#82-escalations-required" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Type</th>
+<th>Reason</th>
+<th>Escalate To</th>
+<th>By Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R-001</td>
+<td>Risk</td>
+<td>High score (20), needs exec decision</td>
+<td>Steering Committee</td>
+<td>YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>A-003</td>
+<td>Assumption</td>
+<td>Validation failed</td>
+<td>Executive Sponsor</td>
+<td>YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>I-001</td>
+<td>Issue</td>
+<td>Blocking critical path &gt;1 week</td>
+<td>PMO Director</td>
+<td>YYYY-MM-DD</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="9-integration-points">9. Integration Points<a class="headerlink" href="#9-integration-points" title="Permanent link">&para;</a></h2>
+<h3 id="91-related-documents">9.1 Related Documents<a class="headerlink" href="#91-related-documents" title="Permanent link">&para;</a></h3>
+<ul>
+<li>EA Vision: [Link] - Strategic context for risks</li>
+<li>Architecture Roadmap: [Link] - Source of dependencies</li>
+<li>Work Package Plans: [Links] - Detailed risk/issue context</li>
+<li>Governance Framework: [Link] - Escalation procedures</li>
+</ul>
+<h3 id="92-togaf-integration">9.2 TOGAF Integration<a class="headerlink" href="#92-togaf-integration" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Phase E-F (Roadmap)</strong>: RAID log feeds into risk management section</li>
+<li><strong>Architecture Governance</strong>: RAID items tracked in ARB reviews</li>
+<li><strong>Requirements Management</strong>: Dependencies link to requirements traceability</li>
+</ul>
+<h3 id="93-bmad-integration">9.3 BMAD Integration<a class="headerlink" href="#93-bmad-integration" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>RAID items</strong> → <strong>BMAD SM Agent</strong> → Risk register in backlog</li>
+<li><strong>Dependencies</strong> → <strong>BMAD PM Agent</strong> → Sprint planning constraints</li>
+<li><strong>Issues</strong> → <strong>BMAD Developer</strong> → Blockers tracked in daily standup</li>
+<li><strong>Assumptions</strong> → <strong>BMAD Analyst</strong> → Requirements validation</li>
+</ul>
+<hr />
+<h2 id="10-appendices">10. Appendices<a class="headerlink" href="#10-appendices" title="Permanent link">&para;</a></h2>
+<h3 id="101-raid-item-template">10.1 RAID Item Template<a class="headerlink" href="#101-raid-item-template" title="Permanent link">&para;</a></h3>
+<p><strong>RAID-[Type]-[###]</strong>: [Title]</p>
+<p><strong>Category</strong>: [Category]<br />
+<strong>Priority/Score</strong>: [Priority/Score]<br />
+<strong>Description</strong>: [Detailed description]<br />
+<strong>Impact</strong>: [Impact analysis]<br />
+<strong>Owner</strong>: [Name]<br />
+<strong>Status</strong>: [Status]<br />
+<strong>Date Raised</strong>: YYYY-MM-DD<br />
+<strong>Target Date</strong>: YYYY-MM-DD  </p>
+<p><strong>Response Plan</strong>: [Mitigation/Resolution/Validation/Monitoring plan]<br />
+<strong>Progress</strong>: [Current status and updates]<br />
+<strong>Next Actions</strong>: [Specific next steps]</p>
+<h3 id="102-change-log">10.2 Change Log<a class="headerlink" href="#102-change-log" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>RAID Item</th>
+<th>Change</th>
+<th>Changed By</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>YYYY-MM-DD</td>
+<td>R-005</td>
+<td>Added new technical risk</td>
+<td>[Name]</td>
+</tr>
+<tr>
+<td>YYYY-MM-DD</td>
+<td>I-002</td>
+<td>Closed - resolved</td>
+<td>[Name]</td>
+</tr>
+<tr>
+<td>YYYY-MM-DD</td>
+<td>D-001</td>
+<td>Updated status to at risk</td>
+<td>[Name]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="approval">Approval<a class="headerlink" href="#approval" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Name</th>
+<th>Date Reviewed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Program Manager</td>
+<td>[Name]</td>
+<td>YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>Enterprise Architect</td>
+<td>[Name]</td>
+<td>YYYY-MM-DD</td>
+</tr>
+<tr>
+<td>Steering Committee</td>
+<td>[Name]</td>
+<td>YYYY-MM-DD</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><strong>Last Updated</strong>: YYYY-MM-DD<br />
+<strong>Next Review</strong>: YYYY-MM-DD (Weekly)<br />
+<strong>Distribution</strong>: Program team, Steering Committee, ARB</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+    
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Created">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/your-github-username/template-archi_bmad" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener" title="linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../../../../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../../../../../../js/timeago.min.js"></script>
+      
+        <script src="../../../../../../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../../../../../../javascripts/extra.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

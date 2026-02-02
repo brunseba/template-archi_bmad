@@ -1,0 +1,3036 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Enterprise Architecture Template using BMAD Method with TOGAF and ArchiMate">
+      
+      
+        <meta name="author" content="Enterprise Architecture Team">
+      
+      
+        <link rel="canonical" href="https://your-github-username.github.io/template-archi_bmad/_bmad/modules/bmea/workflows/4-transformation/ea-roadmap/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>EA Roadmap Workflow - BMAD Enterprise Architecture Template</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../css/timeago.css">
+    
+      <link rel="stylesheet" href="../../../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ea-roadmap-workflow" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../../../.." title="BMAD Enterprise Architecture Template" class="md-header__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            BMAD Enterprise Architecture Template
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              EA Roadmap Workflow
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../getting-started/overview/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../bmea/introduction/" class="md-tabs__link">
+          
+  
+  
+  BMEA Module
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../architecture/vision/" class="md-tabs__link">
+          
+  
+  
+  Architecture
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../integration/bmad-integration/" class="md-tabs__link">
+          
+  
+  
+  Integration
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../reference/togaf/" class="md-tabs__link">
+          
+  
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../about/changelog/" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../../../.." title="BMAD Enterprise Architecture Template" class="md-nav__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    BMAD Enterprise Architecture Template
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../getting-started/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMEA Module
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    BMEA Module
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/howto-use-bmea/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to Use BMEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/workflows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../bmea/templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/capabilities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Capability Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/target/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Target Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../architecture/roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/bmad-integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMAD Integration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/document-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Document Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../integration/work-packages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Work Packages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/togaf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TOGAF ADM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/archimate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ArchiMate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../about/license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Agent
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#workflow-id" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow ID
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Purpose
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#togaf-phase" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOGAF Phase
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inputs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#process-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Process Steps
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Process Steps">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1-define-transition-architectures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: Define Transition Architectures
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-group-gaps-into-work-packages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: Group Gaps into Work Packages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-sequence-work-packages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: Sequence Work Packages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-define-implementation-projects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: Define Implementation Projects
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-create-migration-timeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: Create Migration Timeline
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-estimate-resources-and-costs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: Estimate Resources and Costs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-7-identify-dependencies-risks-and-assumptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 7: Identify Dependencies, Risks, and Assumptions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-8-define-success-metrics-and-kpis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 8: Define Success Metrics and KPIs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-9-create-governance-checkpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 9: Create Governance Checkpoints
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-10-stakeholder-approval-and-communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 10: Stakeholder Approval and Communication
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#outputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outputs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Outputs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#primary-deliverables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Primary Deliverables
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#supporting-artifacts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supporting Artifacts
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#duration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Duration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#success-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Success Criteria
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next Steps
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-for-success" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips for Success
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tips for Success">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#transition-architectures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Transition Architectures
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#work-package-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Work Package Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sequencing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sequencing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cost-estimation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cost Estimation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#governance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Governance
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-challenges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Challenges
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Common Challenges">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#challenge-too-many-work-packages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Too Many Work Packages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-everything-must-be-done-immediately" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Everything Must Be Done Immediately
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-unclear-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Unclear Dependencies
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-unrealistic-timeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Unrealistic Timeline
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenge-lack-of-funding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Challenge: Lack of Funding
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#template-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Template Files
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#archimate-templates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ArchiMate Templates
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#integration-with-bmad" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Integration with BMAD
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="ea-roadmap-workflow">EA Roadmap Workflow<a class="headerlink" href="#ea-roadmap-workflow" title="Permanent link">&para;</a></h1>
+<h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
+<p>Create comprehensive architecture transformation roadmap defining transition architectures, work packages, migration timeline, and implementation approach. This is the critical handoff point from Enterprise Architecture to BMAD development, where strategic EA work packages become tactical implementation projects.</p>
+<h2 id="agent">Agent<a class="headerlink" href="#agent" title="Permanent link">&para;</a></h2>
+<p><strong>Enterprise Architect</strong></p>
+<h2 id="workflow-id">Workflow ID<a class="headerlink" href="#workflow-id" title="Permanent link">&para;</a></h2>
+<p><code>*ea-roadmap</code></p>
+<h2 id="purpose">Purpose<a class="headerlink" href="#purpose" title="Permanent link">&para;</a></h2>
+<p>Transform gap analysis results into actionable transformation roadmap with defined work packages, sequenced timeline, resource estimates, and governance approach. This workflow creates the bridge between EA planning (Phases A-D) and implementation (via BMAD Method).</p>
+<h2 id="togaf-phase">TOGAF Phase<a class="headerlink" href="#togaf-phase" title="Permanent link">&para;</a></h2>
+<p><strong>Phase E</strong> - Opportunities and Solutions<br />
+<strong>Phase F</strong> - Migration Planning</p>
+<h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Gap analysis completed (<code>*gap-analysis</code>)</li>
+<li>Target architecture defined (<code>*target-architecture</code>)</li>
+<li>Business architecture defined (<code>*business-architecture</code>)</li>
+<li>Capability assessment completed (<code>*capability-assessment</code>)</li>
+<li>Transformation backlog prioritized</li>
+<li>Architecture principles established</li>
+</ul>
+<h2 id="inputs">Inputs<a class="headerlink" href="#inputs" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Gap-Register.md</li>
+<li>Transformation-Backlog.md</li>
+<li>Gap-Prioritization.md</li>
+<li>Solution-Building-Blocks.md</li>
+<li>Business-Architecture.md</li>
+<li>Target-Architecture.md</li>
+<li>EA-Vision.md</li>
+<li>Business-Drivers.md</li>
+<li>Resource availability and constraints</li>
+<li>Budget constraints</li>
+</ul>
+<h2 id="process-steps">Process Steps<a class="headerlink" href="#process-steps" title="Permanent link">&para;</a></h2>
+<h3 id="step-1-define-transition-architectures">Step 1: Define Transition Architectures<a class="headerlink" href="#step-1-define-transition-architectures" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-5 days</p>
+<p><strong>Activities</strong>:
+1. Review target architecture and gap analysis
+2. Define logical transition states (plateaus)
+3. Design architecture for each transition state
+4. Define capabilities available at each plateau
+5. Validate transition states with stakeholders
+6. Document architectural runway for each plateau
+7. Create transition architecture models
+8. Ensure each plateau delivers business value</p>
+<p><strong>Transition Architecture Concept</strong>:
+Transition architectures are intermediate architectures between current state and target state. They represent stable, value-delivering states during the transformation journey.</p>
+<p><strong>Why Transition Architectures</strong>:
+- Can't transform everything at once
+- Need to deliver value incrementally
+- Risk management (smaller changes)
+- Business continuity (can't stop operations)
+- Resource constraints (phased investment)</p>
+<p><strong>Transition State Characteristics</strong>:
+- <strong>Stable</strong>: Can operate in this state for period of time
+- <strong>Value-Delivering</strong>: Provides business benefits
+- <strong>Self-Contained</strong>: Complete and functional architecture
+- <strong>Forward-Compatible</strong>: Path to next plateau is clear
+- <strong>Backward-Compatible</strong>: Can rollback if needed</p>
+<p><strong>Example Transition States</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Current State (T0)
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  ↓
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Transition 1 (T1): 6 months - Foundation (cloud platform + data platform)
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>  ↓
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>Transition 2 (T2): 12 months - Core Apps (migrate critical apps, retire legacy)
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>  ↓
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>Transition 3 (T3): 18 months - Integration (API gateway, event-driven architecture)
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>  ↓
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>Target State (T4): 24 months - Optimized (full automation, AI/ML capabilities)
+</span></code></pre></div></p>
+<p><strong>Transition Architecture Elements</strong>:
+- Which applications exist at this plateau
+- Which data is migrated/available
+- Which infrastructure is in place
+- Which processes are transformed
+- Which capabilities are delivered
+- What business value is realized</p>
+<p><strong>ArchiMate Modeling</strong>:
+Use Implementation &amp; Migration layer:
+- <strong>Plateau</strong> elements (transition states)
+- <strong>Work Package</strong> elements (groups of changes)
+- <strong>Deliverable</strong> elements (outputs)
+- <strong>Implementation Event</strong> (milestones)
+- <strong>Gap</strong> elements (showing what's closed)</p>
+<p><strong>Output</strong>: Transition-Architecture-Definitions.md + Transition-Architecture-Models.drawio</p>
+<h3 id="step-2-group-gaps-into-work-packages">Step 2: Group Gaps into Work Packages<a class="headerlink" href="#step-2-group-gaps-into-work-packages" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 4-6 days</p>
+<p><strong>Activities</strong>:
+1. Review prioritized gap register
+2. Group related gaps into work packages
+3. Define work package scope and objectives
+4. Assign work packages to transition plateaus
+5. Define work package dependencies
+6. Estimate work package effort and duration
+7. Identify work package owners
+8. Document work package business case
+9. Create work package definitions</p>
+<p><strong>Work Package Definition</strong>:
+A work package is a logical grouping of transformation activities (gap closures) that:
+- Can be delivered as a discrete project
+- Delivers specific business value
+- Has clear scope and objectives
+- Has defined success criteria
+- Can be assigned to a team/vendor
+- Has estimated cost and timeline</p>
+<p><strong>Work Package Identification Criteria</strong>:</p>
+<p><strong>Group by</strong>:
+- <strong>Capability</strong>: All gaps for one capability
+- <strong>Business Domain</strong>: All gaps in one domain (e.g., Customer Management)
+- <strong>Technology</strong>: All gaps for one technology (e.g., Cloud Migration)
+- <strong>Timeline</strong>: All gaps for one time period (e.g., Wave 1)
+- <strong>Dependencies</strong>: Tightly coupled gaps that must be done together</p>
+<p><strong>Work Package Sizing</strong>:
+- <strong>Small</strong>: 1-3 months, 2-5 people, &lt; $500K
+- <strong>Medium</strong>: 3-6 months, 5-10 people, <span class="arithmatex">\(500K-\)</span>2M
+- <strong>Large</strong>: 6-12 months, 10-20 people, <span class="arithmatex">\(2M-\)</span>5M
+- <strong>Strategic</strong>: 12+ months, 20+ people, &gt; $5M</p>
+<p><strong>Work Package Template</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Work Package ID: WP-XX
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Work Package Name: [Clear, business-focused name]
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>Business Objective: [Why we&#39;re doing this]
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>Business Value: [Expected benefits and outcomes]
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>Scope:
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>- Gaps Addressed: [GAP-XX, GAP-YY, GAP-ZZ]
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>- Capabilities Impacted: [Capability IDs]
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>- Systems Involved: [Applications and infrastructure]
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>- Processes Affected: [Business processes]
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>Success Criteria:
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>- [Measurable outcome 1]
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>- [Measurable outcome 2]
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>- [Measurable outcome 3]
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>Dependencies:
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>- Prerequisites: [WP-XX must complete first]
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>- Parallel Work: [Can run concurrently with WP-YY]
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>- Downstream: [WP-ZZ depends on this]
+</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>
+</span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>Deliverables:
+</span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a>- [Deliverable 1]
+</span><span id="__span-1-25"><a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a>- [Deliverable 2]
+</span><span id="__span-1-26"><a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a>
+</span><span id="__span-1-27"><a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a>Estimates:
+</span><span id="__span-1-28"><a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a>- Duration: [X months]
+</span><span id="__span-1-29"><a id="__codelineno-1-29" name="__codelineno-1-29" href="#__codelineno-1-29"></a>- Cost: [$ ROM]
+</span><span id="__span-1-30"><a id="__codelineno-1-30" name="__codelineno-1-30" href="#__codelineno-1-30"></a>- Resources: [Team size and composition]
+</span><span id="__span-1-31"><a id="__codelineno-1-31" name="__codelineno-1-31" href="#__codelineno-1-31"></a>
+</span><span id="__span-1-32"><a id="__codelineno-1-32" name="__codelineno-1-32" href="#__codelineno-1-32"></a>Risks:
+</span><span id="__span-1-33"><a id="__codelineno-1-33" name="__codelineno-1-33" href="#__codelineno-1-33"></a>- [Risk 1]: [Mitigation]
+</span><span id="__span-1-34"><a id="__codelineno-1-34" name="__codelineno-1-34" href="#__codelineno-1-34"></a>- [Risk 2]: [Mitigation]
+</span><span id="__span-1-35"><a id="__codelineno-1-35" name="__codelineno-1-35" href="#__codelineno-1-35"></a>
+</span><span id="__span-1-36"><a id="__codelineno-1-36" name="__codelineno-1-36" href="#__codelineno-1-36"></a>Owner: [Business sponsor / IT owner]
+</span><span id="__span-1-37"><a id="__codelineno-1-37" name="__codelineno-1-37" href="#__codelineno-1-37"></a>Plateau: [Which transition state]
+</span><span id="__span-1-38"><a id="__codelineno-1-38" name="__codelineno-1-38" href="#__codelineno-1-38"></a>Priority: [Must/Should/Could/Won&#39;t]
+</span></code></pre></div></p>
+<p><strong>Example Work Packages</strong>:
+- WP-01: Customer Data Platform (MDM + data quality + integration)
+- WP-02: Cloud Infrastructure Foundation (AWS setup + migration framework)
+- WP-03: Legacy CRM Replacement (retire 3 old systems, implement 1 new)
+- WP-04: API Gateway &amp; Service Mesh (integration architecture)
+- WP-05: Business Process Automation (5 key processes)</p>
+<p><strong>Output</strong>: Work-Package-Definitions/ (directory with WP-XX.md for each package)</p>
+<h3 id="step-3-sequence-work-packages">Step 3: Sequence Work Packages<a class="headerlink" href="#step-3-sequence-work-packages" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-4 days</p>
+<p><strong>Activities</strong>:
+1. Identify work package dependencies
+2. Determine parallel vs. sequential execution
+3. Consider resource constraints
+4. Factor in business priorities
+5. Assess risk and complexity
+6. Create dependency diagram
+7. Assign work packages to time periods (waves/quarters)
+8. Validate sequence with stakeholders
+9. Optimize critical path</p>
+<p><strong>Sequencing Considerations</strong>:</p>
+<p><strong>Dependency Types</strong>:
+- <strong>Hard Dependency</strong>: Must complete WP-A before WP-B can start
+- <strong>Soft Dependency</strong>: Prefer WP-A before WP-B, but not required
+- <strong>Parallel</strong>: WP-A and WP-B can run concurrently
+- <strong>Alternative</strong>: Either WP-A or WP-B, not both</p>
+<p><strong>Resource Constraints</strong>:
+- Enterprise architect availability (can only guide N projects simultaneously)
+- Development team capacity
+- Budget availability by fiscal year/quarter
+- Vendor availability
+- Business stakeholder bandwidth (change capacity)</p>
+<p><strong>Risk-Based Sequencing</strong>:
+- <strong>Reduce Risk Early</strong>: High-risk WPs early (more time to recover)
+- <strong>Prove Viability</strong>: Technology pilots before large investments
+- <strong>Build Capability</strong>: Training and skill-building before complex projects
+- <strong>Fail Fast</strong>: Risky experiments early when investment is low</p>
+<p><strong>Value-Based Sequencing</strong>:
+- <strong>Quick Wins First</strong>: Demonstrate value, build momentum
+- <strong>Foundation First</strong>: Infrastructure and platforms before applications
+- <strong>High Value Early</strong>: Maximize ROI in early periods
+- <strong>Strategic Enablers</strong>: Capabilities that unlock other projects</p>
+<p><strong>Sequencing Patterns</strong>:</p>
+<p><strong>Pattern 1: Foundation First</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>Quarter 1: Infrastructure (cloud platform)
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>Quarter 2: Data Platform (data lake, MDM)
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>Quarter 3: Integration Platform (API gateway)
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>Quarter 4: Applications (migrate apps to new platform)
+</span></code></pre></div></p>
+<p><strong>Pattern 2: Parallel Streams</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Stream 1 (Infrastructure): Cloud → DevOps → Security
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>Stream 2 (Applications): CRM → ERP → Analytics
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>Stream 3 (Data): MDM → Data Lake → BI
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>(All streams run in parallel with synchronization points)
+</span></code></pre></div></p>
+<p><strong>Pattern 3: Agile Waves</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>Wave 1 (3 months): Quick wins + foundation
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>Wave 2 (3 months): Core capabilities
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>Wave 3 (3 months): Advanced features
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>Wave 4 (3 months): Optimization
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>(Iterative, value delivered every 3 months)
+</span></code></pre></div></p>
+<p><strong>Dependency Diagram</strong>:
+Create visual dependency graph showing:
+- Work packages as nodes
+- Dependencies as arrows
+- Critical path highlighted
+- Parallel work packages grouped
+- Milestones marked</p>
+<p><strong>Output</strong>: Work-Package-Sequence.md + Dependency-Diagram.drawio</p>
+<h3 id="step-4-define-implementation-projects">Step 4: Define Implementation Projects<a class="headerlink" href="#step-4-define-implementation-projects" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Map work packages to implementation projects
+2. Define project charters (high-level)
+3. Identify project managers/owners
+4. Define project governance
+5. Determine delivery method (waterfall/agile)
+6. Identify vendor vs. internal delivery
+7. Define project success criteria
+8. Create project pipeline</p>
+<p><strong>Work Package to Project Mapping</strong>:</p>
+<p><strong>One-to-One</strong>:
+- One work package = One project
+- Typical for large, complex work packages
+- Clear scope and deliverables</p>
+<p><strong>Many-to-One</strong>:
+- Multiple small work packages = One program
+- Used for related work packages
+- Reduces overhead, increases efficiency</p>
+<p><strong>One-to-Many</strong>:
+- One large work package = Multiple sub-projects
+- Used for strategic initiatives
+- Allows parallel execution</p>
+<p><strong>Project Definition</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>Project ID: PROJ-XX
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>Project Name: [Aligned to work package]
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>Linked Work Packages: [WP-XX, WP-YY]
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>Project Objectives: [What will be delivered]
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>Success Criteria: [How we measure success]
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a>
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a>Approach: [Waterfall/Agile/Hybrid]
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>Delivery Model: [Internal/Vendor/Hybrid]
+</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a>
+</span><span id="__span-5-12"><a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a>Governance:
+</span><span id="__span-5-13"><a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a>- Steering Committee: [Members]
+</span><span id="__span-5-14"><a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a>- Project Sponsor: [Executive sponsor]
+</span><span id="__span-5-15"><a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a>- Project Manager: [Name or TBD]
+</span><span id="__span-5-16"><a id="__codelineno-5-16" name="__codelineno-5-16" href="#__codelineno-5-16"></a>- Architecture Review: [ARB involvement]
+</span><span id="__span-5-17"><a id="__codelineno-5-17" name="__codelineno-5-17" href="#__codelineno-5-17"></a>
+</span><span id="__span-5-18"><a id="__codelineno-5-18" name="__codelineno-5-18" href="#__codelineno-5-18"></a>Estimated Timeline: [Start date → End date]
+</span><span id="__span-5-19"><a id="__codelineno-5-19" name="__codelineno-5-19" href="#__codelineno-5-19"></a>Estimated Budget: [$ amount]
+</span><span id="__span-5-20"><a id="__codelineno-5-20" name="__codelineno-5-20" href="#__codelineno-5-20"></a>Team Size: [X people]
+</span><span id="__span-5-21"><a id="__codelineno-5-21" name="__codelineno-5-21" href="#__codelineno-5-21"></a>
+</span><span id="__span-5-22"><a id="__codelineno-5-22" name="__codelineno-5-22" href="#__codelineno-5-22"></a>Risks:
+</span><span id="__span-5-23"><a id="__codelineno-5-23" name="__codelineno-5-23" href="#__codelineno-5-23"></a>- [Key risks and mitigations]
+</span><span id="__span-5-24"><a id="__codelineno-5-24" name="__codelineno-5-24" href="#__codelineno-5-24"></a>
+</span><span id="__span-5-25"><a id="__codelineno-5-25" name="__codelineno-5-25" href="#__codelineno-5-25"></a>Next Steps:
+</span><span id="__span-5-26"><a id="__codelineno-5-26" name="__codelineno-5-26" href="#__codelineno-5-26"></a>- [ ] Obtain funding approval
+</span><span id="__span-5-27"><a id="__codelineno-5-27" name="__codelineno-5-27" href="#__codelineno-5-27"></a>- [ ] Assign project manager
+</span><span id="__span-5-28"><a id="__codelineno-5-28" name="__codelineno-5-28" href="#__codelineno-5-28"></a>- [ ] Initiate vendor selection (if applicable)
+</span><span id="__span-5-29"><a id="__codelineno-5-29" name="__codelineno-5-29" href="#__codelineno-5-29"></a>- [ ] Create detailed project plan
+</span><span id="__span-5-30"><a id="__codelineno-5-30" name="__codelineno-5-30" href="#__codelineno-5-30"></a>- [ ] Hand off to BMAD PM Agent
+</span></code></pre></div></p>
+<p><strong>Delivery Method Selection</strong>:
+- <strong>Agile</strong>: New development, high uncertainty, iterative value
+- <strong>Waterfall</strong>: Well-defined, regulatory, fixed scope
+- <strong>Hybrid</strong>: Large program with agile delivery streams</p>
+<p><strong>Vendor vs. Internal</strong>:
+- <strong>Vendor</strong>: Specialized skills, capacity, specific technology
+- <strong>Internal</strong>: Core capabilities, knowledge retention, cost
+- <strong>Hybrid</strong>: Vendor leads, internal team learns</p>
+<p><strong>Output</strong>: Project-Pipeline.md + Project-Definitions/</p>
+<h3 id="step-5-create-migration-timeline">Step 5: Create Migration Timeline<a class="headerlink" href="#step-5-create-migration-timeline" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-4 days</p>
+<p><strong>Activities</strong>:
+1. Define timeline horizon (typically 2-3 years)
+2. Map work packages to calendar timeline
+3. Define milestones and checkpoints
+4. Identify resource loading by period
+5. Show capability maturity progression
+6. Create Gantt chart or swimlane diagram
+7. Identify critical path
+8. Define contingency buffers
+9. Create timeline communication materials</p>
+<p><strong>Timeline Components</strong>:</p>
+<p><strong>Time Periods</strong>:
+- Years (strategic view)
+- Quarters (planning cycles)
+- Months (execution granularity)
+- Sprints/Iterations (agile delivery)</p>
+<p><strong>Milestones</strong>:
+- Plateau completion (transition architecture achieved)
+- Major deliverable completion (system go-live)
+- Business milestone (process transformation complete)
+- Governance checkpoint (ARB review, stage gate)
+- Funding decision point</p>
+<p><strong>Timeline Views</strong>:</p>
+<p><strong>1. Gantt Chart View</strong>:
+- Work packages as bars
+- Dependencies shown
+- Milestones marked
+- Critical path highlighted
+- Resource loading shown</p>
+<p><strong>2. Swimlane View</strong>:
+- One lane per domain (Business/Data/App/Tech)
+- Shows parallel work
+- Easy to see coordination points</p>
+<p><strong>3. Roadmap View</strong>:
+- High-level, executive-friendly
+- Shows transition plateaus
+- Key capabilities delivered
+- Business value realized</p>
+<p><strong>4. Capability Maturity View</strong>:
+- Shows capability maturity progression over time
+- Demonstrates continuous improvement
+- Links to business outcomes</p>
+<p><strong>Timeline Example</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Year 1:
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>  Q1: WP-01 (Cloud Foundation) → Milestone: Cloud Platform Live
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>  Q2: WP-02 (Data Platform) + WP-03 (DevOps)
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>  Q3: WP-04 (API Gateway) → Milestone: Integration Platform Live
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>  Q4: WP-05 (CRM Migration Phase 1) → Plateau 1 Complete
+</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>
+</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>Year 2:
+</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a>  Q1: WP-06 (CRM Migration Phase 2) + WP-07 (Analytics)
+</span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a>  Q2: WP-08 (Process Automation) → Milestone: Process Automation Live
+</span><span id="__span-6-10"><a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a>  Q3: WP-09 (Legacy Decommission) + WP-10 (Security Enhancement)
+</span><span id="__span-6-11"><a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a>  Q4: WP-11 (AI/ML Platform) → Plateau 2 Complete / Target State Achieved
+</span></code></pre></div></p>
+<p><strong>Resource Loading</strong>:
+Show by quarter:
+- Number of projects in flight
+- Team capacity required
+- Budget required
+- Vendor resources</p>
+<p><strong>Critical Path Identification</strong>:
+- Sequence of dependent work packages
+- Cannot be delayed without delaying entire program
+- Requires careful monitoring and risk management</p>
+<p><strong>Output</strong>: Migration-Timeline.drawio + Resource-Plan.md + Milestones.md</p>
+<h3 id="step-6-estimate-resources-and-costs">Step 6: Estimate Resources and Costs<a class="headerlink" href="#step-6-estimate-resources-and-costs" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-4 days</p>
+<p><strong>Activities</strong>:
+1. Estimate resources per work package
+2. Aggregate resource needs by period
+3. Identify skill requirements
+4. Estimate costs (development, infrastructure, licenses)
+5. Create budget plan by year/quarter
+6. Identify funding sources
+7. Define contingency reserves
+8. Create financial summary
+9. Validate with finance and procurement</p>
+<p><strong>Resource Estimation</strong>:</p>
+<p><strong>Resource Categories</strong>:
+- <strong>Architecture</strong>: Enterprise architects, solution architects
+- <strong>Development</strong>: Developers, QA, DevOps engineers
+- <strong>Business</strong>: Process owners, business analysts, SMEs
+- <strong>Project Management</strong>: PMs, program managers, scrum masters
+- <strong>Vendors</strong>: System integrators, consultants, contractors</p>
+<p><strong>Effort Estimation per Work Package</strong>:
+- Planning &amp; Design: 15-20% of effort
+- Development &amp; Configuration: 50-60% of effort
+- Testing &amp; Quality Assurance: 15-20% of effort
+- Deployment &amp; Training: 10-15% of effort
+- Project Management: 10-15% of effort (overhead)</p>
+<p><strong>Skills Matrix</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>Skill                | Q1 | Q2 | Q3 | Q4
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>─────────────────────┼────┼────┼────┼────
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>Cloud Architect      |  2 |  3 |  2 |  1
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>Full Stack Dev       |  5 |  8 | 10 |  8
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>Data Engineer        |  3 |  4 |  4 |  3
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>DevOps Engineer      |  2 |  3 |  3 |  2
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>Business Analyst     |  3 |  3 |  4 |  3
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>QA Engineer          |  2 |  4 |  5 |  4
+</span></code></pre></div></p>
+<p><strong>Cost Estimation</strong>:</p>
+<p><strong>Cost Categories</strong>:
+- <strong>Labor</strong>: Internal staff + contractors/vendors
+- <strong>Software Licenses</strong>: COTS licenses, SaaS subscriptions
+- <strong>Infrastructure</strong>: Cloud costs, hardware, network
+- <strong>Services</strong>: Consulting, training, support
+- <strong>Indirect</strong>: Facilities, equipment, overhead</p>
+<p><strong>Estimation Approach</strong>:
+- Rough Order of Magnitude (ROM): ±50% (early planning)
+- Budget Estimate: ±25% (budgeting)
+- Definitive Estimate: ±10% (detailed project planning)</p>
+<p><strong>Budget Plan Example</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>Year 1:
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>  Q1: $800K (WP-01 Cloud Foundation)
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>  Q2: $1.2M (WP-02 Data + WP-03 DevOps)
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>  Q3: $900K (WP-04 API Gateway)
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a>  Q4: $1.5M (WP-05 CRM Phase 1)
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a>  Total Year 1: $4.4M
+</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a>
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>Year 2:
+</span><span id="__span-8-9"><a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>  Q1: $1.8M (WP-06 CRM Phase 2 + WP-07 Analytics)
+</span><span id="__span-8-10"><a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a>  Q2: $1.0M (WP-08 Process Automation)
+</span><span id="__span-8-11"><a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a>  Q3: $1.3M (WP-09 Decommission + WP-10 Security)
+</span><span id="__span-8-12"><a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>  Q4: $1.5M (WP-11 AI/ML Platform)
+</span><span id="__span-8-13"><a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a>  Total Year 2: $5.6M
+</span><span id="__span-8-14"><a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a>
+</span><span id="__span-8-15"><a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a>Total Program Cost: $10.0M
+</span></code></pre></div></p>
+<p><strong>Contingency Reserves</strong>:
+- Project Contingency: 10-15% per project (known unknowns)
+- Management Reserve: 5-10% program level (unknown unknowns)</p>
+<p><strong>Output</strong>: Resource-Plan.md + Budget-Plan.md + Financial-Summary.md</p>
+<h3 id="step-7-identify-dependencies-risks-and-assumptions">Step 7: Identify Dependencies, Risks, and Assumptions<a class="headerlink" href="#step-7-identify-dependencies-risks-and-assumptions" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Document all dependencies (internal and external)
+2. Identify and assess risks
+3. Define risk mitigation strategies
+4. Document assumptions
+5. Identify issues (current blockers)
+6. Create RAID log (Risks, Assumptions, Issues, Dependencies)
+7. Define risk monitoring and response procedures
+8. Assign risk owners</p>
+<p><strong>Dependencies</strong>:</p>
+<p><strong>Internal Dependencies</strong>:
+- Work package dependencies (WP-A must finish before WP-B)
+- Resource dependencies (same team needed for multiple projects)
+- Technology dependencies (platform must exist before apps)
+- Business dependencies (process must change before system)</p>
+<p><strong>External Dependencies</strong>:
+- Vendor deliveries (software, services)
+- Third-party integrations (partner systems)
+- Regulatory approvals (compliance certifications)
+- Budget approvals (funding decisions)</p>
+<p><strong>Dependency Management</strong>:
+- Track dependency status
+- Escalate dependency issues early
+- Have contingency plans for critical dependencies
+- Regular dependency review meetings</p>
+<p><strong>Risks</strong>:</p>
+<p><strong>Risk Categories</strong>:
+- <strong>Technical</strong>: Technology doesn't work as expected, integration complexity
+- <strong>Resource</strong>: Key staff leave, skills not available, vendor delays
+- <strong>Business</strong>: Changing requirements, stakeholder resistance
+- <strong>Financial</strong>: Budget cuts, cost overruns
+- <strong>Schedule</strong>: Dependencies slip, optimistic estimates
+- <strong>External</strong>: Regulatory changes, vendor issues, market changes</p>
+<p><strong>Risk Assessment</strong>:
+- <strong>Probability</strong>: Low (&lt; 30%), Medium (30-70%), High (&gt; 70%)
+- <strong>Impact</strong>: Low (minor delay/cost), Medium (significant), High (program failure)
+- <strong>Risk Score</strong>: Probability × Impact</p>
+<p><strong>Risk Mitigation Strategies</strong>:
+- <strong>Avoid</strong>: Change plan to eliminate risk
+- <strong>Mitigate</strong>: Reduce probability or impact
+- <strong>Transfer</strong>: Insurance, vendor penalties
+- <strong>Accept</strong>: Acknowledge and monitor (low priority risks)</p>
+<p><strong>RAID Log Template</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>RAID-XXX
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>Type: [Risk/Assumption/Issue/Dependency]
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>Description: [Clear description]
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>Category: [Technical/Resource/Business/Financial/Schedule]
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a>Impact: [What happens if this materializes]
+</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>Probability: [Low/Medium/High]
+</span><span id="__span-9-7"><a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a>Severity: [Low/Medium/High]
+</span><span id="__span-9-8"><a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a>Status: [Open/Mitigated/Closed]
+</span><span id="__span-9-9"><a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a>Owner: [Who&#39;s responsible]
+</span><span id="__span-9-10"><a id="__codelineno-9-10" name="__codelineno-9-10" href="#__codelineno-9-10"></a>Mitigation/Action: [What we&#39;re doing about it]
+</span><span id="__span-9-11"><a id="__codelineno-9-11" name="__codelineno-9-11" href="#__codelineno-9-11"></a>Date Raised: [Date]
+</span><span id="__span-9-12"><a id="__codelineno-9-12" name="__codelineno-9-12" href="#__codelineno-9-12"></a>Target Closure: [Date]
+</span></code></pre></div></p>
+<p><strong>Assumptions</strong>:
+- Budget will be approved as requested
+- Key resources will remain available
+- Business stakeholders will be engaged
+- Vendors will deliver on time
+- Technology will perform as expected
+- No major organizational changes</p>
+<p><strong>Output</strong>: RAID-Log.md (using RAID-Log-template.md)</p>
+<h3 id="step-8-define-success-metrics-and-kpis">Step 8: Define Success Metrics and KPIs<a class="headerlink" href="#step-8-define-success-metrics-and-kpis" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Define program-level success criteria
+2. Define work package success criteria
+3. Identify key performance indicators (KPIs)
+4. Define measurement approach
+5. Establish baselines (current state)
+6. Set targets (desired outcomes)
+7. Define monitoring and reporting frequency
+8. Create KPI dashboard design</p>
+<p><strong>Success Metrics Categories</strong>:</p>
+<p><strong>Business Outcomes</strong>:
+- Revenue growth
+- Cost reduction
+- Customer satisfaction
+- Time to market
+- Competitive positioning
+- Regulatory compliance</p>
+<p><strong>Capability Maturity</strong>:
+- Capability maturity level improvements (L2 → L4)
+- Process efficiency gains (cycle time reduction)
+- Automation rate (manual → automated)
+- Quality improvements (error reduction)</p>
+<p><strong>Technical Metrics</strong>:
+- System availability/uptime
+- Performance (response time, throughput)
+- Scalability (capacity, elasticity)
+- Security (vulnerabilities, incidents)
+- Technical debt reduction</p>
+<p><strong>Project Delivery</strong>:
+- On-time delivery rate
+- Budget variance
+- Scope change rate
+- Stakeholder satisfaction
+- Team velocity/productivity</p>
+<p><strong>KPI Examples</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>KPI: Customer Onboarding Time
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>  Baseline: 10 days
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>  Target: 2 days (80% reduction)
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>  Measurement: Average days from application to active customer
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>  Frequency: Monthly
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>  Owner: Customer Operations VP
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a>KPI: Order Processing Cost
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a>  Baseline: $15 per order
+</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a>  Target: $5 per order (67% reduction)
+</span><span id="__span-10-11"><a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a>  Measurement: Total processing cost / orders processed
+</span><span id="__span-10-12"><a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a>  Frequency: Quarterly
+</span><span id="__span-10-13"><a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a>  Owner: CFO
+</span><span id="__span-10-14"><a id="__codelineno-10-14" name="__codelineno-10-14" href="#__codelineno-10-14"></a>
+</span><span id="__span-10-15"><a id="__codelineno-10-15" name="__codelineno-10-15" href="#__codelineno-10-15"></a>KPI: System Availability
+</span><span id="__span-10-16"><a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a>  Baseline: 95%
+</span><span id="__span-10-17"><a id="__codelineno-10-17" name="__codelineno-10-17" href="#__codelineno-10-17"></a>  Target: 99.9%
+</span><span id="__span-10-18"><a id="__codelineno-10-18" name="__codelineno-10-18" href="#__codelineno-10-18"></a>  Measurement: Uptime / Total time
+</span><span id="__span-10-19"><a id="__codelineno-10-19" name="__codelineno-10-19" href="#__codelineno-10-19"></a>  Frequency: Weekly
+</span><span id="__span-10-20"><a id="__codelineno-10-20" name="__codelineno-10-20" href="#__codelineno-10-20"></a>  Owner: CIO
+</span></code></pre></div></p>
+<p><strong>Measurement Framework</strong>:
+- <strong>Leading Indicators</strong>: Predict future outcomes (project velocity)
+- <strong>Lagging Indicators</strong>: Measure past outcomes (cost savings realized)
+- <strong>Balanced Scorecard</strong>: Financial, Customer, Internal, Learning</p>
+<p><strong>KPI Dashboard</strong>:
+- Executive dashboard (high-level, quarterly)
+- Program dashboard (detailed, monthly)
+- Project dashboards (granular, weekly/sprint)</p>
+<p><strong>Output</strong>: Success-Metrics.md + KPI-Dashboard-Design.md</p>
+<h3 id="step-9-create-governance-checkpoints">Step 9: Create Governance Checkpoints<a class="headerlink" href="#step-9-create-governance-checkpoints" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 2-3 days</p>
+<p><strong>Activities</strong>:
+1. Define governance structure
+2. Identify governance checkpoints (stage gates)
+3. Define ARB review cadence
+4. Establish program steering committee
+5. Define decision-making authority (RACI)
+6. Create governance meeting schedule
+7. Define escalation procedures
+8. Document governance processes</p>
+<p><strong>Governance Structure</strong>:</p>
+<p><strong>Program Steering Committee</strong>:
+- <strong>Members</strong>: Executive sponsor, business leaders, CIO, CFO
+- <strong>Purpose</strong>: Strategic direction, funding, major decisions
+- <strong>Frequency</strong>: Quarterly
+- <strong>Decisions</strong>: Budget, priorities, major scope changes</p>
+<p><strong>Architecture Review Board (ARB)</strong>:
+- <strong>Members</strong>: Enterprise architects, lead engineers, security
+- <strong>Purpose</strong>: Technical governance, standards compliance
+- <strong>Frequency</strong>: Monthly (or per-project as needed)
+- <strong>Decisions</strong>: Architecture approach, technology choices, exceptions</p>
+<p><strong>Program Management Office (PMO)</strong>:
+- <strong>Members</strong>: Program manager, project managers, PMO staff
+- <strong>Purpose</strong>: Execution oversight, coordination, reporting
+- <strong>Frequency</strong>: Weekly/Bi-weekly
+- <strong>Decisions</strong>: Operational, resource allocation, issue resolution</p>
+<p><strong>Stage Gates</strong>:
+Decision points where program/project continues or stops:</p>
+<p><strong>Gate 1: Business Case Approval</strong>:
+- Review: Business case, budget, roadmap
+- Decision: Proceed to detailed planning OR revise</p>
+<p><strong>Gate 2: Detailed Planning Approval</strong>:
+- Review: Detailed project plans, contracts, resources
+- Decision: Proceed to execution OR revise</p>
+<p><strong>Gate 3: Design Approval</strong>:
+- Review: Architecture design, technical approach
+- Decision: Proceed to development OR revise</p>
+<p><strong>Gate 4: Go-Live Approval</strong>:
+- Review: Testing results, deployment readiness, training
+- Decision: Deploy to production OR delay</p>
+<p><strong>Gate 5: Post-Implementation Review</strong>:
+- Review: Benefits realized, lessons learned
+- Decision: Close project OR continue support</p>
+<p><strong>ARB Review Cadence</strong>:
+- <strong>Per Project</strong>: At key milestones (design, pre-deployment)
+- <strong>Program Level</strong>: Quarterly (portfolio review)
+- <strong>Ad-Hoc</strong>: For major architecture decisions or issues</p>
+<p><strong>Decision-Making Authority (RACI)</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>Decision Type          | Steering | ARB | PMO | PM
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>──────────────────────┼──────────┼─────┼─────┼────
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>Budget Approval        | A        | C   | R   | I
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>Architecture Approach  | I        | A   | C   | R
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a>Project Scope Change   | A        | C   | R   | R
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>Resource Allocation    | C        | C   | A   | R
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a>Technical Standards    | I        | A   | C   | C
+</span></code></pre></div></p>
+<p><strong>Governance Meetings</strong>:
+- Steering Committee: Quarterly
+- ARB: Monthly (or as needed per project)
+- PMO: Weekly
+- Project Reviews: Monthly (or per project cadence)</p>
+<p><strong>Output</strong>: Governance-Framework.md + Meeting-Schedule.md + Decision-Authority-Matrix.md</p>
+<h3 id="step-10-stakeholder-approval-and-communication">Step 10: Stakeholder Approval and Communication<a class="headerlink" href="#step-10-stakeholder-approval-and-communication" title="Permanent link">&para;</a></h3>
+<p><strong>Duration</strong>: 3-5 days</p>
+<p><strong>Activities</strong>:
+1. Create roadmap presentation
+2. Develop communication plan
+3. Prepare executive summary
+4. Present to steering committee
+5. Present to ARB
+6. Conduct stakeholder briefings
+7. Address feedback and questions
+8. Obtain formal approval
+9. Communicate approved roadmap
+10. Initiate first work packages</p>
+<p><strong>Roadmap Presentation Contents</strong>:</p>
+<ol>
+<li><strong>Executive Summary</strong> (5 slides):</li>
+<li>Current state challenges</li>
+<li>Target state vision</li>
+<li>Transformation approach (3-5 key initiatives)</li>
+<li>Investment required ($X over Y years)</li>
+<li>
+<p>Expected benefits and timeline</p>
+</li>
+<li>
+<p><strong>Business Case</strong> (5 slides):</p>
+</li>
+<li>Strategic alignment</li>
+<li>Business value and ROI</li>
+<li>Risk of not transforming</li>
+<li>
+<p>Success metrics</p>
+</li>
+<li>
+<p><strong>Roadmap Overview</strong> (3 slides):</p>
+</li>
+<li>Timeline with plateaus</li>
+<li>Key work packages</li>
+<li>
+<p>Major milestones</p>
+</li>
+<li>
+<p><strong>Investment and Resources</strong> (2 slides):</p>
+</li>
+<li>Budget by year/quarter</li>
+<li>Resource requirements</li>
+<li>
+<p>Funding approach</p>
+</li>
+<li>
+<p><strong>Governance and Risk</strong> (2 slides):</p>
+</li>
+<li>Governance structure</li>
+<li>Key risks and mitigations</li>
+<li>
+<p>Success factors</p>
+</li>
+<li>
+<p><strong>Next Steps</strong> (1 slide):</p>
+</li>
+<li>Immediate actions</li>
+<li>Decision needed</li>
+<li>Timeline to start</li>
+</ol>
+<p><strong>Communication Plan</strong>:</p>
+<p><strong>Stakeholder Groups</strong>:
+- <strong>Executives</strong>: Business case, ROI, timeline
+- <strong>Business Leaders</strong>: Impact on operations, change management
+- <strong>IT Teams</strong>: Technical approach, responsibilities
+- <strong>Employees</strong>: What's changing, when, support available</p>
+<p><strong>Communication Channels</strong>:
+- Executive presentations
+- Town hall meetings
+- Email updates
+- Intranet/portal
+- Team meetings
+- Workshops</p>
+<p><strong>Communication Frequency</strong>:
+- <strong>Pre-Approval</strong>: Frequent (building support)
+- <strong>Post-Approval</strong>: Quarterly (major updates)
+- <strong>During Execution</strong>: Monthly (progress updates)
+- <strong>Ad-Hoc</strong>: As needed (major changes, issues)</p>
+<p><strong>Approval Process</strong>:
+1. Steering Committee review → Approve/Request Changes
+2. Address feedback → Revise roadmap
+3. ARB review → Technical approval
+4. Finance review → Budget approval
+5. Formal sign-off → Document approval
+6. Communicate to organization → Launch</p>
+<p><strong>Handoff to BMAD</strong>:</p>
+<p><strong>CRITICAL: Work Package → PRD Handoff</strong></p>
+<p>Once roadmap is approved, work packages are handed to BMAD PM Agent:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>Architecture Roadmap Approved
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>  ↓
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>WP-01: Customer Data Platform
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>  ↓ (Hand off to PM Agent)
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a>@pm create PRD for WP-01
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a>  ↓ (PM Agent creates)
+</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a>PRD-01: Customer MDM System
+</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a>  ↓ (Standard BMAD workflow)
+</span><span id="__span-12-9"><a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a>@architect design solution
+</span><span id="__span-12-10"><a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a>@analyst create stories
+</span><span id="__span-12-11"><a id="__codelineno-12-11" name="__codelineno-12-11" href="#__codelineno-12-11"></a>@sm plan sprints
+</span><span id="__span-12-12"><a id="__codelineno-12-12" name="__codelineno-12-12" href="#__codelineno-12-12"></a>@developer implement
+</span><span id="__span-12-13"><a id="__codelineno-12-13" name="__codelineno-12-13" href="#__codelineno-12-13"></a>@qa test
+</span><span id="__span-12-14"><a id="__codelineno-12-14" name="__codelineno-12-14" href="#__codelineno-12-14"></a>  ↓ (Deployment)
+</span><span id="__span-12-15"><a id="__codelineno-12-15" name="__codelineno-12-15" href="#__codelineno-12-15"></a>Production Release → Capability Improved → WP-01 Complete
+</span></code></pre></div>
+<p><strong>PM Agent Context Auto-Loaded</strong>:
+When user mentions WP-XX, PM Agent automatically loads:
+- Work package definition (WP-XX.md)
+- Related capability map entries
+- Architecture roadmap context
+- Related architecture principles
+- Relevant ADRs
+- RAID log entries for this WP</p>
+<p><strong>Output</strong>: Roadmap-Presentation.pptx + Communication-Plan.md + Approval-Record.md</p>
+<h2 id="outputs">Outputs<a class="headerlink" href="#outputs" title="Permanent link">&para;</a></h2>
+<h3 id="primary-deliverables">Primary Deliverables<a class="headerlink" href="#primary-deliverables" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Transition-Architecture-Definitions.md</strong>: Intermediate architecture states</li>
+<li><strong>Work-Package-Definitions/</strong>: Directory with WP-XX.md for each work package</li>
+<li><strong>Work-Package-Sequence.md</strong>: Sequencing and dependencies</li>
+<li><strong>Project-Pipeline.md</strong>: Implementation projects derived from work packages</li>
+<li><strong>Migration-Timeline.drawio</strong>: Gantt chart or roadmap visualization</li>
+<li><strong>Resource-Plan.md</strong>: Resource requirements by period</li>
+<li><strong>Budget-Plan.md</strong>: Cost estimates by work package and period</li>
+<li><strong>RAID-Log.md</strong>: Risks, Assumptions, Issues, Dependencies</li>
+<li><strong>Success-Metrics.md</strong>: KPIs and measurement approach</li>
+<li><strong>Governance-Framework.md</strong>: Governance structure and processes</li>
+<li><strong>Architecture-Roadmap.md</strong>: Comprehensive roadmap document</li>
+<li><strong>Roadmap-Presentation.pptx</strong>: Executive presentation</li>
+</ol>
+<h3 id="supporting-artifacts">Supporting Artifacts<a class="headerlink" href="#supporting-artifacts" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Transition architecture models (ArchiMate)</li>
+<li>Dependency diagrams</li>
+<li>Resource loading charts</li>
+<li>Financial summaries</li>
+<li>Communication materials</li>
+<li>Approval documentation</li>
+</ul>
+<h2 id="duration">Duration<a class="headerlink" href="#duration" title="Permanent link">&para;</a></h2>
+<p><strong>Total</strong>: 5-7 weeks</p>
+<h2 id="success-criteria">Success Criteria<a class="headerlink" href="#success-criteria" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Transition architectures defined</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> All gaps grouped into work packages</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Work packages sequenced with dependencies</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Implementation projects defined</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Migration timeline created</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Resources and costs estimated</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> RAID log complete</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Success metrics defined</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Governance framework established</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Stakeholder approval obtained</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> First work packages ready to hand off to BMAD</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> Communication plan executed</li>
+</ul>
+<h2 id="next-steps">Next Steps<a class="headerlink" href="#next-steps" title="Permanent link">&para;</a></h2>
+<p>After roadmap approval:
+1. <strong>Hand off Wave 1 work packages to BMAD PM Agent</strong>
+2. Initiate first projects (detailed planning)
+3. Begin vendor selection processes (if needed)
+4. Start architecture runway preparation
+5. Initiate change management activities
+6. Establish governance cadence
+7. Begin monitoring and reporting</p>
+<p><strong>BMAD Handoff Process</strong>:
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="c1"># User initiates handoff to PM Agent</span>
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>@pm<span class="w"> </span>create<span class="w"> </span>PRD<span class="w"> </span><span class="k">for</span><span class="w"> </span>WP-01
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="c1"># PM Agent automatically:</span>
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="c1"># 1. Loads WP-01.md (work package definition)</span>
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="c1"># 2. Loads Architecture-Roadmap.md (context)</span>
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="c1"># 3. Loads Capability-Map.md (capability details)</span>
+</span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a><span class="c1"># 4. Loads Architecture-Principles.md (constraints)</span>
+</span><span id="__span-13-9"><a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a><span class="c1"># 5. Loads related ADRs (technical decisions)</span>
+</span><span id="__span-13-10"><a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a><span class="c1"># 6. Creates PRD-01.md with EA context embedded</span>
+</span><span id="__span-13-11"><a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a>
+</span><span id="__span-13-12"><a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a><span class="c1"># Standard BMAD workflow continues:</span>
+</span><span id="__span-13-13"><a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a>@architect<span class="w"> </span>design<span class="w"> </span>solution<span class="w">  </span><span class="c1"># Auto-loads technical standards</span>
+</span><span id="__span-13-14"><a id="__codelineno-13-14" name="__codelineno-13-14" href="#__codelineno-13-14"></a>@analyst<span class="w"> </span>create<span class="w"> </span>stories<span class="w">      </span><span class="c1"># Auto-loads business architecture</span>
+</span><span id="__span-13-15"><a id="__codelineno-13-15" name="__codelineno-13-15" href="#__codelineno-13-15"></a>@sm<span class="w"> </span>plan<span class="w"> </span>sprint<span class="w">              </span><span class="c1"># Continues with implementation</span>
+</span></code></pre></div></p>
+<h2 id="tips-for-success">Tips for Success<a class="headerlink" href="#tips-for-success" title="Permanent link">&para;</a></h2>
+<h3 id="transition-architectures">Transition Architectures<a class="headerlink" href="#transition-architectures" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Don't over-design transition states</li>
+<li>Focus on business value at each plateau</li>
+<li>Ensure each plateau is stable and deliverable</li>
+<li>Keep number of plateaus manageable (3-4 typical)</li>
+</ul>
+<h3 id="work-package-definition">Work Package Definition<a class="headerlink" href="#work-package-definition" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Make packages business-focused (not just technical)</li>
+<li>Size appropriately (3-9 months typical)</li>
+<li>Ensure clear business value per package</li>
+<li>Define success criteria measurably</li>
+<li>Link to business drivers and capabilities</li>
+</ul>
+<h3 id="sequencing">Sequencing<a class="headerlink" href="#sequencing" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Balance quick wins with strategic initiatives</li>
+<li>Consider dependencies carefully</li>
+<li>Don't overload organization (change capacity)</li>
+<li>Build in buffer time (things take longer)</li>
+<li>Validate sequence with resource constraints</li>
+</ul>
+<h3 id="cost-estimation">Cost Estimation<a class="headerlink" href="#cost-estimation" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Use ROM early (±50% acceptable)</li>
+<li>Benchmark against similar projects</li>
+<li>Include contingency reserves</li>
+<li>Consider total cost of ownership</li>
+<li>Factor in organizational change costs</li>
+</ul>
+<h3 id="governance">Governance<a class="headerlink" href="#governance" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Keep governance lightweight initially</li>
+<li>Focus on value-add (not bureaucracy)</li>
+<li>Establish clear decision-making authority</li>
+<li>Regular cadence but not excessive meetings</li>
+<li>Escalate issues early</li>
+</ul>
+<h2 id="common-challenges">Common Challenges<a class="headerlink" href="#common-challenges" title="Permanent link">&para;</a></h2>
+<h3 id="challenge-too-many-work-packages">Challenge: Too Many Work Packages<a class="headerlink" href="#challenge-too-many-work-packages" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Consolidate related packages
+- Defer lower-priority packages
+- Use program structure (one program, multiple sub-projects)
+- Phase over longer timeline</p>
+<h3 id="challenge-everything-must-be-done-immediately">Challenge: Everything Must Be Done Immediately<a class="headerlink" href="#challenge-everything-must-be-done-immediately" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Show resource and budget constraints clearly
+- Use prioritization framework (business value)
+- Demonstrate risks of doing too much
+- Phase into multiple waves
+- Get executive alignment on trade-offs</p>
+<h3 id="challenge-unclear-dependencies">Challenge: Unclear Dependencies<a class="headerlink" href="#challenge-unclear-dependencies" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Facilitate dependency mapping workshops
+- Use visual dependency diagrams
+- Document assumptions where unclear
+- Plan to refine during execution
+- Build in buffers for dependency uncertainties</p>
+<h3 id="challenge-unrealistic-timeline">Challenge: Unrealistic Timeline<a class="headerlink" href="#challenge-unrealistic-timeline" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Use benchmarks from similar organizations
+- Factor in organizational change capacity
+- Include buffer time (20-30%)
+- Show trade-offs (timeline vs. scope vs. cost)
+- Be transparent about risks</p>
+<h3 id="challenge-lack-of-funding">Challenge: Lack of Funding<a class="headerlink" href="#challenge-lack-of-funding" title="Permanent link">&para;</a></h3>
+<p><strong>Solution</strong>:
+- Show ROI and business case clearly
+- Prioritize ruthlessly (must-haves only)
+- Phase over multiple budget cycles
+- Consider alternative funding (CapEx vs. OpEx)
+- Explore vendor financing options</p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h2>
+<ul>
+<li>TOGAF 10: Phase E - Opportunities and Solutions</li>
+<li>TOGAF 10: Phase F - Migration Planning</li>
+<li>ArchiMate 3.2: Implementation &amp; Migration Layer</li>
+<li>Program Management Body of Knowledge (PMBoK)</li>
+<li>SAFe Program Increment Planning</li>
+</ul>
+<h2 id="template-files">Template Files<a class="headerlink" href="#template-files" title="Permanent link">&para;</a></h2>
+<p>Located in <code>_bmad/modules/bmea/templates/ea-templates/</code>:
+- Architecture-Roadmap-template.md
+- RAID-Log-template.md
+- Requirements-EA-template.md (for work package requirements)</p>
+<h2 id="archimate-templates">ArchiMate Templates<a class="headerlink" href="#archimate-templates" title="Permanent link">&para;</a></h2>
+<p>Located in <code>_bmad/modules/bmea/templates/archimate/</code>:
+- archimate-customer-template-v2.drawio (Implementation &amp; Migration layer)
+- Use Plateau, Work Package, Deliverable, Implementation Event elements</p>
+<h2 id="integration-with-bmad">Integration with BMAD<a class="headerlink" href="#integration-with-bmad" title="Permanent link">&para;</a></h2>
+<p><strong>CRITICAL INTEGRATION POINT</strong>: EA Roadmap → BMAD Implementation</p>
+<p>The EA roadmap workflow is the bridge from strategic EA planning to tactical BMAD implementation:</p>
+<p><strong>Work Package Definition (WP-XX.md) Structure</strong>:
+<div class="language-markdown highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="gh"># WP-01: Customer Data Platform</span>
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="gu">## Business Objective</span>
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>Implement customer master data management to create single source of truth for customer data.
+</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>
+</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a><span class="gu">## Gaps Addressed</span>
+</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="k">-</span><span class="w"> </span>GAP-15: Customer data silos (data in 5 systems)
+</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a><span class="k">-</span><span class="w"> </span>GAP-23: Customer data quality (40% duplicate records)
+</span><span id="__span-14-9"><a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a><span class="k">-</span><span class="w"> </span>GAP-31: No customer golden record
+</span><span id="__span-14-10"><a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a>
+</span><span id="__span-14-11"><a id="__codelineno-14-11" name="__codelineno-14-11" href="#__codelineno-14-11"></a><span class="gu">## Capabilities Improved</span>
+</span><span id="__span-14-12"><a id="__codelineno-14-12" name="__codelineno-14-12" href="#__codelineno-14-12"></a><span class="k">-</span><span class="w"> </span>Capability 2.1.1 (Customer Data Capture): L2 → L4
+</span><span id="__span-14-13"><a id="__codelineno-14-13" name="__codelineno-14-13" href="#__codelineno-14-13"></a><span class="k">-</span><span class="w"> </span>Capability 2.1.2 (Customer Profile Management): L1 → L3
+</span><span id="__span-14-14"><a id="__codelineno-14-14" name="__codelineno-14-14" href="#__codelineno-14-14"></a>
+</span><span id="__span-14-15"><a id="__codelineno-14-15" name="__codelineno-14-15" href="#__codelineno-14-15"></a><span class="gu">## Success Criteria</span>
+</span><span id="__span-14-16"><a id="__codelineno-14-16" name="__codelineno-14-16" href="#__codelineno-14-16"></a><span class="k">- [X]</span> Single customer database (all sources consolidated)
+</span><span id="__span-14-17"><a id="__codelineno-14-17" name="__codelineno-14-17" href="#__codelineno-14-17"></a><span class="k">- [X]</span> &lt; 2% duplicate customer records
+</span><span id="__span-14-18"><a id="__codelineno-14-18" name="__codelineno-14-18" href="#__codelineno-14-18"></a><span class="k">- [X]</span> 360° customer view available to all systems
+</span><span id="__span-14-19"><a id="__codelineno-14-19" name="__codelineno-14-19" href="#__codelineno-14-19"></a>
+</span><span id="__span-14-20"><a id="__codelineno-14-20" name="__codelineno-14-20" href="#__codelineno-14-20"></a><span class="gu">## BMAD Handoff</span>
+</span><span id="__span-14-21"><a id="__codelineno-14-21" name="__codelineno-14-21" href="#__codelineno-14-21"></a><span class="gs">**PM Agent Context**</span>: This work package becomes PRD-01
+</span><span id="__span-14-22"><a id="__codelineno-14-22" name="__codelineno-14-22" href="#__codelineno-14-22"></a><span class="gs">**Business Context**</span>: See Business-Architecture.md Section 2.1
+</span><span id="__span-14-23"><a id="__codelineno-14-23" name="__codelineno-14-23" href="#__codelineno-14-23"></a><span class="gs">**Technical Constraints**</span>: See Architecture-Principles.md + ADR-042 (Data Governance)
+</span><span id="__span-14-24"><a id="__codelineno-14-24" name="__codelineno-14-24" href="#__codelineno-14-24"></a><span class="gs">**Requirements**</span>: See Requirements-WP01.md
+</span></code></pre></div></p>
+<p><strong>Document Discovery Auto-Loading</strong>:
+When PM creates PRD from work package:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>User: @pm create PRD for WP-01
+</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a>PM Agent Context Auto-Loaded:
+</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a>1. WP-01.md (work package definition)
+</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a>2. Architecture-Roadmap.md (roadmap context)
+</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a>3. Capability-Map.md (capabilities 2.1.1, 2.1.2)
+</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a>4. Business-Architecture.md (Section 2.1)
+</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a>5. Architecture-Principles.md (data governance)
+</span><span id="__span-15-9"><a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a>6. ADR-042.md (data governance decisions)
+</span><span id="__span-15-10"><a id="__codelineno-15-10" name="__codelineno-15-10" href="#__codelineno-15-10"></a>7. Requirements-WP01.md (FR, NFR, UC)
+</span><span id="__span-15-11"><a id="__codelineno-15-11" name="__codelineno-15-11" href="#__codelineno-15-11"></a>8. RAID-Log.md (risks related to WP-01)
+</span><span id="__span-15-12"><a id="__codelineno-15-12" name="__codelineno-15-12" href="#__codelineno-15-12"></a>
+</span><span id="__span-15-13"><a id="__codelineno-15-13" name="__codelineno-15-13" href="#__codelineno-15-13"></a>PM Agent Creates:
+</span><span id="__span-15-14"><a id="__codelineno-15-14" name="__codelineno-15-14" href="#__codelineno-15-14"></a>PRD-01: Customer MDM Platform
+</span><span id="__span-15-15"><a id="__codelineno-15-15" name="__codelineno-15-15" href="#__codelineno-15-15"></a>- References: WP-01, Capability 2.1.1, 2.1.2
+</span><span id="__span-15-16"><a id="__codelineno-15-16" name="__codelineno-15-16" href="#__codelineno-15-16"></a>- Constrained by: Architecture-Principles, ADR-042
+</span><span id="__span-15-17"><a id="__codelineno-15-17" name="__codelineno-15-17" href="#__codelineno-15-17"></a>- Success Criteria: From WP-01
+</span><span id="__span-15-18"><a id="__codelineno-15-18" name="__codelineno-15-18" href="#__codelineno-15-18"></a>- Requirements: From Requirements-WP01.md
+</span></code></pre></div></p>
+<p><strong>Traceability Chain</strong>:
+<div class="language-text highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>Business Goal → Capability Gap → Work Package → PRD → Epic → Story → Code → Gap Closed
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>     ↓              ↓               ↓            ↓      ↓      ↓      ↓         ↓
+</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a> Improve CX    CDP L1→L4         WP-01       PRD-01  EP-5   US-42  commit  Capability L4
+</span></code></pre></div></p>
+<p><strong>Progress Tracking</strong>:
+- Work Package Status: Not Started / In Progress / Complete
+- PRD Status: Links to work package
+- Sprint Progress: Visible in BMAD dashboards
+- Capability Maturity: Tracked and updated
+- Business Value: Measured against KPIs</p>
+<p><strong>Continuous Governance</strong>:
+- ARB reviews architecture compliance during BMAD implementation
+- PM references work package for business case and priorities
+- Architect enforces principles and ADRs during design
+- SM monitors work package success criteria during sprints
+- Steering committee reviews progress against roadmap quarterly</p>
+<hr />
+<p><strong>Workflow Type</strong>: Planning<br />
+<strong>Frequency</strong>: Every 2-3 years, or with major strategic change<br />
+<strong>Complexity</strong>: Very High<br />
+<strong>Stakeholder Involvement</strong>: Very High<br />
+<strong>TOGAF Phases</strong>: E - Opportunities and Solutions, F - Migration Planning</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+    
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Created">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:46:39 UTC"><span class="timeago" datetime="2026-01-25T18:46:39+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:46:39 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/your-github-username/template-archi_bmad" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener" title="linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../../../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../../../../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../../../../../../js/timeago.min.js"></script>
+      
+        <script src="../../../../../../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../../../../../../javascripts/extra.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

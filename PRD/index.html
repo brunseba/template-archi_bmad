@@ -1,0 +1,3151 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Enterprise Architecture Template using BMAD Method with TOGAF and ArchiMate">
+      
+      
+        <meta name="author" content="Enterprise Architecture Team">
+      
+      
+        <link rel="canonical" href="https://your-github-username.github.io/template-archi_bmad/PRD/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+    
+    
+      
+        <title>Product Requirements Document (PRD) - BMAD Enterprise Architecture Template</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/timeago.css">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#product-requirements-document-prd" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="BMAD Enterprise Architecture Template" class="md-header__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            BMAD Enterprise Architecture Template
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Product Requirements Document (PRD)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../getting-started/overview/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../bmea/introduction/" class="md-tabs__link">
+          
+  
+  
+  BMEA Module
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../architecture/vision/" class="md-tabs__link">
+          
+  
+  
+  Architecture
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../integration/bmad-integration/" class="md-tabs__link">
+          
+  
+  
+  Integration
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../reference/togaf/" class="md-tabs__link">
+          
+  
+  
+  Reference
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../about/changelog/" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="BMAD Enterprise Architecture Template" class="md-nav__button md-logo" aria-label="BMAD Enterprise Architecture Template" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    BMAD Enterprise Architecture Template
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/your-github-username/template-archi_bmad" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    template-archi_bmad
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/overview/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMEA Module
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    BMEA Module
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bmea/introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bmea/howto-use-bmea/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How to Use BMEA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bmea/agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bmea/workflows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bmea/templates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Templates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Architecture
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/vision/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Vision
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/capabilities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Capability Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/target/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Target Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Integration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Integration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/bmad-integration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BMAD Integration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/document-discovery/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Document Discovery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../integration/work-packages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Work Packages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/togaf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TOGAF ADM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/archimate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ArchiMate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about/changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about/contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contributing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about/license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#bmad-enterprise-architecture-template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BMAD Enterprise Architecture Template
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#executive-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Executive Summary
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Executive Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vision-statement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vision Statement
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#success-metrics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Success Metrics
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Product Overview
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Overview">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#product-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Product Name
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#product-type" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Product Type
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#target-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Target Users
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#business-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Business Requirements
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Business Requirements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#br-001-strategic-alignment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BR-001: Strategic Alignment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#br-002-methodology-compliance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BR-002: Methodology Compliance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#br-003-visual-communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BR-003: Visual Communication
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#br-004-ea-to-delivery-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BR-004: EA-to-Delivery Integration
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#br-005-reusability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BR-005: Reusability
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#br-006-open-source-accessibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BR-006: Open Source Accessibility
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#functional-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Functional Requirements
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Functional Requirements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fr-001-archimate-template-suite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FR-001: ArchiMate Template Suite
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fr-002-togaf-template-suite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FR-002: TOGAF Template Suite
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fr-003-bmea-module-ea-agents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FR-003: BMEA Module - EA Agents
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fr-004-bmea-module-ea-workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FR-004: BMEA Module - EA Workflows
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fr-005-bmea-module-ea-templates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FR-005: BMEA Module - EA Templates
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fr-006-bmea-module-integration-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FR-006: BMEA Module - Integration Framework
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fr-007-comprehensive-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FR-007: Comprehensive Documentation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fr-008-mkdocs-documentation-site" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FR-008: MkDocs Documentation Site
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fr-009-template-generation-scripts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FR-009: Template Generation Scripts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fr-010-version-control-git-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FR-010: Version Control &amp; Git Integration
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#non-functional-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Non-Functional Requirements
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Non-Functional Requirements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#nfr-001-usability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NFR-001: Usability
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nfr-002-maintainability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NFR-002: Maintainability
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nfr-003-compatibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NFR-003: Compatibility
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nfr-004-performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NFR-004: Performance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nfr-005-accessibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NFR-005: Accessibility
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nfr-006-scalability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NFR-006: Scalability
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nfr-007-security-privacy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NFR-007: Security &amp; Privacy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nfr-008-extensibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NFR-008: Extensibility
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#technical-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technical Requirements
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Technical Requirements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tr-001-technology-stack" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TR-001: Technology Stack
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tr-002-file-formats" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TR-002: File Formats
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tr-003-development-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TR-003: Development Tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tr-004-deployment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TR-004: Deployment
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#user-workflows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User Workflows
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="User Workflows">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#uw-001-enterprise-architect-complete-ea-journey" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UW-001: Enterprise Architect - Complete EA Journey
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uw-002-business-architect-capability-assessment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UW-002: Business Architect - Capability Assessment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uw-003-solution-architect-create-architecture-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UW-003: Solution Architect - Create Architecture Models
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uw-004-consultant-client-presentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UW-004: Consultant - Client Presentation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#uw-005-product-manager-prd-from-work-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UW-005: Product Manager - PRD from Work Package
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dependencies
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Dependencies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#internal-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Internal Dependencies
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#external-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        External Dependencies
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bmad-method-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BMAD Method Integration
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#risks-mitigations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risks &amp; Mitigations
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Risks &amp; Mitigations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#risk-1-togaf-compliance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk 1: TOGAF Compliance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risk-2-archimate-version-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk 2: ArchiMate Version Changes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risk-3-user-adoption-barriers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk 3: User Adoption Barriers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risk-4-maintenance-burden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk 4: Maintenance Burden
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#risk-5-tool-compatibility-issues" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Risk 5: Tool Compatibility Issues
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#success-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Success Criteria
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Success Criteria">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#launch-criteria-v20-completed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Launch Criteria (v2.0 - Completed)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adoption-criteria-3-months" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adoption Criteria (3 months)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#maturity-criteria-6-months" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Maturity Criteria (6 months)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#enterprise-adoption-criteria-12-months" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enterprise Adoption Criteria (12 months)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#roadmap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Roadmap
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Roadmap">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#phase-1-foundation-completed-january-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 1: Foundation (Completed - January 2026)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-2-launch-community-building-q1-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 2: Launch &amp; Community Building (Q1 2026)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-3-adoption-feedback-q2-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 3: Adoption &amp; Feedback (Q2 2026)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-4-enhancement-q3-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 4: Enhancement (Q3 2026)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#phase-5-enterprise-scale-q4-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phase 5: Enterprise Scale (Q4 2026)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appendices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Appendices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#appendix-a-glossary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendix A: Glossary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#appendix-b-references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendix B: References
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#appendix-c-metrics-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendix C: Metrics Dashboard
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="product-requirements-document-prd">Product Requirements Document (PRD)<a class="headerlink" href="#product-requirements-document-prd" title="Permanent link">&para;</a></h1>
+<h2 id="bmad-enterprise-architecture-template">BMAD Enterprise Architecture Template<a class="headerlink" href="#bmad-enterprise-architecture-template" title="Permanent link">&para;</a></h2>
+<hr />
+<p><strong>Document Type</strong>: Product Requirements Document<br />
+<strong>Project</strong>: template-archi_bmad<br />
+<strong>Version</strong>: 2.0<br />
+<strong>Date</strong>: January 25, 2026<br />
+<strong>Status</strong>: Production<br />
+<strong>Owner</strong>: Enterprise Architecture Team<br />
+<strong>Stakeholders</strong>: Enterprise Architects, Business Architects, Solution Architects, IT Leadership</p>
+<hr />
+<h2 id="executive-summary">Executive Summary<a class="headerlink" href="#executive-summary" title="Permanent link">&para;</a></h2>
+<p>The <strong>BMAD Enterprise Architecture Template</strong> is a comprehensive toolkit for enterprise architecture practice that integrates ArchiMate visual modeling, TOGAF ADM methodology, and the BMAD Method for agile implementation. The product enables organizations to perform strategic enterprise architecture planning and seamlessly transition to agile delivery, maintaining full traceability from business goals to deployed code.</p>
+<h3 id="vision-statement">Vision Statement<a class="headerlink" href="#vision-statement" title="Permanent link">&para;</a></h3>
+<p>To provide the industry's most comprehensive, open-source enterprise architecture framework that bridges the gap between strategic planning (EA) and agile execution (BMAD), enabling organizations to transform faster with better alignment and traceability.</p>
+<h3 id="success-metrics">Success Metrics<a class="headerlink" href="#success-metrics" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Adoption</strong>: 1,000+ downloads in first 6 months</li>
+<li><strong>Usage</strong>: 50+ organizations actively using BMEA module</li>
+<li><strong>Community</strong>: 100+ GitHub stars, 20+ contributors</li>
+<li><strong>Documentation</strong>: 95%+ documentation coverage rated "excellent" by users</li>
+<li><strong>Integration</strong>: Seamless EA → BMAD handoff in &lt; 30 minutes per work package</li>
+<li><strong>Time-to-Value</strong>: Enterprise architects productive within 2 hours of setup</li>
+</ul>
+<hr />
+<h2 id="product-overview">Product Overview<a class="headerlink" href="#product-overview" title="Permanent link">&para;</a></h2>
+<h3 id="product-name">Product Name<a class="headerlink" href="#product-name" title="Permanent link">&para;</a></h3>
+<p><strong>BMAD Enterprise Architecture Template</strong> (template-archi_bmad)</p>
+<h3 id="product-type">Product Type<a class="headerlink" href="#product-type" title="Permanent link">&para;</a></h3>
+<p>Open-source enterprise architecture toolkit and methodology framework</p>
+<h3 id="target-users">Target Users<a class="headerlink" href="#target-users" title="Permanent link">&para;</a></h3>
+<p><strong>Primary Users</strong>:
+1. <strong>Enterprise Architects</strong> - Strategic architecture planning and governance
+2. <strong>Business Architects</strong> - Capability modeling and value stream design
+3. <strong>Solution Architects</strong> - Technical architecture and implementation planning
+4. <strong>IT Leadership</strong> - Portfolio management and transformation roadmapping</p>
+<p><strong>Secondary Users</strong>:
+1. <strong>Product Managers</strong> - Understanding EA context for product delivery
+2. <strong>Project Managers</strong> - Consuming work packages from EA roadmaps
+3. <strong>Developers</strong> - Understanding architecture constraints and principles
+4. <strong>Consultants</strong> - Delivering EA engagements for clients</p>
+<h3 id="key-features">Key Features<a class="headerlink" href="#key-features" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>ArchiMate Templates</strong> (5 formats)</li>
+<li><strong>TOGAF Templates</strong> (5 formats)</li>
+<li><strong>BMEA Module</strong> (11,884+ lines)</li>
+<li><strong>Documentation</strong> (50+ pages)</li>
+<li><strong>MkDocs Site</strong> (searchable, PDF export)</li>
+<li><strong>Template Generation Scripts</strong> (Python)</li>
+</ol>
+<hr />
+<h2 id="business-requirements">Business Requirements<a class="headerlink" href="#business-requirements" title="Permanent link">&para;</a></h2>
+<h3 id="br-001-strategic-alignment">BR-001: Strategic Alignment<a class="headerlink" href="#br-001-strategic-alignment" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0 (Critical)<br />
+<strong>Description</strong>: Enable organizations to align IT investments with business strategy through capability-driven architecture<br />
+<strong>Success Criteria</strong>: 
+- Capability map links to business goals
+- Work packages trace to capability gaps
+- Full traceability from strategy to implementation</p>
+<h3 id="br-002-methodology-compliance">BR-002: Methodology Compliance<a class="headerlink" href="#br-002-methodology-compliance" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0 (Critical)<br />
+<strong>Description</strong>: Provide TOGAF 10 ADM compliant framework and templates<br />
+<strong>Success Criteria</strong>:
+- All 9 TOGAF phases covered
+- Templates match TOGAF deliverables
+- Compliance verifiable by TOGAF auditors</p>
+<h3 id="br-003-visual-communication">BR-003: Visual Communication<a class="headerlink" href="#br-003-visual-communication" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0 (Critical)<br />
+<strong>Description</strong>: Enable creation of clear, standards-based architecture models<br />
+<strong>Success Criteria</strong>:
+- ArchiMate 3.2 compliant notation
+- Multi-layer DrawIO templates functional
+- Stakeholder-specific views exportable</p>
+<h3 id="br-004-ea-to-delivery-integration">BR-004: EA-to-Delivery Integration<a class="headerlink" href="#br-004-ea-to-delivery-integration" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0 (Critical)<br />
+<strong>Description</strong>: Seamless handoff from EA planning to agile implementation<br />
+<strong>Success Criteria</strong>:
+- WP-XX → PRD-XX conversion &lt; 30 minutes
+- EA context auto-loaded in BMAD agents
+- Zero manual context transfer required</p>
+<h3 id="br-005-reusability">BR-005: Reusability<a class="headerlink" href="#br-005-reusability" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P1 (High)<br />
+<strong>Description</strong>: Templates customizable for different industries and organization sizes<br />
+<strong>Success Criteria</strong>:
+- Templates work for orgs 100-10,000+ employees
+- Industry-agnostic base templates
+- Customization documented</p>
+<h3 id="br-006-open-source-accessibility">BR-006: Open Source Accessibility<a class="headerlink" href="#br-006-open-source-accessibility" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P1 (High)<br />
+<strong>Description</strong>: Free, open-source availability with comprehensive documentation<br />
+<strong>Success Criteria</strong>:
+- MIT/Apache license
+- GitHub repository public
+- Documentation complete and searchable</p>
+<hr />
+<h2 id="functional-requirements">Functional Requirements<a class="headerlink" href="#functional-requirements" title="Permanent link">&para;</a></h2>
+<h3 id="fr-001-archimate-template-suite">FR-001: ArchiMate Template Suite<a class="headerlink" href="#fr-001-archimate-template-suite" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0<br />
+<strong>Description</strong>: Provide comprehensive ArchiMate templates in multiple formats</p>
+<p><strong>Acceptance Criteria</strong>:
+- ✅ DrawIO template v1 (basic, 5 tabs)
+- ✅ DrawIO template v2 (enhanced, 13 layers)
+- ✅ Excel workbook (7 sheets, all layers)
+- ✅ PowerPoint presentation (9 slides)
+- ✅ Marp markdown presentation (30+ slides)
+- ✅ All templates ArchiMate 3.2 compliant
+- ✅ Layer structure documented
+- ✅ Example content included</p>
+<p><strong>User Stories</strong>:
+- As an <strong>Enterprise Architect</strong>, I want <strong>DrawIO templates with layers</strong> so that <strong>I can create filtered views for different stakeholders</strong>
+- As a <strong>Business Architect</strong>, I want <strong>Excel capability inventory</strong> so that <strong>I can perform maturity assessments</strong>
+- As a <strong>Consultant</strong>, I want <strong>PowerPoint templates</strong> so that <strong>I can present findings to executives</strong></p>
+<h3 id="fr-002-togaf-template-suite">FR-002: TOGAF Template Suite<a class="headerlink" href="#fr-002-togaf-template-suite" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0<br />
+<strong>Description</strong>: Provide comprehensive TOGAF ADM templates in multiple formats</p>
+<p><strong>Acceptance Criteria</strong>:
+- ✅ DrawIO template v1 (15 layers, 5 tabs)
+- ✅ DrawIO template v2 (34 layers, 5 tabs)
+- ✅ Excel workbook (9 sheets, all ADM phases)
+- ✅ PowerPoint presentation (10 slides)
+- ✅ Marp markdown presentation (35+ slides)
+- ✅ All TOGAF 10 phases covered
+- ✅ Capability maturity framework included
+- ✅ Migration roadmap templates included</p>
+<p><strong>User Stories</strong>:
+- As an <strong>Enterprise Architect</strong>, I want <strong>TOGAF ADM templates</strong> so that <strong>I can follow proven EA methodology</strong>
+- As a <strong>Solution Architect</strong>, I want <strong>migration roadmap templates</strong> so that <strong>I can plan multi-year transformations</strong>
+- As an <strong>IT Director</strong>, I want <strong>capability assessment templates</strong> so that <strong>I can measure EA maturity</strong></p>
+<h3 id="fr-003-bmea-module-ea-agents">FR-003: BMEA Module - EA Agents<a class="headerlink" href="#fr-003-bmea-module-ea-agents" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0<br />
+<strong>Description</strong>: Provide 3 specialized EA agents with expertise</p>
+<p><strong>Acceptance Criteria</strong>:
+- ✅ Enterprise Architect agent (TOGAF ADM &amp; ArchiMate)
+- ✅ Business Architect agent (Capabilities &amp; Value Streams)
+- ✅ Stakeholder Manager agent (Engagement &amp; Communication)
+- ✅ Each agent &gt; 300 lines
+- ✅ Agent context auto-loading configured
+- ✅ Agent expertise documented</p>
+<p><strong>User Stories</strong>:
+- As an <strong>Enterprise Architect</strong>, I want <strong>TOGAF-expert agent</strong> so that <strong>I get guided through ADM phases</strong>
+- As a <strong>Business Architect</strong>, I want <strong>capability modeling agent</strong> so that <strong>I can assess maturity systematically</strong>
+- As a <strong>Program Manager</strong>, I want <strong>stakeholder management agent</strong> so that <strong>I can engage executives effectively</strong></p>
+<h3 id="fr-004-bmea-module-ea-workflows">FR-004: BMEA Module - EA Workflows<a class="headerlink" href="#fr-004-bmea-module-ea-workflows" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0<br />
+<strong>Description</strong>: Provide 7 core EA workflows covering TOGAF ADM</p>
+<p><strong>Acceptance Criteria</strong>:
+- ✅ ea-init workflow (EA program initialization)
+- ✅ ea-vision workflow (Architecture vision - Phase A)
+- ✅ capability-assessment workflow (Current state assessment)
+- ✅ business-architecture workflow (Phase B)
+- ✅ target-architecture workflow (Phases C-D)
+- ✅ gap-analysis workflow (Gap identification)
+- ✅ ea-roadmap workflow (Phase F - Migration planning)
+- ✅ Each workflow &gt; 400 lines
+- ✅ Step-by-step process documented
+- ✅ Outputs and success criteria defined</p>
+<p><strong>User Stories</strong>:
+- As an <strong>Enterprise Architect</strong>, I want <strong>sequential workflows</strong> so that <strong>I'm guided through the complete ADM cycle</strong>
+- As a <strong>Solution Architect</strong>, I want <strong>target architecture workflow</strong> so that <strong>I design consistent technical architecture</strong>
+- As an <strong>EA Lead</strong>, I want <strong>roadmap workflow</strong> so that <strong>I create actionable transformation plans</strong></p>
+<h3 id="fr-005-bmea-module-ea-templates">FR-005: BMEA Module - EA Templates<a class="headerlink" href="#fr-005-bmea-module-ea-templates" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0<br />
+<strong>Description</strong>: Provide 10 EA document templates</p>
+<p><strong>Acceptance Criteria</strong>:
+- ✅ EA-Vision-template.md
+- ✅ Architecture-Principles-template.md
+- ✅ Governance-Framework-template.md
+- ✅ Business-Architecture-template.md
+- ✅ Capability-Map-template.md
+- ✅ Architecture-Roadmap-template.md
+- ✅ Stakeholder-Register-template.md
+- ✅ RAID-Log-template.md
+- ✅ ADR-EA-template.md
+- ✅ Requirements-EA-template.md
+- ✅ Each template &gt; 300 lines
+- ✅ Metadata sections included
+- ✅ Example content provided</p>
+<p><strong>User Stories</strong>:
+- As an <strong>Enterprise Architect</strong>, I want <strong>standardized document templates</strong> so that <strong>my deliverables are consistent</strong>
+- As a <strong>Business Architect</strong>, I want <strong>capability map template</strong> so that <strong>I document capabilities uniformly</strong>
+- As an <strong>Governance Lead</strong>, I want <strong>ADR template</strong> so that <strong>architecture decisions are traceable</strong></p>
+<h3 id="fr-006-bmea-module-integration-framework">FR-006: BMEA Module - Integration Framework<a class="headerlink" href="#fr-006-bmea-module-integration-framework" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0<br />
+<strong>Description</strong>: Enable seamless EA → BMAD handoff</p>
+<p><strong>Acceptance Criteria</strong>:
+- ✅ Document discovery configuration (document-discovery.md)
+- ✅ Integration guide (integration-guide.md)
+- ✅ WP-XX work package format defined
+- ✅ PM Agent auto-loading EA context
+- ✅ Architect Agent auto-loading standards
+- ✅ Traceability chain documented</p>
+<p><strong>User Stories</strong>:
+- As an <strong>Enterprise Architect</strong>, I want <strong>work package handoff</strong> so that <strong>my roadmap drives implementation</strong>
+- As a <strong>Product Manager</strong>, I want <strong>auto-loaded EA context</strong> so that <strong>PRDs align with architecture</strong>
+- As a <strong>Developer</strong>, I want <strong>visible architecture constraints</strong> so that <strong>I build compliant solutions</strong></p>
+<h3 id="fr-007-comprehensive-documentation">FR-007: Comprehensive Documentation<a class="headerlink" href="#fr-007-comprehensive-documentation" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0<br />
+<strong>Description</strong>: Provide complete documentation for all components</p>
+<p><strong>Acceptance Criteria</strong>:
+- ✅ README.md (complete project overview)
+- ✅ CHANGELOG.md (version history)
+- ✅ docs/index.md (documentation hub)
+- ✅ DRAWIO-LAYERS-GUIDE.md (ArchiMate DrawIO)
+- ✅ OPENGROUP-TEMPLATES.md (TOGAF guide)
+- ✅ OPENGROUP-DRAWIO-LAYERS-GUIDE.md (TOGAF DrawIO)
+- ✅ HOWTO-USE-BMEA.md (1,459-line complete guide)
+- ✅ Each guide &gt; 5,000 words
+- ✅ Screenshots/diagrams included
+- ✅ Examples for all use cases</p>
+<p><strong>User Stories</strong>:
+- As a <strong>new user</strong>, I want <strong>quick start guide</strong> so that <strong>I'm productive in &lt; 2 hours</strong>
+- As an <strong>Enterprise Architect</strong>, I want <strong>complete how-to guide</strong> so that <strong>I understand all BMEA features</strong>
+- As a <strong>trainer</strong>, I want <strong>comprehensive documentation</strong> so that <strong>I can teach others</strong></p>
+<h3 id="fr-008-mkdocs-documentation-site">FR-008: MkDocs Documentation Site<a class="headerlink" href="#fr-008-mkdocs-documentation-site" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P1<br />
+<strong>Description</strong>: Generate searchable documentation website</p>
+<p><strong>Acceptance Criteria</strong>:
+- ✅ mkdocs.yml configuration complete
+- ✅ Material theme with dark mode
+- ✅ Git revision tracking enabled
+- ✅ PDF export support
+- ✅ Mermaid diagram support
+- ✅ Navigation structure aligned with use cases
+- ✅ Search functionality working
+- ✅ GitHub Pages deployment ready</p>
+<p><strong>User Stories</strong>:
+- As a <strong>user</strong>, I want <strong>searchable documentation</strong> so that <strong>I find answers quickly</strong>
+- As a <strong>contributor</strong>, I want <strong>versioned docs</strong> so that <strong>I track documentation changes</strong>
+- As an <strong>offline user</strong>, I want <strong>PDF export</strong> so that <strong>I access docs without internet</strong></p>
+<h3 id="fr-009-template-generation-scripts">FR-009: Template Generation Scripts<a class="headerlink" href="#fr-009-template-generation-scripts" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P2<br />
+<strong>Description</strong>: Provide Python scripts for template customization</p>
+<p><strong>Acceptance Criteria</strong>:
+- ✅ create_excel_template.py (ArchiMate Excel)
+- ✅ create_ppt_template.py (ArchiMate PowerPoint)
+- ✅ create_opengroup_drawio_template.py (TOGAF DrawIO v1)
+- ✅ create_opengroup_drawio_template_v2.py (TOGAF DrawIO v2)
+- ✅ create_opengroup_ppt_template.py (TOGAF PowerPoint)
+- ✅ Scripts documented with usage instructions
+- ✅ Dependencies listed (openpyxl, python-pptx)</p>
+<p><strong>User Stories</strong>:
+- As a <strong>developer</strong>, I want <strong>template generation scripts</strong> so that <strong>I can customize templates programmatically</strong>
+- As a <strong>consultant</strong>, I want <strong>automated template creation</strong> so that <strong>I brand templates for clients</strong></p>
+<h3 id="fr-010-version-control-git-integration">FR-010: Version Control &amp; Git Integration<a class="headerlink" href="#fr-010-version-control-git-integration" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P1<br />
+<strong>Description</strong>: Complete Git setup with best practices</p>
+<p><strong>Acceptance Criteria</strong>:
+- ✅ .gitignore (Python, MkDocs, workspace exclusions)
+- ✅ Conventional commits used
+- ✅ Co-author attribution in commits
+- ✅ Pre-commit hooks supported
+- ✅ CHANGELOG.md maintained
+- ✅ Git LFS for binary files (optional)</p>
+<p><strong>User Stories</strong>:
+- As a <strong>developer</strong>, I want <strong>proper .gitignore</strong> so that <strong>I don't commit build artifacts</strong>
+- As a <strong>team lead</strong>, I want <strong>conventional commits</strong> so that <strong>changelog generation is automated</strong>
+- As a <strong>contributor</strong>, I want <strong>pre-commit hooks</strong> so that <strong>code quality is enforced</strong></p>
+<hr />
+<h2 id="non-functional-requirements">Non-Functional Requirements<a class="headerlink" href="#non-functional-requirements" title="Permanent link">&para;</a></h2>
+<h3 id="nfr-001-usability">NFR-001: Usability<a class="headerlink" href="#nfr-001-usability" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0<br />
+<strong>Description</strong>: Templates and documentation must be easy to use for EA practitioners</p>
+<p><strong>Requirements</strong>:
+- Time to first EA model: &lt; 30 minutes
+- Time to first workflow completion: &lt; 2 hours
+- Documentation findability: &lt; 2 minutes to find any topic
+- Template learning curve: &lt; 1 hour per template type
+- Agent response time: &lt; 5 seconds per workflow step</p>
+<p><strong>Metrics</strong>:
+- User satisfaction: &gt; 4.5/5.0
+- Documentation clarity: &gt; 4.5/5.0
+- Template ease-of-use: &gt; 4.0/5.0</p>
+<h3 id="nfr-002-maintainability">NFR-002: Maintainability<a class="headerlink" href="#nfr-002-maintainability" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P0<br />
+<strong>Description</strong>: Code and documentation must be easy to maintain and extend</p>
+<p><strong>Requirements</strong>:
+- Code documentation: 100% of public interfaces
+- Inline comments: Complex logic explained
+- Modular structure: Each component independent
+- Test coverage: &gt; 80% (when tests implemented)
+- Dependency updates: Quarterly review</p>
+<p><strong>Metrics</strong>:
+- Time to fix bugs: &lt; 2 days average
+- Time to add features: &lt; 1 week average
+- Contributor onboarding: &lt; 4 hours</p>
+<h3 id="nfr-003-compatibility">NFR-003: Compatibility<a class="headerlink" href="#nfr-003-compatibility" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P1<br />
+<strong>Description</strong>: Templates must work across common tools and platforms</p>
+<p><strong>Requirements</strong>:
+- DrawIO: Desktop app + web version (app.diagrams.net)
+- Excel: Microsoft Excel, LibreOffice Calc, Google Sheets
+- PowerPoint: Microsoft PowerPoint, Keynote, Google Slides
+- Marp: Marp CLI, Marp for VS Code
+- MkDocs: Python 3.10+, Material theme
+- Git: Git 2.0+</p>
+<p><strong>Metrics</strong>:
+- Cross-tool compatibility: 100%
+- Browser compatibility: Chrome, Firefox, Safari, Edge
+- OS compatibility: Windows, macOS, Linux</p>
+<h3 id="nfr-004-performance">NFR-004: Performance<a class="headerlink" href="#nfr-004-performance" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P2<br />
+<strong>Description</strong>: Templates and tools must perform efficiently</p>
+<p><strong>Requirements</strong>:
+- DrawIO file load time: &lt; 3 seconds
+- Excel file load time: &lt; 2 seconds
+- MkDocs build time: &lt; 30 seconds
+- MkDocs serve startup: &lt; 5 seconds
+- Template generation script runtime: &lt; 10 seconds</p>
+<p><strong>Metrics</strong>:
+- File size: DrawIO &lt; 100KB, Excel &lt; 50KB, PPTX &lt; 100KB
+- Documentation site size: &lt; 10MB
+- Build performance: No degradation over time</p>
+<h3 id="nfr-005-accessibility">NFR-005: Accessibility<a class="headerlink" href="#nfr-005-accessibility" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P1<br />
+<strong>Description</strong>: Documentation and templates accessible to all users</p>
+<p><strong>Requirements</strong>:
+- Documentation: WCAG 2.1 AA compliant
+- Color contrast: Minimum 4.5:1 ratio
+- Keyboard navigation: Full support
+- Screen reader: Compatible
+- Alternative text: All images/diagrams
+- Language: English, clear terminology</p>
+<p><strong>Metrics</strong>:
+- Accessibility score: &gt; 90/100
+- Color blind compatibility: 100%</p>
+<h3 id="nfr-006-scalability">NFR-006: Scalability<a class="headerlink" href="#nfr-006-scalability" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P2<br />
+<strong>Description</strong>: Templates scale to large enterprises</p>
+<p><strong>Requirements</strong>:
+- DrawIO layers: Support 50+ elements per layer
+- Excel rows: Support 1,000+ inventory items
+- Capability maps: 100+ capabilities
+- Work packages: 50+ work packages
+- Architecture models: 500+ elements</p>
+<p><strong>Metrics</strong>:
+- Template performance: No degradation at scale
+- Model load time: &lt; 5 seconds for 500 elements</p>
+<h3 id="nfr-007-security-privacy">NFR-007: Security &amp; Privacy<a class="headerlink" href="#nfr-007-security-privacy" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P1<br />
+<strong>Description</strong>: No sensitive data collected or transmitted</p>
+<p><strong>Requirements</strong>:
+- No telemetry or tracking
+- No external API calls
+- No data transmission
+- Local-only processing
+- No PII collected</p>
+<p><strong>Metrics</strong>:
+- Privacy audit: 100% compliant
+- External dependencies: Minimal, vetted</p>
+<h3 id="nfr-008-extensibility">NFR-008: Extensibility<a class="headerlink" href="#nfr-008-extensibility" title="Permanent link">&para;</a></h3>
+<p><strong>Priority</strong>: P2<br />
+<strong>Description</strong>: Framework easily extended with custom components</p>
+<p><strong>Requirements</strong>:
+- Plugin architecture: Support custom agents
+- Template extension: Easy to add new templates
+- Workflow customization: Override default workflows
+- Documentation extension: Add custom docs
+- Hook points: Pre/post workflow hooks</p>
+<p><strong>Metrics</strong>:
+- Time to add custom agent: &lt; 4 hours
+- Time to add custom workflow: &lt; 8 hours</p>
+<hr />
+<h2 id="technical-requirements">Technical Requirements<a class="headerlink" href="#technical-requirements" title="Permanent link">&para;</a></h2>
+<h3 id="tr-001-technology-stack">TR-001: Technology Stack<a class="headerlink" href="#tr-001-technology-stack" title="Permanent link">&para;</a></h3>
+<p><strong>Required Technologies</strong>:
+- <strong>Templates</strong>: DrawIO (XML), Excel (XLSX), PowerPoint (PPTX), Markdown
+- <strong>Documentation</strong>: MkDocs with Material theme
+- <strong>Scripts</strong>: Python 3.10+
+- <strong>Version Control</strong>: Git
+- <strong>Dependencies</strong>: openpyxl, python-pptx, mkdocs, mkdocs-material</p>
+<h3 id="tr-002-file-formats">TR-002: File Formats<a class="headerlink" href="#tr-002-file-formats" title="Permanent link">&para;</a></h3>
+<p><strong>Required Formats</strong>:
+- DrawIO: <code>.drawio</code> (XML-based)
+- Excel: <code>.xlsx</code> (Office Open XML)
+- PowerPoint: <code>.pptx</code> (Office Open XML)
+- Markdown: <code>.md</code> (CommonMark)
+- YAML: <code>.yaml</code> (BMEA module config)</p>
+<h3 id="tr-003-development-tools">TR-003: Development Tools<a class="headerlink" href="#tr-003-development-tools" title="Permanent link">&para;</a></h3>
+<p><strong>Required Tools</strong>:
+- draw.io (desktop or web)
+- Python 3.10+ with uv package manager
+- Git 2.0+
+- Text editor (VS Code recommended)
+- MkDocs CLI</p>
+<h3 id="tr-004-deployment">TR-004: Deployment<a class="headerlink" href="#tr-004-deployment" title="Permanent link">&para;</a></h3>
+<p><strong>Deployment Targets</strong>:
+- GitHub repository (public)
+- GitHub Pages (documentation site)
+- GitHub Releases (versioned releases)
+- npm registry (optional, for BMAD integration)</p>
+<hr />
+<h2 id="user-workflows">User Workflows<a class="headerlink" href="#user-workflows" title="Permanent link">&para;</a></h2>
+<h3 id="uw-001-enterprise-architect-complete-ea-journey">UW-001: Enterprise Architect - Complete EA Journey<a class="headerlink" href="#uw-001-enterprise-architect-complete-ea-journey" title="Permanent link">&para;</a></h3>
+<p><strong>Actor</strong>: Enterprise Architect<br />
+<strong>Goal</strong>: Execute complete TOGAF ADM cycle from initialization to roadmap</p>
+<p><strong>Workflow</strong>:
+1. Clone repository
+2. Review HOWTO-USE-BMEA.md (30 min)
+3. Load Enterprise Architect agent
+4. Execute <code>*ea-init</code> workflow (2-4 hours)
+5. Execute <code>*ea-vision</code> workflow (1-2 days)
+6. Load Business Architect agent
+7. Execute <code>*capability-assessment</code> workflow (3-5 days)
+8. Execute <code>*business-architecture</code> workflow (1-2 weeks)
+9. Load Enterprise Architect agent
+10. Execute <code>*target-architecture</code> workflow (2-3 weeks)
+11. Execute <code>*gap-analysis</code> workflow (1-2 weeks)
+12. Execute <code>*ea-roadmap</code> workflow (2-3 weeks)
+13. Hand off work packages to BMAD PM agent</p>
+<p><strong>Success Criteria</strong>:
+- Complete EA program initialized
+- 7 workflows completed
+- 15+ work packages defined
+- Roadmap approved by stakeholders</p>
+<h3 id="uw-002-business-architect-capability-assessment">UW-002: Business Architect - Capability Assessment<a class="headerlink" href="#uw-002-business-architect-capability-assessment" title="Permanent link">&para;</a></h3>
+<p><strong>Actor</strong>: Business Architect<br />
+<strong>Goal</strong>: Assess current business capability maturity</p>
+<p><strong>Workflow</strong>:
+1. Open capability-assessment.md workflow
+2. Load Business Architect agent
+3. Execute <code>*capability-assessment</code> workflow
+4. Identify 30-50 capabilities (hierarchical)
+5. Model capability map in DrawIO
+6. Assess maturity (L1-5) for each capability
+7. Create heat map (importance vs maturity)
+8. Identify gaps and priorities
+9. Document findings in Capability-Map.md</p>
+<p><strong>Success Criteria</strong>:
+- Capability map with 3 levels
+- Maturity assessment complete
+- Heat map created
+- Top 10 gaps identified</p>
+<h3 id="uw-003-solution-architect-create-architecture-models">UW-003: Solution Architect - Create Architecture Models<a class="headerlink" href="#uw-003-solution-architect-create-architecture-models" title="Permanent link">&para;</a></h3>
+<p><strong>Actor</strong>: Solution Architect<br />
+<strong>Goal</strong>: Create visual architecture models using ArchiMate</p>
+<p><strong>Workflow</strong>:
+1. Open archimate-customer-template-v2.drawio
+2. Navigate to Application Layer tab
+3. Toggle layers (Current State, Target State, Services)
+4. Add application components
+5. Add data objects
+6. Add integration relationships
+7. Create filtered view (hide Current State layer)
+8. Export diagram for stakeholder presentation</p>
+<p><strong>Success Criteria</strong>:
+- Application architecture modeled
+- Current and target states visualized
+- Integration points documented
+- Stakeholder-ready export created</p>
+<h3 id="uw-004-consultant-client-presentation">UW-004: Consultant - Client Presentation<a class="headerlink" href="#uw-004-consultant-client-presentation" title="Permanent link">&para;</a></h3>
+<p><strong>Actor</strong>: Consultant<br />
+<strong>Goal</strong>: Present EA findings to client executives</p>
+<p><strong>Workflow</strong>:
+1. Open archimate-customer-template.pptx or Marp template
+2. Customize [Customer Name] placeholders
+3. Add capability map from DrawIO (export as PNG)
+4. Add roadmap timeline from DrawIO
+5. Add maturity assessment from Excel
+6. Customize recommendations
+7. Export to PDF
+8. Present to client</p>
+<p><strong>Success Criteria</strong>:
+- Professional presentation created
+- All placeholders updated
+- Visual diagrams included
+- Recommendations clear</p>
+<h3 id="uw-005-product-manager-prd-from-work-package">UW-005: Product Manager - PRD from Work Package<a class="headerlink" href="#uw-005-product-manager-prd-from-work-package" title="Permanent link">&para;</a></h3>
+<p><strong>Actor</strong>: Product Manager<br />
+<strong>Goal</strong>: Create PRD from EA work package</p>
+<p><strong>Workflow</strong>:
+1. EA completes ea-roadmap workflow
+2. WP-01.md created in Work-Package-Definitions/
+3. PM: <code>@pm create PRD for WP-01</code>
+4. PM Agent auto-loads:
+   - WP-01.md
+   - Architecture-Roadmap.md
+   - Capability-Map.md
+   - Architecture-Principles.md
+   - Relevant ADRs
+5. PM Agent creates PRD-01.md with EA context
+6. PM reviews and refines
+7. Hands off to Architect Agent for solution design</p>
+<p><strong>Success Criteria</strong>:
+- PRD created in &lt; 30 minutes
+- EA context fully captured
+- Architecture constraints documented
+- Business value clear</p>
+<hr />
+<h2 id="dependencies">Dependencies<a class="headerlink" href="#dependencies" title="Permanent link">&para;</a></h2>
+<h3 id="internal-dependencies">Internal Dependencies<a class="headerlink" href="#internal-dependencies" title="Permanent link">&para;</a></h3>
+<ul>
+<li>BMEA module depends on templates (linked via symlinks/references)</li>
+<li>MkDocs site depends on all markdown documentation</li>
+<li>Integration guide depends on document-discovery configuration</li>
+</ul>
+<h3 id="external-dependencies">External Dependencies<a class="headerlink" href="#external-dependencies" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Python Packages</strong>:</li>
+<li>openpyxl &gt;= 3.0.0 (Excel generation)</li>
+<li>python-pptx &gt;= 0.6.0 (PowerPoint generation)</li>
+<li>mkdocs &gt;= 1.5.0 (documentation site)</li>
+<li>mkdocs-material &gt;= 9.0.0 (Material theme)</li>
+<li>mkdocs-git-revision-date-localized-plugin (git tracking)</li>
+<li>mkdocs-git-committers-plugin (contributor tracking)</li>
+<li>mkdocs-with-pdf (PDF export)</li>
+<li><strong>Tools</strong>:</li>
+<li>draw.io (desktop or web)</li>
+<li>Git &gt;= 2.0</li>
+<li>Python &gt;= 3.10</li>
+</ul>
+<h3 id="bmad-method-integration">BMAD Method Integration<a class="headerlink" href="#bmad-method-integration" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Depends on BMAD Method core agents (PM, Architect, Analyst, SM, Dev, QA)</li>
+<li>Document discovery mechanism</li>
+<li>Agent context auto-loading</li>
+</ul>
+<hr />
+<h2 id="risks-mitigations">Risks &amp; Mitigations<a class="headerlink" href="#risks-mitigations" title="Permanent link">&para;</a></h2>
+<h3 id="risk-1-togaf-compliance">Risk 1: TOGAF Compliance<a class="headerlink" href="#risk-1-togaf-compliance" title="Permanent link">&para;</a></h3>
+<p><strong>Risk</strong>: Templates may not fully comply with TOGAF 10 standard<br />
+<strong>Impact</strong>: High - Loss of credibility, unusable for certified projects<br />
+<strong>Probability</strong>: Low<br />
+<strong>Mitigation</strong>: 
+- Review against official TOGAF specification
+- Validate with TOGAF-certified architects
+- Include compliance checklist in documentation</p>
+<h3 id="risk-2-archimate-version-changes">Risk 2: ArchiMate Version Changes<a class="headerlink" href="#risk-2-archimate-version-changes" title="Permanent link">&para;</a></h3>
+<p><strong>Risk</strong>: ArchiMate 4.0 may introduce breaking changes<br />
+<strong>Impact</strong>: Medium - Templates need updates<br />
+<strong>Probability</strong>: Medium<br />
+<strong>Mitigation</strong>:
+- Monitor The Open Group announcements
+- Plan migration guide for ArchiMate 4.0
+- Version templates clearly (v3.2)</p>
+<h3 id="risk-3-user-adoption-barriers">Risk 3: User Adoption Barriers<a class="headerlink" href="#risk-3-user-adoption-barriers" title="Permanent link">&para;</a></h3>
+<p><strong>Risk</strong>: Templates too complex for new users<br />
+<strong>Impact</strong>: High - Low adoption, poor user satisfaction<br />
+<strong>Probability</strong>: Medium<br />
+<strong>Mitigation</strong>:
+- Create quick start guide (&lt; 5 minutes)
+- Provide video tutorials
+- Offer simplified "lite" templates
+- Active community support</p>
+<h3 id="risk-4-maintenance-burden">Risk 4: Maintenance Burden<a class="headerlink" href="#risk-4-maintenance-burden" title="Permanent link">&para;</a></h3>
+<p><strong>Risk</strong>: Large codebase difficult to maintain<br />
+<strong>Impact</strong>: Medium - Slower updates, bugs linger<br />
+<strong>Probability</strong>: Medium<br />
+<strong>Mitigation</strong>:
+- Modular architecture
+- Comprehensive documentation
+- Automated testing (future)
+- Active contributor community</p>
+<h3 id="risk-5-tool-compatibility-issues">Risk 5: Tool Compatibility Issues<a class="headerlink" href="#risk-5-tool-compatibility-issues" title="Permanent link">&para;</a></h3>
+<p><strong>Risk</strong>: Templates break in newer tool versions<br />
+<strong>Impact</strong>: Medium - User frustration, workarounds needed<br />
+<strong>Probability</strong>: Low<br />
+<strong>Mitigation</strong>:
+- Use stable, standard formats (XML, XLSX)
+- Test across tool versions quarterly
+- Document known compatibility issues
+- Provide migration guides</p>
+<hr />
+<h2 id="success-criteria">Success Criteria<a class="headerlink" href="#success-criteria" title="Permanent link">&para;</a></h2>
+<h3 id="launch-criteria-v20-completed">Launch Criteria (v2.0 - Completed)<a class="headerlink" href="#launch-criteria-v20-completed" title="Permanent link">&para;</a></h3>
+<ul>
+<li>✅ All 10 ArchiMate + TOGAF templates created</li>
+<li>✅ BMEA module complete (11,884+ lines)</li>
+<li>✅ Documentation complete (50+ pages)</li>
+<li>✅ MkDocs site configured</li>
+<li>✅ Git repository structured</li>
+<li>✅ .gitignore and pre-commit setup</li>
+<li>✅ README.md comprehensive</li>
+<li>✅ CHANGELOG.md initiated</li>
+</ul>
+<h3 id="adoption-criteria-3-months">Adoption Criteria (3 months)<a class="headerlink" href="#adoption-criteria-3-months" title="Permanent link">&para;</a></h3>
+<ul>
+<li>500+ GitHub stars</li>
+<li>100+ repository clones</li>
+<li>20+ organizations using BMEA</li>
+<li>10+ community contributions</li>
+<li>90%+ documentation coverage rated "good" or "excellent"</li>
+</ul>
+<h3 id="maturity-criteria-6-months">Maturity Criteria (6 months)<a class="headerlink" href="#maturity-criteria-6-months" title="Permanent link">&para;</a></h3>
+<ul>
+<li>1,000+ GitHub stars</li>
+<li>500+ active users</li>
+<li>50+ organizations using BMEA</li>
+<li>5+ external contributors</li>
+<li>Automated testing implemented</li>
+<li>CI/CD pipeline operational</li>
+<li>Version 3.0 roadmap published</li>
+</ul>
+<h3 id="enterprise-adoption-criteria-12-months">Enterprise Adoption Criteria (12 months)<a class="headerlink" href="#enterprise-adoption-criteria-12-months" title="Permanent link">&para;</a></h3>
+<ul>
+<li>50+ enterprise implementations</li>
+<li>3+ case studies published</li>
+<li>Training program available</li>
+<li>Certification program (optional)</li>
+<li>Enterprise support available</li>
+<li>Consulting ecosystem established</li>
+</ul>
+<hr />
+<h2 id="roadmap">Roadmap<a class="headerlink" href="#roadmap" title="Permanent link">&para;</a></h2>
+<h3 id="phase-1-foundation-completed-january-2026">Phase 1: Foundation (Completed - January 2026)<a class="headerlink" href="#phase-1-foundation-completed-january-2026" title="Permanent link">&para;</a></h3>
+<ul>
+<li>✅ ArchiMate templates (5 formats)</li>
+<li>✅ TOGAF templates (5 formats)</li>
+<li>✅ BMEA module (3 agents, 7 workflows, 10 templates)</li>
+<li>✅ Documentation (comprehensive)</li>
+<li>✅ MkDocs configuration</li>
+<li>✅ Git setup</li>
+</ul>
+<h3 id="phase-2-launch-community-building-q1-2026">Phase 2: Launch &amp; Community Building (Q1 2026)<a class="headerlink" href="#phase-2-launch-community-building-q1-2026" title="Permanent link">&para;</a></h3>
+<ul>
+<li>GitHub repository public release</li>
+<li>GitHub Pages documentation site live</li>
+<li>Community contribution guidelines</li>
+<li>Issue templates and labels</li>
+<li>Discussion forum setup</li>
+<li>Initial marketing (LinkedIn, Medium posts)</li>
+</ul>
+<h3 id="phase-3-adoption-feedback-q2-2026">Phase 3: Adoption &amp; Feedback (Q2 2026)<a class="headerlink" href="#phase-3-adoption-feedback-q2-2026" title="Permanent link">&para;</a></h3>
+<ul>
+<li>User feedback collection</li>
+<li>Bug fixes and improvements</li>
+<li>Video tutorials (YouTube)</li>
+<li>Webinar series</li>
+<li>Case study: First 3 implementations</li>
+<li>Community engagement program</li>
+</ul>
+<h3 id="phase-4-enhancement-q3-2026">Phase 4: Enhancement (Q3 2026)<a class="headerlink" href="#phase-4-enhancement-q3-2026" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Additional workflows (governance, requirements)</li>
+<li>Extended templates (industry-specific)</li>
+<li>Automated testing suite</li>
+<li>CI/CD pipeline</li>
+<li>Performance optimizations</li>
+<li>Internationalization (i18n) - French, German, Spanish</li>
+</ul>
+<h3 id="phase-5-enterprise-scale-q4-2026">Phase 5: Enterprise Scale (Q4 2026)<a class="headerlink" href="#phase-5-enterprise-scale-q4-2026" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Enterprise features (multi-repo support)</li>
+<li>Advanced integration (APIs, webhooks)</li>
+<li>Training certification program</li>
+<li>Consulting partner program</li>
+<li>Commercial support option</li>
+<li>ArchiMate 4.0 migration (if released)</li>
+</ul>
+<hr />
+<h2 id="appendices">Appendices<a class="headerlink" href="#appendices" title="Permanent link">&para;</a></h2>
+<h3 id="appendix-a-glossary">Appendix A: Glossary<a class="headerlink" href="#appendix-a-glossary" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>ADM</strong>: Architecture Development Method (TOGAF)</li>
+<li><strong>ADR</strong>: Architecture Decision Record</li>
+<li><strong>ArchiMate</strong>: Enterprise architecture modeling language</li>
+<li><strong>ARB</strong>: Architecture Review Board</li>
+<li><strong>BMAD</strong>: Breakthrough Method for Agile AI-Driven Development</li>
+<li><strong>BMEA</strong>: BMAD Enterprise Architecture (module)</li>
+<li><strong>EA</strong>: Enterprise Architecture</li>
+<li><strong>PRD</strong>: Product Requirements Document</li>
+<li><strong>TOGAF</strong>: The Open Group Architecture Framework</li>
+<li><strong>WP</strong>: Work Package</li>
+</ul>
+<h3 id="appendix-b-references">Appendix B: References<a class="headerlink" href="#appendix-b-references" title="Permanent link">&para;</a></h3>
+<ul>
+<li><a href="https://pubs.opengroup.org/architecture/archimate3-doc/">ArchiMate 3.2 Specification</a></li>
+<li><a href="https://pubs.opengroup.org/togaf-standard/">TOGAF 10 Standard</a></li>
+<li><a href="https://docs.bmad-method.org/">BMAD Method Documentation</a></li>
+<li><a href="https://squidfunk.github.io/mkdocs-material/">Material for MkDocs</a></li>
+</ul>
+<h3 id="appendix-c-metrics-dashboard">Appendix C: Metrics Dashboard<a class="headerlink" href="#appendix-c-metrics-dashboard" title="Permanent link">&para;</a></h3>
+<p><strong>Key Metrics to Track</strong>:
+1. Repository metrics (stars, forks, clones, issues)
+2. Documentation usage (page views, search queries, PDF downloads)
+3. Template downloads (by format)
+4. User satisfaction (surveys, ratings)
+5. Community contributions (PRs, issues, discussions)
+6. Adoption (organizations, implementations, case studies)</p>
+<p><strong>Reporting Frequency</strong>: Monthly</p>
+<hr />
+<p><strong>Document Control</strong>:
+- <strong>Version</strong>: 2.0
+- <strong>Created</strong>: January 25, 2026
+- <strong>Last Updated</strong>: January 25, 2026
+- <strong>Next Review</strong>: February 25, 2026
+- <strong>Owner</strong>: Enterprise Architecture Team
+- <strong>Status</strong>: Approved for Production</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+    
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:57:29 UTC"><span class="timeago" datetime="2026-01-25T18:57:29+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:57:29 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Created">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-timeago" title="January 25, 2026 18:57:29 UTC"><span class="timeago" datetime="2026-01-25T18:57:29+00:00" locale="en"></span></span><span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="January 25, 2026 18:57:29 UTC">2026-01-25</span>
+  </span>
+
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/your-github-username/template-archi_bmad" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener" title="linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../js/timeago.min.js"></script>
+      
+        <script src="../js/timeago_mkdocs_material.js"></script>
+      
+        <script src="../javascripts/extra.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>
